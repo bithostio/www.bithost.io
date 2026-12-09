@@ -4,14 +4,14 @@ nav: guides
 jsonld: jsonld/guide.html
 title: "How to Deploy a VPS with Bitcoin in 5 Minutes | bithost"
 h1: "Deploy your first VPS with Bitcoin"
-description: "Deploy a cloud VPS paid in Bitcoin in about 5 minutes: sign up with an email, top up in crypto, launch your server. No KYC, no card, from $0.015/hr."
+description: "Deploy a cloud VPS paid in Bitcoin in about 5 minutes: sign up with an email, top up in crypto, launch your server. No KYC, no card, from [from_hourly]."
 canonical: "https://bithost.io/guides/getting-started/"
 redirect_from:
   - /guides/set-up-your-first-server
   - /guides/set-up-your-first-server/
 og_title: "How to Deploy a VPS with Bitcoin in 5 Minutes | bithost"
 og_url: "https://bithost.io/guides/getting-started/"
-og_description: "Deploy a cloud VPS paid in Bitcoin in about 5 minutes: sign up with an email, top up in crypto, launch your server. No KYC, no card, from $0.015/hr."
+og_description: "Deploy a cloud VPS paid in Bitcoin in about 5 minutes: sign up with an email, top up in crypto, launch your server. No KYC, no card, from [from_hourly]."
 og_type: article
 schema_type: Article
 category: "Getting Started"
@@ -31,7 +31,7 @@ This guide walks you through deploying your first VPS in about five
 minutes - create a bithost account, top up in
 [Bitcoin](/bitcoin-vps/){: style="color: var(--rd-indigo);"} or another
 coin, and launch a server. No ID and no credit card, just an email
-address and some crypto. Servers start at $0.015/hr, billed hourly.
+address and some crypto. Servers start at {{ site.data.pricing.from_hourly }}, billed hourly.
 
 ## Prerequisites   {#prerequisites}
 
@@ -131,7 +131,7 @@ width="1209" height="799" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_create_server_provider_region_select_740w.webp 740w, /assets/screenshots/bithost_create_server_provider_region_select_1480w.webp 1480w" sizes="(max-width: 680px) 100vw, 640px"}
 </figure>
 
-**Select a size.** Plans start from $0.015/hr. Choose the CPU, RAM, and
+**Select a size.** Plans start from {{ site.data.pricing.from_hourly }}. Choose the CPU, RAM, and
 disk that fits your workload. [See the prices](/prices/){: style="color:
 var(--rd-indigo);"}.
 

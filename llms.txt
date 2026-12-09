@@ -1,8 +1,11 @@
+---
+# Rendered by Jekyll so the prices come from _data/pricing.yml (bin/sync).
+---
 # bithost
 
 > Privacy-first cloud VPS reseller powered by DigitalOcean, Linode, and Vultr. Pay with Bitcoin, Ethereum, Monero, and 300+ other cryptocurrencies. No KYC, no credit card, no identity verification. Hourly billing with no auto-renewals. Operating since 2014.
 
-bithost lets anyone deploy a Linux or Windows cloud server anonymously using crypto. Servers are provisioned in minutes across 30+ global locations. Full root access via SSH. Manage everything from the web dashboard or the bh CLI. Servers start at $0.015/hr, billed hourly with no monthly minimum or auto-renewal; minimum top-up is $20.
+bithost lets anyone deploy a Linux or Windows cloud server anonymously using crypto. Servers are provisioned in minutes across 30+ global locations. Full root access via SSH. Manage everything from the web dashboard or the bh CLI. Servers start at {{ site.data.pricing.from_hourly }}, billed hourly with no monthly minimum or auto-renewal; minimum top-up is $20.
 
 ## Core pages
 

@@ -37,7 +37,7 @@
   <meta name="author" content="bithost">
   {% if page.keywords %}<meta name="keywords" content="{{ page.keywords }}">
   {% endif -%}
-  <meta name="description" content="{{ page.description }}">
+  <meta name="description" content="{{ page.description | replace: "[from_hourly]", site.data.pricing.from_hourly }}">
   <meta name="robots" content="{{ page.robots | default: 'index, follow' }}">
   <link rel="canonical" href="{{ page.canonical }}">
 
@@ -45,7 +45,7 @@
   <meta property="og:title" content="{{ page.og_title | default: page.title }}">
   <meta property="og:site_name" content="bithost">
   <meta property="og:url" content="{{ page.og_url | default: page.canonical }}">
-  <meta property="og:description" content="{{ page.og_description | default: page.description }}">
+  <meta property="og:description" content="{{ page.og_description | default: page.description | replace: "[from_hourly]", site.data.pricing.from_hourly }}">
   <meta property="og:type" content="{{ page.og_type | default: 'website' }}">
   <meta property="og:image" content="{{ page.og_image | default: 'https://bithost.io/assets/og-image.png' }}">
   <meta property="og:image:width" content="1200">
@@ -54,7 +54,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.twitter_title | default: page.og_title | default: page.title }}">
-  <meta name="twitter:description" content="{{ page.twitter_description | default: page.og_description | default: page.description }}">
+  <meta name="twitter:description" content="{{ page.twitter_description | default: page.og_description | default: page.description | replace: "[from_hourly]", site.data.pricing.from_hourly }}">
   <meta name="twitter:image" content="{{ page.twitter_image | default: page.og_image | default: 'https://bithost.io/assets/og-image.png' }}">
 
   <!-- Structured data: page sets `jsonld:` to an include path under _includes (e.g. jsonld/home.html) -->

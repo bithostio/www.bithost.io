@@ -1,0 +1,2941 @@
+{
+  "prices": [
+    {
+      "id": 2,
+      "name": "digitalocean",
+      "regions": 18,
+      "size_categories": [
+        {
+          "id": 21,
+          "name": "General Purpose",
+          "description": "High performance virtual machines with a good balance of memory and dedicated hyper-threads from best in class Intel processors. A great choice for a wide range of mainstream, production workloads, like web app hosting, e-commerce sites, medium-sized databases, and enterprise applications.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 22,
+              "name": "Regular Intel",
+              "description": "Disk type: SSD\r\nNetwork: Up to 2 Gbps",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 118,
+                  "name": "2vcpu-8gb General Purpose ",
+                  "price": 136.0,
+                  "price_per_hour": 0.20238095238095238,
+                  "bandwidth": 4096.0,
+                  "memory": "8 GB",
+                  "processor": "2",
+                  "disk": "50 GB",
+                  "kind": "General Purpose"
+                },
+                {
+                  "id": 120,
+                  "name": "4vcpu-16gb General Purpose ",
+                  "price": 272.0,
+                  "price_per_hour": 0.40476190476190477,
+                  "bandwidth": 5120.0,
+                  "memory": "16 GB",
+                  "processor": "4",
+                  "disk": "100 GB",
+                  "kind": "General Purpose"
+                },
+                {
+                  "id": 122,
+                  "name": "8vcpu-32gb General Purpose ",
+                  "price": 544.0,
+                  "price_per_hour": 0.8095238095238095,
+                  "bandwidth": 6144.0,
+                  "memory": "32 GB",
+                  "processor": "8",
+                  "disk": "200 GB",
+                  "kind": "General Purpose"
+                },
+                {
+                  "id": 124,
+                  "name": "16vcpu-64gb General Purpose ",
+                  "price": 1088.0,
+                  "price_per_hour": 1.619047619047619,
+                  "bandwidth": 7168.0,
+                  "memory": "64 GB",
+                  "processor": "16",
+                  "disk": "400 GB",
+                  "kind": "General Purpose"
+                },
+                {
+                  "id": 126,
+                  "name": "32vcpu-128gb General Purpose ",
+                  "price": 2176.0,
+                  "price_per_hour": 3.238095238095238,
+                  "bandwidth": 8192.0,
+                  "memory": "128 GB",
+                  "processor": "32",
+                  "disk": "800 GB",
+                  "kind": "General Purpose"
+                },
+                {
+                  "id": 165,
+                  "name": "40vcpu-160gb General Purpose ",
+                  "price": 2720.0,
+                  "price_per_hour": 4.0476190476190474,
+                  "bandwidth": 9216.0,
+                  "memory": "160 GB",
+                  "processor": "40",
+                  "disk": "1000 GB",
+                  "kind": "General Purpose"
+                },
+                {
+                  "id": 804,
+                  "name": "gd-60vcpu-240gb-intel",
+                  "price": 4756.0,
+                  "price_per_hour": 7.0773809523809526,
+                  "bandwidth": 10240.0,
+                  "memory": "245760",
+                  "processor": "60",
+                  "disk": "1800",
+                  "kind": "Premium Intel"
+                }
+              ]
+            },
+            {
+              "id": 23,
+              "name": "Premium Intel",
+              "description": "Disk: NVMe SSD\r\nNetwork: Up to 10 Gbps",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 762,
+                  "name": "gd-2vcpu-8gb-intel",
+                  "price": 158.0,
+                  "price_per_hour": 0.23511904761904762,
+                  "bandwidth": 4096.0,
+                  "memory": "8192",
+                  "processor": "2",
+                  "disk": "60",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 760,
+                  "name": "gd-4vcpu-16gb-intel",
+                  "price": 316.0,
+                  "price_per_hour": 0.47023809523809523,
+                  "bandwidth": 5120.0,
+                  "memory": "16384",
+                  "processor": "4",
+                  "disk": "120",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 758,
+                  "name": "gd-8vcpu-32gb-intel",
+                  "price": 634.0,
+                  "price_per_hour": 0.9434523809523809,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "8",
+                  "disk": "240",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 756,
+                  "name": "gd-16vcpu-64gb-intel",
+                  "price": 1268.0,
+                  "price_per_hour": 1.8869047619047619,
+                  "bandwidth": 7168.0,
+                  "memory": "65536",
+                  "processor": "16",
+                  "disk": "480",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 754,
+                  "name": "gd-32vcpu-128gb-intel",
+                  "price": 2536.0,
+                  "price_per_hour": 3.7738095238095237,
+                  "bandwidth": 8192.0,
+                  "memory": "131072",
+                  "processor": "32",
+                  "disk": "960",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 752,
+                  "name": "gd-48vcpu-192gb-intel",
+                  "price": 3802.0,
+                  "price_per_hour": 5.657738095238095,
+                  "bandwidth": 11264.0,
+                  "memory": "196608",
+                  "processor": "48",
+                  "disk": "1440",
+                  "kind": "Premium Intel"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "CPU-Optimized",
+          "description": "Compute-optimized virtual machines with dedicated hyper-threads from best in class Intel processors. Best for CPU-intensive applications like CI/CD, video encoding and transcoding, machine learning, ad serving, batch processing, and active front-end web and application servers.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 25,
+              "name": "Regular Intel",
+              "description": "Disk type: SSD\r\nNetwork: Up to 2 Gbps\t",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 50,
+                  "name": "2vCPU",
+                  "price": 84.0,
+                  "price_per_hour": 0.125,
+                  "bandwidth": 4096.0,
+                  "memory": "4 GB",
+                  "processor": "2",
+                  "disk": "25 GB",
+                  "kind": "CPU-Optimized"
+                },
+                {
+                  "id": 51,
+                  "name": "4vCPU",
+                  "price": 168.0,
+                  "price_per_hour": 0.25,
+                  "bandwidth": 5120.0,
+                  "memory": "8 GB",
+                  "processor": "4",
+                  "disk": "50 GB",
+                  "kind": "CPU-Optimized"
+                },
+                {
+                  "id": 52,
+                  "name": "8vCPU",
+                  "price": 336.0,
+                  "price_per_hour": 0.5,
+                  "bandwidth": 6144.0,
+                  "memory": "16 GB",
+                  "processor": "8",
+                  "disk": "100 GB",
+                  "kind": "CPU-Optimized"
+                },
+                {
+                  "id": 53,
+                  "name": "16vCPU",
+                  "price": 732.0,
+                  "price_per_hour": 1.0892857142857142,
+                  "bandwidth": 7168.0,
+                  "memory": "32GB",
+                  "processor": "16",
+                  "disk": "200",
+                  "kind": "CPU-Optimized"
+                },
+                {
+                  "id": 54,
+                  "name": "32vCPU",
+                  "price": 1344.0,
+                  "price_per_hour": 2.0,
+                  "bandwidth": 9216.0,
+                  "memory": "64GB",
+                  "processor": "32",
+                  "disk": "400",
+                  "kind": "CPU-Optimized"
+                },
+                {
+                  "id": 399,
+                  "name": "c-48",
+                  "price": 2016.0,
+                  "price_per_hour": 3.0,
+                  "bandwidth": 11264.0,
+                  "memory": "98304",
+                  "processor": "48",
+                  "disk": "600",
+                  "kind": "CPU-Optimized"
+                }
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Premium Intel",
+              "description": "Disk: NVMe SSD\r\nNetwork: Up to 10 Gbps\t",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 496,
+                  "name": "c-4-intel",
+                  "price": 218.0,
+                  "price_per_hour": 0.3244047619047619,
+                  "bandwidth": 5120.0,
+                  "memory": "8192",
+                  "processor": "4",
+                  "disk": "50",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 498,
+                  "name": "c-8-intel",
+                  "price": 436.0,
+                  "price_per_hour": 0.6488095238095238,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "8",
+                  "disk": "100",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 500,
+                  "name": "c-16-intel",
+                  "price": 874.0,
+                  "price_per_hour": 1.3005952380952381,
+                  "bandwidth": 7168.0,
+                  "memory": "32768",
+                  "processor": "16",
+                  "disk": "200",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 502,
+                  "name": "c-32-intel",
+                  "price": 1748.0,
+                  "price_per_hour": 2.6011904761904763,
+                  "bandwidth": 9216.0,
+                  "memory": "65536",
+                  "processor": "32",
+                  "disk": "400",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 504,
+                  "name": "c-48-intel",
+                  "price": 2620.0,
+                  "price_per_hour": 3.8988095238095237,
+                  "bandwidth": 11264.0,
+                  "memory": "98304",
+                  "processor": "48",
+                  "disk": "600",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 800,
+                  "name": "c-60-intel",
+                  "price": 3278.0,
+                  "price_per_hour": 4.877976190476191,
+                  "bandwidth": 12288.0,
+                  "memory": "122880",
+                  "processor": "60",
+                  "disk": "750",
+                  "kind": "Premium Intel"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "Memory-Optimized",
+          "description": "Memory-rich virtual machines with super fast NVMe storage, 8GB of RAM per vCPU and dedicated hyper-threads from best-in-class Intel processors. Ideal for RAM-intensive applications like high-performance databases, web scale in-memory caches, and real-time big data processing.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 28,
+              "name": "Regular Intel",
+              "description": "Disk: NVMe SSD\r\nNetwork: Up to 2 Gbps",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 141,
+                  "name": "m-2vcpu-16gb",
+                  "price": 168.0,
+                  "price_per_hour": 0.25,
+                  "bandwidth": 4096.0,
+                  "memory": "16384",
+                  "processor": "2",
+                  "disk": "50",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 373,
+                  "name": "m3-2vcpu-16gb",
+                  "price": 208.0,
+                  "price_per_hour": 0.30952380952380953,
+                  "bandwidth": 4096.0,
+                  "memory": "16384",
+                  "processor": "2",
+                  "disk": "150",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 161,
+                  "name": "m-4vcpu-32gb",
+                  "price": 336.0,
+                  "price_per_hour": 0.5,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "4",
+                  "disk": "100",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 377,
+                  "name": "m3-4vcpu-32gb",
+                  "price": 416.0,
+                  "price_per_hour": 0.6190476190476191,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "4",
+                  "disk": "300",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 164,
+                  "name": "m-8vcpu-64gb",
+                  "price": 732.0,
+                  "price_per_hour": 1.0892857142857142,
+                  "bandwidth": 7168.0,
+                  "memory": "65536",
+                  "processor": "8",
+                  "disk": "200",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 381,
+                  "name": "m3-8vcpu-64gb",
+                  "price": 832.0,
+                  "price_per_hour": 1.2380952380952381,
+                  "bandwidth": 7168.0,
+                  "memory": "65536",
+                  "processor": "8",
+                  "disk": "600",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 385,
+                  "name": "m-16vcpu-128gb",
+                  "price": 1344.0,
+                  "price_per_hour": 2.0,
+                  "bandwidth": 8192.0,
+                  "memory": "131072",
+                  "processor": "16",
+                  "disk": "400",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 387,
+                  "name": "m3-16vcpu-128gb",
+                  "price": 1664.0,
+                  "price_per_hour": 2.4761904761904763,
+                  "bandwidth": 8192.0,
+                  "memory": "131072",
+                  "processor": "16",
+                  "disk": "1200",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 388,
+                  "name": "m-24vcpu-192gb",
+                  "price": 2016.0,
+                  "price_per_hour": 3.0,
+                  "bandwidth": 9216.0,
+                  "memory": "196608",
+                  "processor": "24",
+                  "disk": "600",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 391,
+                  "name": "m3-24vcpu-192gb",
+                  "price": 2496.0,
+                  "price_per_hour": 3.7142857142857144,
+                  "bandwidth": 9216.0,
+                  "memory": "196608",
+                  "processor": "24",
+                  "disk": "1800",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 392,
+                  "name": "m-32vcpu-256gb",
+                  "price": 2688.0,
+                  "price_per_hour": 4.0,
+                  "bandwidth": 10240.0,
+                  "memory": "262144",
+                  "processor": "32",
+                  "disk": "800",
+                  "kind": "Memory-Optimized"
+                },
+                {
+                  "id": 394,
+                  "name": "m3-32vcpu-256gb",
+                  "price": 3328.0,
+                  "price_per_hour": 4.9523809523809526,
+                  "bandwidth": 10240.0,
+                  "memory": "262144",
+                  "processor": "32",
+                  "disk": "2400",
+                  "kind": "Memory-Optimized"
+                }
+              ]
+            },
+            {
+              "id": 29,
+              "name": "Premium Intel",
+              "description": "Disk: NVMe SSD\r\nNetwork: Up to 10 Gbps",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 769,
+                  "name": "m-2vcpu-16gb-intel",
+                  "price": 198.0,
+                  "price_per_hour": 0.29464285714285715,
+                  "bandwidth": 4096.0,
+                  "memory": "16384",
+                  "processor": "2",
+                  "disk": "50",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 770,
+                  "name": "m3-2vcpu-16gb-intel",
+                  "price": 220.0,
+                  "price_per_hour": 0.3273809523809524,
+                  "bandwidth": 4096.0,
+                  "memory": "16384",
+                  "processor": "2",
+                  "disk": "150",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 771,
+                  "name": "m-4vcpu-32gb-intel",
+                  "price": 396.0,
+                  "price_per_hour": 0.5892857142857143,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "4",
+                  "disk": "100",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 772,
+                  "name": "m3-4vcpu-32gb-intel",
+                  "price": 440.0,
+                  "price_per_hour": 0.6547619047619048,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "4",
+                  "disk": "300",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 773,
+                  "name": "m-8vcpu-64gb-intel",
+                  "price": 792.0,
+                  "price_per_hour": 1.1785714285714286,
+                  "bandwidth": 7168.0,
+                  "memory": "65536",
+                  "processor": "8",
+                  "disk": "200",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 774,
+                  "name": "m3-8vcpu-64gb-intel",
+                  "price": 880.0,
+                  "price_per_hour": 1.3095238095238095,
+                  "bandwidth": 7168.0,
+                  "memory": "65536",
+                  "processor": "8",
+                  "disk": "600",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 775,
+                  "name": "m-16vcpu-128gb-intel",
+                  "price": 1584.0,
+                  "price_per_hour": 2.357142857142857,
+                  "bandwidth": 8192.0,
+                  "memory": "131072",
+                  "processor": "16",
+                  "disk": "400",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 776,
+                  "name": "m3-16vcpu-128gb-intel",
+                  "price": 1760.0,
+                  "price_per_hour": 2.619047619047619,
+                  "bandwidth": 8192.0,
+                  "memory": "131072",
+                  "processor": "16",
+                  "disk": "1200",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 777,
+                  "name": "m-24vcpu-192gb-intel",
+                  "price": 2376.0,
+                  "price_per_hour": 3.5357142857142856,
+                  "bandwidth": 9216.0,
+                  "memory": "196608",
+                  "processor": "24",
+                  "disk": "600",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 778,
+                  "name": "m3-24vcpu-192gb-intel",
+                  "price": 2640.0,
+                  "price_per_hour": 3.9285714285714284,
+                  "bandwidth": 9216.0,
+                  "memory": "196608",
+                  "processor": "24",
+                  "disk": "1800",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 779,
+                  "name": "m-32vcpu-256gb-intel",
+                  "price": 3168.0,
+                  "price_per_hour": 4.714285714285714,
+                  "bandwidth": 10240.0,
+                  "memory": "262144",
+                  "processor": "32",
+                  "disk": "800",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 780,
+                  "name": "m3-32vcpu-256gb-intel",
+                  "price": 3520.0,
+                  "price_per_hour": 5.238095238095238,
+                  "bandwidth": 10240.0,
+                  "memory": "262144",
+                  "processor": "32",
+                  "disk": "2400",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 803,
+                  "name": "m-48vcpu-384gb-intel",
+                  "price": 4752.0,
+                  "price_per_hour": 7.071428571428571,
+                  "bandwidth": 11264.0,
+                  "memory": "393216",
+                  "processor": "48",
+                  "disk": "1200",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 805,
+                  "name": "m3-48vcpu-384gb-intel",
+                  "price": 5280.0,
+                  "price_per_hour": 7.857142857142857,
+                  "bandwidth": 11264.0,
+                  "memory": "393216",
+                  "processor": "48",
+                  "disk": "3600",
+                  "kind": "Premium Intel"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "name": "Storage-Optimized",
+          "description": "Droplets with large amounts of super fast NVMe storage, suitable for large NoSQL databases (e.g. MongoDB, Elasticsearch), time series databases, and other data warehouses.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 31,
+              "name": "Regular Intel",
+              "description": "Disk: NVMe SSD\r\nNetwork: Up to 2 Gbps",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 240,
+                  "name": "so-2vcpu-16gb",
+                  "price": 262.0,
+                  "price_per_hour": 0.3898809523809524,
+                  "bandwidth": 4096.0,
+                  "memory": "16384",
+                  "processor": "2",
+                  "disk": "300",
+                  "kind": "Storage-Optimized"
+                },
+                {
+                  "id": 242,
+                  "name": "so-4vcpu-32gb",
+                  "price": 524.0,
+                  "price_per_hour": 0.7797619047619048,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "4",
+                  "disk": "600",
+                  "kind": "Storage-Optimized"
+                },
+                {
+                  "id": 244,
+                  "name": "so-8vcpu-64gb",
+                  "price": 1048.0,
+                  "price_per_hour": 1.5595238095238095,
+                  "bandwidth": 7168.0,
+                  "memory": "65536",
+                  "processor": "8",
+                  "disk": "1200",
+                  "kind": "Storage-Optimized"
+                },
+                {
+                  "id": 246,
+                  "name": "so-16vcpu-128gb",
+                  "price": 2096.0,
+                  "price_per_hour": 3.119047619047619,
+                  "bandwidth": 8192.0,
+                  "memory": "131072",
+                  "processor": "16",
+                  "disk": "2400",
+                  "kind": "Storage-Optimized"
+                },
+                {
+                  "id": 248,
+                  "name": "so-24vcpu-192gb",
+                  "price": 3144.0,
+                  "price_per_hour": 4.678571428571429,
+                  "bandwidth": 9216.0,
+                  "memory": "196608",
+                  "processor": "24",
+                  "disk": "3600",
+                  "kind": "Storage-Optimized"
+                },
+                {
+                  "id": 250,
+                  "name": "so-32vcpu-256gb",
+                  "price": 4192.0,
+                  "price_per_hour": 6.238095238095238,
+                  "bandwidth": 10240.0,
+                  "memory": "262144",
+                  "processor": "32",
+                  "disk": "4800",
+                  "kind": "Storage-Optimized"
+                }
+              ]
+            },
+            {
+              "id": 33,
+              "name": "Premium Intel",
+              "description": "Disk: NVMe SSD\r\nNetwork: Up to 10 Gbps",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 781,
+                  "name": "so-2vcpu-16gb-intel",
+                  "price": 262.0,
+                  "price_per_hour": 0.3898809523809524,
+                  "bandwidth": 4096.0,
+                  "memory": "16384",
+                  "processor": "2",
+                  "disk": "300",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 783,
+                  "name": "so-4vcpu-32gb-intel",
+                  "price": 524.0,
+                  "price_per_hour": 0.7797619047619048,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "4",
+                  "disk": "600",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 785,
+                  "name": "so-8vcpu-64gb-intel",
+                  "price": 1048.0,
+                  "price_per_hour": 1.5595238095238095,
+                  "bandwidth": 7168.0,
+                  "memory": "65536",
+                  "processor": "8",
+                  "disk": "1200",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 787,
+                  "name": "so-16vcpu-128gb-intel",
+                  "price": 2096.0,
+                  "price_per_hour": 3.119047619047619,
+                  "bandwidth": 8192.0,
+                  "memory": "131072",
+                  "processor": "16",
+                  "disk": "2400",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 789,
+                  "name": "so-24vcpu-192gb-intel",
+                  "price": 3144.0,
+                  "price_per_hour": 4.678571428571429,
+                  "bandwidth": 9216.0,
+                  "memory": "196608",
+                  "processor": "24",
+                  "disk": "3600",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 791,
+                  "name": "so-32vcpu-256gb-intel",
+                  "price": 4192.0,
+                  "price_per_hour": 6.238095238095238,
+                  "bandwidth": 10240.0,
+                  "memory": "262144",
+                  "processor": "32",
+                  "disk": "4800",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 806,
+                  "name": "so-48vcpu-384gb-intel",
+                  "price": 6288.0,
+                  "price_per_hour": 9.357142857142858,
+                  "bandwidth": 11264.0,
+                  "memory": "393216",
+                  "processor": "48",
+                  "disk": "7000",
+                  "kind": "Premium Intel"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "Basic",
+          "description": "Basic virtual machines with a mix of memory and compute resources. Best for small projects that can handle variable levels of CPU performance, like blogs, web apps and dev/test environments.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 18,
+              "name": "Regular",
+              "description": "Disk type: SSD",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 66,
+                  "name": "1 GB",
+                  "price": 12.0,
+                  "price_per_hour": 0.017857142857142856,
+                  "bandwidth": 1024.0,
+                  "memory": "1 GB",
+                  "processor": "1",
+                  "disk": "25 GB",
+                  "kind": "Basic"
+                },
+                {
+                  "id": 732,
+                  "name": "s-1vcpu-1gb-35gb-intel",
+                  "price": 16.0,
+                  "price_per_hour": 0.023809523809523808,
+                  "bandwidth": 1024.0,
+                  "memory": "1024",
+                  "processor": "1",
+                  "disk": "35",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 68,
+                  "name": "2 GB",
+                  "price": 24.0,
+                  "price_per_hour": 0.03571428571428571,
+                  "bandwidth": 2048.0,
+                  "memory": "2 GB",
+                  "processor": "1",
+                  "disk": "50 GB",
+                  "kind": "Basic"
+                },
+                {
+                  "id": 69,
+                  "name": "2 GB",
+                  "price": 36.0,
+                  "price_per_hour": 0.05357142857142857,
+                  "bandwidth": 3072.0,
+                  "memory": "2 GB",
+                  "processor": "2",
+                  "disk": "60 GB",
+                  "kind": "Basic"
+                },
+                {
+                  "id": 70,
+                  "name": "4 GB",
+                  "price": 48.0,
+                  "price_per_hour": 0.07142857142857142,
+                  "bandwidth": 4096.0,
+                  "memory": "4 GB",
+                  "processor": "2",
+                  "disk": "80 GB",
+                  "kind": "Basic"
+                },
+                {
+                  "id": 71,
+                  "name": "8 GB",
+                  "price": 96.0,
+                  "price_per_hour": 0.14285714285714285,
+                  "bandwidth": 5120.0,
+                  "memory": "8 GB",
+                  "processor": "4",
+                  "disk": "160 GB",
+                  "kind": "Basic"
+                },
+                {
+                  "id": 233,
+                  "name": "s-8vcpu-16gb",
+                  "price": 192.0,
+                  "price_per_hour": 0.2857142857142857,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "8",
+                  "disk": "320",
+                  "kind": "Basic"
+                }
+              ]
+            },
+            {
+              "id": 19,
+              "name": "Premium Intel",
+              "description": "Disk: NVMe SSD",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 257,
+                  "name": "Intel NVMe",
+                  "price": 16.0,
+                  "price_per_hour": 0.023809523809523808,
+                  "bandwidth": 1024.0,
+                  "memory": "1024",
+                  "processor": "1 Intel CPU",
+                  "disk": "35",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 733,
+                  "name": "s-1vcpu-2gb-70gb-intel",
+                  "price": 32.0,
+                  "price_per_hour": 0.047619047619047616,
+                  "bandwidth": 2048.0,
+                  "memory": "2048",
+                  "processor": "1",
+                  "disk": "70",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 259,
+                  "name": "Intel NVMe",
+                  "price": 32.0,
+                  "price_per_hour": 0.047619047619047616,
+                  "bandwidth": 2048.0,
+                  "memory": "2048",
+                  "processor": "1 Intel CPU",
+                  "disk": "70",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 261,
+                  "name": "Intel NVMe",
+                  "price": 48.0,
+                  "price_per_hour": 0.07142857142857142,
+                  "bandwidth": 3072.0,
+                  "memory": "2048",
+                  "processor": "2 Intel CPU",
+                  "disk": "90",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 734,
+                  "name": "s-2vcpu-2gb-90gb-intel",
+                  "price": 48.0,
+                  "price_per_hour": 0.07142857142857142,
+                  "bandwidth": 3072.0,
+                  "memory": "2048",
+                  "processor": "2",
+                  "disk": "90",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 263,
+                  "name": "Intel NVMe",
+                  "price": 64.0,
+                  "price_per_hour": 0.09523809523809523,
+                  "bandwidth": 4096.0,
+                  "memory": "4096",
+                  "processor": "2 Intel CPU",
+                  "disk": "120",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 735,
+                  "name": "s-2vcpu-4gb-120gb-intel",
+                  "price": 64.0,
+                  "price_per_hour": 0.09523809523809523,
+                  "bandwidth": 4096.0,
+                  "memory": "4096",
+                  "processor": "2",
+                  "disk": "120",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 737,
+                  "name": "s-2vcpu-8gb-160gb-intel",
+                  "price": 96.0,
+                  "price_per_hour": 0.14285714285714285,
+                  "bandwidth": 5120.0,
+                  "memory": "8192",
+                  "processor": "2",
+                  "disk": "160",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 265,
+                  "name": "Intel NVMe",
+                  "price": 112.0,
+                  "price_per_hour": 0.16666666666666666,
+                  "bandwidth": 5120.0,
+                  "memory": "8192",
+                  "processor": "4 Intel CPU",
+                  "disk": "160",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 738,
+                  "name": "s-4vcpu-8gb-240gb-intel",
+                  "price": 128.0,
+                  "price_per_hour": 0.19047619047619047,
+                  "bandwidth": 6144.0,
+                  "memory": "8192",
+                  "processor": "4",
+                  "disk": "240",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 740,
+                  "name": "s-4vcpu-16gb-320gb-intel",
+                  "price": 192.0,
+                  "price_per_hour": 0.2857142857142857,
+                  "bandwidth": 8192.0,
+                  "memory": "16384",
+                  "processor": "4",
+                  "disk": "320",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 267,
+                  "name": "Intel NVMe",
+                  "price": 224.0,
+                  "price_per_hour": 0.3333333333333333,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "8 Intel CPU",
+                  "disk": "320",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 266,
+                  "name": "AMD NVMe",
+                  "price": 224.0,
+                  "price_per_hour": 0.3333333333333333,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "8 AMD CPU",
+                  "disk": "320",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 741,
+                  "name": "s-8vcpu-16gb-480gb-intel",
+                  "price": 256.0,
+                  "price_per_hour": 0.38095238095238093,
+                  "bandwidth": 9216.0,
+                  "memory": "16384",
+                  "processor": "8",
+                  "disk": "480",
+                  "kind": "Premium Intel"
+                },
+                {
+                  "id": 743,
+                  "name": "s-8vcpu-32gb-640gb-intel",
+                  "price": 384.0,
+                  "price_per_hour": 0.5714285714285714,
+                  "bandwidth": 10240.0,
+                  "memory": "32768",
+                  "processor": "8",
+                  "disk": "640",
+                  "kind": "Premium Intel"
+                }
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Premium AMD",
+              "description": "Disk: NVMe SSD",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 256,
+                  "name": "AMD NVMe",
+                  "price": 14.0,
+                  "price_per_hour": 0.020833333333333332,
+                  "bandwidth": 1024.0,
+                  "memory": "1024",
+                  "processor": "1 AMD CPU",
+                  "disk": "25",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 258,
+                  "name": "AMD NVMe",
+                  "price": 28.0,
+                  "price_per_hour": 0.041666666666666664,
+                  "bandwidth": 2048.0,
+                  "memory": "2048",
+                  "processor": "1 AMD CPU",
+                  "disk": "50",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 260,
+                  "name": "AMD NVMe",
+                  "price": 42.0,
+                  "price_per_hour": 0.0625,
+                  "bandwidth": 3072.0,
+                  "memory": "2048",
+                  "processor": "2 AMD CPU",
+                  "disk": "60",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 262,
+                  "name": "AMD NVMe",
+                  "price": 56.0,
+                  "price_per_hour": 0.08333333333333333,
+                  "bandwidth": 4096.0,
+                  "memory": "4096",
+                  "processor": "2 AMD CPU",
+                  "disk": "80",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 736,
+                  "name": "s-2vcpu-8gb-amd",
+                  "price": 84.0,
+                  "price_per_hour": 0.125,
+                  "bandwidth": 5120.0,
+                  "memory": "8192",
+                  "processor": "2",
+                  "disk": "100",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 264,
+                  "name": "AMD NVMe",
+                  "price": 112.0,
+                  "price_per_hour": 0.16666666666666666,
+                  "bandwidth": 5120.0,
+                  "memory": "8192",
+                  "processor": "4 AMD CPU",
+                  "disk": "160",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 739,
+                  "name": "s-4vcpu-16gb-amd",
+                  "price": 168.0,
+                  "price_per_hour": 0.25,
+                  "bandwidth": 8192.0,
+                  "memory": "16384",
+                  "processor": "4",
+                  "disk": "200",
+                  "kind": "Premium AMD"
+                },
+                {
+                  "id": 742,
+                  "name": "s-8vcpu-32gb-amd",
+                  "price": 336.0,
+                  "price_per_hour": 0.5,
+                  "bandwidth": 10240.0,
+                  "memory": "32768",
+                  "processor": "8",
+                  "disk": "400",
+                  "kind": "Premium AMD"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "linode",
+      "regions": 34,
+      "size_categories": [
+        {
+          "id": 34,
+          "name": "Dedicated CPU",
+          "description": "Dedicated CPU instances are good for full-duty workloads where consistent performance is important.\r\n\r\n",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 35,
+              "name": "Dedicated",
+              "description": "",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 111,
+                  "name": "Dedicated CPU 4GB",
+                  "price": 72.0,
+                  "price_per_hour": 0.10714285714285714,
+                  "bandwidth": 4000.0,
+                  "memory": "4 GB",
+                  "processor": "2 Cores",
+                  "disk": "80 GB",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 112,
+                  "name": "Dedicated CPU 8GB",
+                  "price": 144.0,
+                  "price_per_hour": 0.21428571428571427,
+                  "bandwidth": 5000.0,
+                  "memory": "8 GB",
+                  "processor": "4 Cores",
+                  "disk": "160 GB",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 113,
+                  "name": "Dedicated CPU 16GB",
+                  "price": 288.0,
+                  "price_per_hour": 0.42857142857142855,
+                  "bandwidth": 6000.0,
+                  "memory": "16 GB",
+                  "processor": "8 Cores",
+                  "disk": "320 GB",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 114,
+                  "name": "Dedicated CPU 32GB",
+                  "price": 576.0,
+                  "price_per_hour": 0.8571428571428571,
+                  "bandwidth": 7000.0,
+                  "memory": "32 GB",
+                  "processor": "16 Cores",
+                  "disk": "640 GB",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 115,
+                  "name": "Dedicated CPU 64GB",
+                  "price": 1152.0,
+                  "price_per_hour": 1.7142857142857142,
+                  "bandwidth": 8000.0,
+                  "memory": "64 GB",
+                  "processor": "32 Cores",
+                  "disk": "1280 GB",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 116,
+                  "name": "Dedicated CPU 96GB",
+                  "price": 1728.0,
+                  "price_per_hour": 2.5714285714285716,
+                  "bandwidth": 9000.0,
+                  "memory": "96 GB",
+                  "processor": "48 Cores",
+                  "disk": "1920 GB",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 211,
+                  "name": "g6-dedicated-50",
+                  "price": 2304.0,
+                  "price_per_hour": 3.4285714285714284,
+                  "bandwidth": 10000.0,
+                  "memory": "131072",
+                  "processor": "50 Cores",
+                  "disk": "2560000",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 212,
+                  "name": "g6-dedicated-56",
+                  "price": 4608.0,
+                  "price_per_hour": 6.857142857142857,
+                  "bandwidth": 11000.0,
+                  "memory": "262144",
+                  "processor": "56 Cores",
+                  "disk": "5120000",
+                  "kind": "Dedicated CPU"
+                },
+                {
+                  "id": 213,
+                  "name": "g6-dedicated-64",
+                  "price": 9216.0,
+                  "price_per_hour": 13.714285714285714,
+                  "bandwidth": 11.71875,
+                  "memory": "524288",
+                  "processor": "64 Cores",
+                  "disk": "7372800",
+                  "kind": "Dedicated CPU"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "name": "Shared CPU",
+          "description": "Shared CPU instances are good for medium-duty workloads and are a good mix of performance, resources, and price.\r\n\r\n",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 37,
+              "name": "Nanode",
+              "description": "",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 94,
+                  "name": "Nanode 1GB",
+                  "price": 10.0,
+                  "price_per_hour": 0.01488095238095238,
+                  "bandwidth": 1000.0,
+                  "memory": "1 GB",
+                  "processor": "1 Cores",
+                  "disk": "25 GB",
+                  "kind": "Nanode"
+                }
+              ]
+            },
+            {
+              "id": 38,
+              "name": "Linode",
+              "description": "",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 95,
+                  "name": "Linode 2GB",
+                  "price": 24.0,
+                  "price_per_hour": 0.03571428571428571,
+                  "bandwidth": 2000.0,
+                  "memory": "2 GB",
+                  "processor": "1 Cores",
+                  "disk": "50 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 96,
+                  "name": "Linode 4GB",
+                  "price": 48.0,
+                  "price_per_hour": 0.07142857142857142,
+                  "bandwidth": 4000.0,
+                  "memory": "4 GB",
+                  "processor": "2 Cores",
+                  "disk": "80 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 97,
+                  "name": "Linode 8GB",
+                  "price": 96.0,
+                  "price_per_hour": 0.14285714285714285,
+                  "bandwidth": 5000.0,
+                  "memory": "8 GB",
+                  "processor": "4 Cores",
+                  "disk": "160 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 98,
+                  "name": "Linode 16GB",
+                  "price": 192.0,
+                  "price_per_hour": 0.2857142857142857,
+                  "bandwidth": 8000.0,
+                  "memory": "16 GB",
+                  "processor": "6 Cores",
+                  "disk": "320 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 99,
+                  "name": "Linode 32GB",
+                  "price": 384.0,
+                  "price_per_hour": 0.5714285714285714,
+                  "bandwidth": 16000.0,
+                  "memory": "32 GB",
+                  "processor": "8 Cores",
+                  "disk": "640 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 100,
+                  "name": "Linode 64GB",
+                  "price": 768.0,
+                  "price_per_hour": 1.1428571428571428,
+                  "bandwidth": 20000.0,
+                  "memory": "64 GB",
+                  "processor": "16 Cores",
+                  "disk": "1280 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 101,
+                  "name": "Linode 96GB",
+                  "price": 1152.0,
+                  "price_per_hour": 1.7142857142857142,
+                  "bandwidth": 20000.0,
+                  "memory": "96 GB",
+                  "processor": "20 Cores",
+                  "disk": "1920 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 102,
+                  "name": "Linode 128GB",
+                  "price": 1536.0,
+                  "price_per_hour": 2.2857142857142856,
+                  "bandwidth": 20000.0,
+                  "memory": "128 GB",
+                  "processor": "24 Cores",
+                  "disk": "2560 GB",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 103,
+                  "name": "Linode 192GB",
+                  "price": 2304.0,
+                  "price_per_hour": 3.4285714285714284,
+                  "bandwidth": 20000.0,
+                  "memory": "192 GB",
+                  "processor": "32 Cores",
+                  "disk": "3840 GB",
+                  "kind": "Standard"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "name": "High Memory",
+          "description": "High Memory instances favor RAM over other resources, and can be good for memory hungry use cases like caching and in-memory databases. All High Memory plans use dedicated CPU cores.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 40,
+              "name": "Linode",
+              "description": "",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 206,
+                  "name": "g7-highmem-1",
+                  "price": 120.0,
+                  "price_per_hour": 0.17857142857142858,
+                  "bandwidth": 5000.0,
+                  "memory": "24576",
+                  "processor": "1 Cores",
+                  "disk": "20480",
+                  "kind": "High Memory"
+                },
+                {
+                  "id": 207,
+                  "name": "g7-highmem-2",
+                  "price": 239.0,
+                  "price_per_hour": 0.3556547619047619,
+                  "bandwidth": 6000.0,
+                  "memory": "49152",
+                  "processor": "2 Cores",
+                  "disk": "40960",
+                  "kind": "High Memory"
+                },
+                {
+                  "id": 208,
+                  "name": "g7-highmem-4",
+                  "price": 480.0,
+                  "price_per_hour": 0.7142857142857143,
+                  "bandwidth": 7000.0,
+                  "memory": "92160",
+                  "processor": "4 Cores",
+                  "disk": "92160",
+                  "kind": "High Memory"
+                },
+                {
+                  "id": 209,
+                  "name": "g7-highmem-8",
+                  "price": 960.0,
+                  "price_per_hour": 1.4285714285714286,
+                  "bandwidth": 8000.0,
+                  "memory": "153600",
+                  "processor": "8 Cores",
+                  "disk": "204800",
+                  "kind": "High Memory"
+                },
+                {
+                  "id": 210,
+                  "name": "g7-highmem-16",
+                  "price": 1920.0,
+                  "price_per_hour": 2.857142857142857,
+                  "bandwidth": 9000.0,
+                  "memory": "307200",
+                  "processor": "16 Cores",
+                  "disk": "348160",
+                  "kind": "High Memory"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "name": "Premium CPU",
+          "description": "Premium CPU instances guarantee a minimum processor generation of AMD EPYC™ Milan or newer to ensure consistent high performance for more demanding workloads.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 42,
+              "name": "Premium",
+              "description": "",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 718,
+                  "name": "g7-premium-2",
+                  "price": 86.0,
+                  "price_per_hour": 0.12797619047619047,
+                  "bandwidth": 4000.0,
+                  "memory": "4096",
+                  "processor": "2 Cores",
+                  "disk": "81920",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 719,
+                  "name": "g7-premium-4",
+                  "price": 172.0,
+                  "price_per_hour": 0.25595238095238093,
+                  "bandwidth": 5000.0,
+                  "memory": "8192",
+                  "processor": "4 Cores",
+                  "disk": "163840",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 720,
+                  "name": "g7-premium-8",
+                  "price": 346.0,
+                  "price_per_hour": 0.5148809523809523,
+                  "bandwidth": 6000.0,
+                  "memory": "16384",
+                  "processor": "8 Cores",
+                  "disk": "327680",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 721,
+                  "name": "g7-premium-16",
+                  "price": 692.0,
+                  "price_per_hour": 1.0297619047619047,
+                  "bandwidth": 7000.0,
+                  "memory": "32768",
+                  "processor": "16 Cores",
+                  "disk": "655360",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 722,
+                  "name": "g7-premium-32",
+                  "price": 1382.0,
+                  "price_per_hour": 2.056547619047619,
+                  "bandwidth": 8000.0,
+                  "memory": "65536",
+                  "processor": "32 Cores",
+                  "disk": "1310720",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 723,
+                  "name": "g7-premium-48",
+                  "price": 2074.0,
+                  "price_per_hour": 3.0863095238095237,
+                  "bandwidth": 9000.0,
+                  "memory": "98304",
+                  "processor": "48 Cores",
+                  "disk": "1966080",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 724,
+                  "name": "g7-premium-50",
+                  "price": 2764.0,
+                  "price_per_hour": 4.113095238095238,
+                  "bandwidth": 10000.0,
+                  "memory": "131072",
+                  "processor": "50 Cores",
+                  "disk": "2560000",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 725,
+                  "name": "g7-premium-56",
+                  "price": 5530.0,
+                  "price_per_hour": 8.229166666666666,
+                  "bandwidth": 11000.0,
+                  "memory": "262144",
+                  "processor": "56 Cores",
+                  "disk": "5120000",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 726,
+                  "name": "g7-premium-64",
+                  "price": 11060.0,
+                  "price_per_hour": 16.458333333333332,
+                  "bandwidth": 11.71875,
+                  "memory": "524288",
+                  "processor": "64 Cores",
+                  "disk": "7372800",
+                  "kind": "Standard"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "name": "GPU",
+          "description": "Linodes with dedicated GPUs accelerate highly specialized applications such as machine learning, AI, and video transcoding.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 44,
+              "name": "NVIDIA RTX 4000 Ada",
+              "description": "",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 820,
+                  "name": "g2-gpu-rtx4000a1-s",
+                  "price": 700.0,
+                  "price_per_hour": 1.0416666666666667,
+                  "bandwidth": 0.0,
+                  "memory": "16384",
+                  "processor": "4 Cores",
+                  "disk": "524288",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 821,
+                  "name": "g2-gpu-rtx4000a1-m",
+                  "price": 892.0,
+                  "price_per_hour": 1.3273809523809523,
+                  "bandwidth": 0.0,
+                  "memory": "32768",
+                  "processor": "8 Cores",
+                  "disk": "524288",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 822,
+                  "name": "g2-gpu-rtx4000a1-l",
+                  "price": 1276.0,
+                  "price_per_hour": 1.8988095238095237,
+                  "bandwidth": 0.0,
+                  "memory": "65536",
+                  "processor": "16 Cores",
+                  "disk": "524288",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 826,
+                  "name": "g2-gpu-rtx4000a2-hs",
+                  "price": 1984.0,
+                  "price_per_hour": 2.9523809523809526,
+                  "bandwidth": 0.0,
+                  "memory": "65536",
+                  "processor": "16 Cores",
+                  "disk": "2097152",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 823,
+                  "name": "g2-gpu-rtx4000a1-xl",
+                  "price": 2041.0,
+                  "price_per_hour": 3.037202380952381,
+                  "bandwidth": 0.0,
+                  "memory": "131072",
+                  "processor": "32 Cores",
+                  "disk": "524288",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 827,
+                  "name": "g2-gpu-rtx4000a4-s",
+                  "price": 3952.0,
+                  "price_per_hour": 5.880952380952381,
+                  "bandwidth": 0.0,
+                  "memory": "131072",
+                  "processor": "32 Cores",
+                  "disk": "2097152",
+                  "kind": "Standard"
+                },
+                {
+                  "id": 828,
+                  "name": "g2-gpu-rtx4000a4-m",
+                  "price": 4768.0,
+                  "price_per_hour": 7.095238095238095,
+                  "bandwidth": 0.0,
+                  "memory": "200704",
+                  "processor": "48 Cores",
+                  "disk": "2097152",
+                  "kind": "Standard"
+                }
+              ]
+            },
+            {
+              "id": 45,
+              "name": "NVIDIA Quadro RTX 6000",
+              "description": "",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 131,
+                  "name": "GPU 32GB + RTX6000 GPU x1",
+                  "price": 2000.0,
+                  "price_per_hour": 2.9761904761904763,
+                  "bandwidth": 16000.0,
+                  "memory": "32 GB",
+                  "processor": "8 Cores",
+                  "disk": "640 GB",
+                  "kind": "GPU"
+                },
+                {
+                  "id": 132,
+                  "name": "GPU 64GB + RTX6000 GPU x2",
+                  "price": 4000.0,
+                  "price_per_hour": 5.9523809523809526,
+                  "bandwidth": 20000.0,
+                  "memory": "64 GB",
+                  "processor": "16 Cores",
+                  "disk": "1280 GB",
+                  "kind": "GPU"
+                },
+                {
+                  "id": 133,
+                  "name": "GPU 96GB + RTX6000 GPU x3",
+                  "price": 6000.0,
+                  "price_per_hour": 8.928571428571429,
+                  "bandwidth": 20000.0,
+                  "memory": "96 GB",
+                  "processor": "20 Cores",
+                  "disk": "1920 GB",
+                  "kind": "GPU"
+                },
+                {
+                  "id": 134,
+                  "name": "GPU 128GB + RTX6000 GPU x4",
+                  "price": 8000.0,
+                  "price_per_hour": 11.904761904761905,
+                  "bandwidth": 20000.0,
+                  "memory": "128 GB",
+                  "processor": "24 Cores",
+                  "disk": "2560 GB",
+                  "kind": "GPU"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "vultr",
+      "regions": 36,
+      "size_categories": [
+        {
+          "id": 1,
+          "name": "Optimized Cloud Compute - Dedicated CPU",
+          "description": "Virtual machines for more demanding business apps, e.g. production websites, CI/CD, video transcoding, or larger databases.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 4,
+              "name": "General Purpose",
+              "description": "Often a good starting point, these VMs provide a typical balance of CPU, RAM, and NVMe SSD resources.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 591,
+                  "name": "voc-g-1c-4gb-30s-amd",
+                  "price": 60.0,
+                  "price_per_hour": 0.08928571428571429,
+                  "bandwidth": 4096.0,
+                  "memory": "4096",
+                  "processor": "1 Core",
+                  "disk": "30 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 597,
+                  "name": "voc-g-2c-8gb-50s-amd",
+                  "price": 120.0,
+                  "price_per_hour": 0.17857142857142858,
+                  "bandwidth": 5120.0,
+                  "memory": "8192",
+                  "processor": "2 Cores",
+                  "disk": "50 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 603,
+                  "name": "voc-g-4c-16gb-80s-amd",
+                  "price": 240.0,
+                  "price_per_hour": 0.35714285714285715,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "4 Cores",
+                  "disk": "80 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 613,
+                  "name": "voc-g-8c-32gb-160s-amd",
+                  "price": 480.0,
+                  "price_per_hour": 0.7142857142857143,
+                  "bandwidth": 7168.0,
+                  "memory": "32768",
+                  "processor": "8 Cores",
+                  "disk": "160 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 625,
+                  "name": "voc-g-16c-64gb-320s-amd",
+                  "price": 960.0,
+                  "price_per_hour": 1.4285714285714286,
+                  "bandwidth": 8192.0,
+                  "memory": "65536",
+                  "processor": "16 Cores",
+                  "disk": "320 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 635,
+                  "name": "voc-g-24c-96gb-480s-amd",
+                  "price": 1440.0,
+                  "price_per_hour": 2.142857142857143,
+                  "bandwidth": 9216.0,
+                  "memory": "98304",
+                  "processor": "24 Cores",
+                  "disk": "480 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 643,
+                  "name": "voc-g-32c-128gb-640s-amd",
+                  "price": 1920.0,
+                  "price_per_hour": 2.857142857142857,
+                  "bandwidth": 9216.0,
+                  "memory": "131072",
+                  "processor": "32 Cores",
+                  "disk": "640 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 645,
+                  "name": "voc-g-40c-160gb-768s-amd",
+                  "price": 2400.0,
+                  "price_per_hour": 3.5714285714285716,
+                  "bandwidth": 10240.0,
+                  "memory": "163840",
+                  "processor": "40 Cores",
+                  "disk": "768 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 655,
+                  "name": "voc-g-64c-192gb-960s-amd",
+                  "price": 3840.0,
+                  "price_per_hour": 5.714285714285714,
+                  "bandwidth": 11264.0,
+                  "memory": "196608",
+                  "processor": "64 Cores",
+                  "disk": "960 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                },
+                {
+                  "id": 663,
+                  "name": "voc-g-96c-256gb-1280s-amd",
+                  "price": 7680.0,
+                  "price_per_hour": 11.428571428571429,
+                  "bandwidth": 12288.0,
+                  "memory": "261120",
+                  "processor": "96 Cores",
+                  "disk": "1280 GB",
+                  "kind": "General Purpose Optimized Cloud"
+                }
+              ]
+            },
+            {
+              "id": 5,
+              "name": "CPU Optimized",
+              "description": "For compute bound applications, these VMs provide proportionally more CPU than they do RAM and NVMe SSD.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 589,
+                  "name": "voc-c-1c-2gb-25s-amd",
+                  "price": 56.0,
+                  "price_per_hour": 0.08333333333333333,
+                  "bandwidth": 4096.0,
+                  "memory": "2048",
+                  "processor": "1 Core",
+                  "disk": "25 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 595,
+                  "name": "voc-c-2c-4gb-50s-amd",
+                  "price": 80.0,
+                  "price_per_hour": 0.11904761904761904,
+                  "bandwidth": 5120.0,
+                  "memory": "4096",
+                  "processor": "2 Cores",
+                  "disk": "50 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 599,
+                  "name": "voc-c-2c-4gb-75s-amd",
+                  "price": 90.0,
+                  "price_per_hour": 0.13392857142857142,
+                  "bandwidth": 5120.0,
+                  "memory": "4096",
+                  "processor": "2 Cores",
+                  "disk": "75 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 601,
+                  "name": "voc-c-4c-8gb-75s-amd",
+                  "price": 160.0,
+                  "price_per_hour": 0.23809523809523808,
+                  "bandwidth": 6144.0,
+                  "memory": "8192",
+                  "processor": "4 Cores",
+                  "disk": "75 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 609,
+                  "name": "voc-c-4c-8gb-150s-amd",
+                  "price": 180.0,
+                  "price_per_hour": 0.26785714285714285,
+                  "bandwidth": 6144.0,
+                  "memory": "8192",
+                  "processor": "4 Cores",
+                  "disk": "150 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 611,
+                  "name": "voc-c-8c-16gb-150s-amd",
+                  "price": 320.0,
+                  "price_per_hour": 0.47619047619047616,
+                  "bandwidth": 7168.0,
+                  "memory": "16384",
+                  "processor": "8 Cores",
+                  "disk": "150 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 619,
+                  "name": "voc-c-8c-16gb-300s-amd",
+                  "price": 360.0,
+                  "price_per_hour": 0.5357142857142857,
+                  "bandwidth": 7168.0,
+                  "memory": "16384",
+                  "processor": "8 Cores",
+                  "disk": "300 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 621,
+                  "name": "voc-c-16c-32gb-300s-amd",
+                  "price": 640.0,
+                  "price_per_hour": 0.9523809523809523,
+                  "bandwidth": 8192.0,
+                  "memory": "32768",
+                  "processor": "16 Cores",
+                  "disk": "300 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 637,
+                  "name": "voc-c-16c-32gb-500s-amd",
+                  "price": 720.0,
+                  "price_per_hour": 1.0714285714285714,
+                  "bandwidth": 8192.0,
+                  "memory": "32768",
+                  "processor": "16 Cores",
+                  "disk": "500 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 639,
+                  "name": "voc-c-32c-64gb-500s-amd",
+                  "price": 1280.0,
+                  "price_per_hour": 1.9047619047619047,
+                  "bandwidth": 9216.0,
+                  "memory": "65536",
+                  "processor": "32 Cores",
+                  "disk": "500 GB",
+                  "kind": "CPU Optimized Cloud"
+                },
+                {
+                  "id": 657,
+                  "name": "voc-c-32c-64gb-1000s-amd",
+                  "price": 1440.0,
+                  "price_per_hour": 2.142857142857143,
+                  "bandwidth": 10240.0,
+                  "memory": "65536",
+                  "processor": "32 Cores",
+                  "disk": "1000 GB",
+                  "kind": "CPU Optimized Cloud"
+                }
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Memory Optimized",
+              "description": "For memory bound applications, these VMs provide proportionally more RAM than they do CPU and NVMe SSD.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 593,
+                  "name": "voc-m-1c-8gb-50s-amd",
+                  "price": 80.0,
+                  "price_per_hour": 0.11904761904761904,
+                  "bandwidth": 5120.0,
+                  "memory": "8192",
+                  "processor": "1 Core",
+                  "disk": "50 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 605,
+                  "name": "voc-m-2c-16gb-100s-amd",
+                  "price": 160.0,
+                  "price_per_hour": 0.23809523809523808,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "2 Cores",
+                  "disk": "100 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 615,
+                  "name": "voc-m-2c-16gb-200s-amd",
+                  "price": 200.0,
+                  "price_per_hour": 0.2976190476190476,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "2 Cores",
+                  "disk": "200 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 627,
+                  "name": "voc-m-2c-16gb-400s-amd",
+                  "price": 250.0,
+                  "price_per_hour": 0.37202380952380953,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "2 Cores",
+                  "disk": "400 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 617,
+                  "name": "voc-m-4c-32gb-200s-amd",
+                  "price": 320.0,
+                  "price_per_hour": 0.47619047619047616,
+                  "bandwidth": 8192.0,
+                  "memory": "32768",
+                  "processor": "4 Cores",
+                  "disk": "200 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 629,
+                  "name": "voc-m-4c-32gb-400s-amd",
+                  "price": 390.0,
+                  "price_per_hour": 0.5803571428571429,
+                  "bandwidth": 8192.0,
+                  "memory": "32768",
+                  "processor": "4 Cores",
+                  "disk": "400 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 647,
+                  "name": "voc-m-4c-32gb-800s-amd",
+                  "price": 500.0,
+                  "price_per_hour": 0.7440476190476191,
+                  "bandwidth": 8192.0,
+                  "memory": "32768",
+                  "processor": "4 Cores",
+                  "disk": "800 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 631,
+                  "name": "voc-m-8c-64gb-400s-amd",
+                  "price": 640.0,
+                  "price_per_hour": 0.9523809523809523,
+                  "bandwidth": 9216.0,
+                  "memory": "65536",
+                  "processor": "8 Cores",
+                  "disk": "400 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 649,
+                  "name": "voc-m-8c-64gb-800s-amd",
+                  "price": 780.0,
+                  "price_per_hour": 1.1607142857142858,
+                  "bandwidth": 9216.0,
+                  "memory": "65536",
+                  "processor": "8 Cores",
+                  "disk": "800 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 665,
+                  "name": "voc-m-8c-64gb-1600s-amd",
+                  "price": 1000.0,
+                  "price_per_hour": 1.4880952380952381,
+                  "bandwidth": 9216.0,
+                  "memory": "65536",
+                  "processor": "8 Cores",
+                  "disk": "1600 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 651,
+                  "name": "voc-m-16c-128gb-800s-amd",
+                  "price": 1280.0,
+                  "price_per_hour": 1.9047619047619047,
+                  "bandwidth": 10240.0,
+                  "memory": "131072",
+                  "processor": "16 Cores",
+                  "disk": "800 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 667,
+                  "name": "voc-m-16c-128gb-1600s-amd",
+                  "price": 1570.0,
+                  "price_per_hour": 2.3363095238095237,
+                  "bandwidth": 10240.0,
+                  "memory": "131072",
+                  "processor": "16 Cores",
+                  "disk": "1600 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 659,
+                  "name": "voc-m-24c-192gb-1200s-amd",
+                  "price": 1920.0,
+                  "price_per_hour": 2.857142857142857,
+                  "bandwidth": 11264.0,
+                  "memory": "196608",
+                  "processor": "24 Cores",
+                  "disk": "1200 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 677,
+                  "name": "voc-m-16c-128gb-3200s-amd",
+                  "price": 2000.0,
+                  "price_per_hour": 2.9761904761904763,
+                  "bandwidth": 10240.0,
+                  "memory": "131072",
+                  "processor": "16 Cores",
+                  "disk": "3200 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 673,
+                  "name": "voc-m-24c-192gb-2400s-amd",
+                  "price": 2350.0,
+                  "price_per_hour": 3.4970238095238093,
+                  "bandwidth": 11264.0,
+                  "memory": "196608",
+                  "processor": "24 Cores",
+                  "disk": "2400 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 669,
+                  "name": "voc-m-32c-256gb-1600s-amd",
+                  "price": 2560.0,
+                  "price_per_hour": 3.8095238095238093,
+                  "bandwidth": 12288.0,
+                  "memory": "262144",
+                  "processor": "32 Cores",
+                  "disk": "1600 GB",
+                  "kind": "Memory Optimized Cloud"
+                },
+                {
+                  "id": 679,
+                  "name": "voc-m-32c-256gb-3200s-amd",
+                  "price": 3130.0,
+                  "price_per_hour": 4.657738095238095,
+                  "bandwidth": 12288.0,
+                  "memory": "262144",
+                  "processor": "32 Cores",
+                  "disk": "3200 GB",
+                  "kind": "Memory Optimized Cloud"
+                }
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Storage Optimized",
+              "description": "These VMs provide especially generous amounts of NVMe SSD storage to accompany a typical balance of CPU and RAM.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 607,
+                  "name": "voc-s-1c-8gb-150s-amd",
+                  "price": 150.0,
+                  "price_per_hour": 0.22321428571428573,
+                  "bandwidth": 4096.0,
+                  "memory": "8192",
+                  "processor": "1 Core",
+                  "disk": "150 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 623,
+                  "name": "voc-s-2c-16gb-320s-amd",
+                  "price": 250.0,
+                  "price_per_hour": 0.37202380952380953,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "2 Cores",
+                  "disk": "320 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 633,
+                  "name": "voc-s-2c-16gb-480s-amd",
+                  "price": 310.0,
+                  "price_per_hour": 0.46130952380952384,
+                  "bandwidth": 6144.0,
+                  "memory": "16384",
+                  "processor": "2 Cores",
+                  "disk": "480 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 641,
+                  "name": "voc-s-4c-32gb-640s-amd",
+                  "price": 500.0,
+                  "price_per_hour": 0.7440476190476191,
+                  "bandwidth": 7168.0,
+                  "memory": "32768",
+                  "processor": "4 Cores",
+                  "disk": "640 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 653,
+                  "name": "voc-s-4c-32gb-960s-amd",
+                  "price": 620.0,
+                  "price_per_hour": 0.9226190476190477,
+                  "bandwidth": 7168.0,
+                  "memory": "32768",
+                  "processor": "4 Cores",
+                  "disk": "960 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 661,
+                  "name": "voc-s-8c-64gb-1280s-amd",
+                  "price": 1000.0,
+                  "price_per_hour": 1.4880952380952381,
+                  "bandwidth": 8192.0,
+                  "memory": "65536",
+                  "processor": "8 Cores",
+                  "disk": "1280 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 671,
+                  "name": "voc-s-8c-64gb-1920s-amd",
+                  "price": 1240.0,
+                  "price_per_hour": 1.8452380952380953,
+                  "bandwidth": 8192.0,
+                  "memory": "65536",
+                  "processor": "8 Cores",
+                  "disk": "1920 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 675,
+                  "name": "voc-s-16c-128gb-2560s-amd",
+                  "price": 2000.0,
+                  "price_per_hour": 2.9761904761904763,
+                  "bandwidth": 9216.0,
+                  "memory": "131072",
+                  "processor": "16 Cores",
+                  "disk": "2560 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 681,
+                  "name": "voc-s-16c-128gb-3840s-amd",
+                  "price": 2480.0,
+                  "price_per_hour": 3.6904761904761907,
+                  "bandwidth": 9216.0,
+                  "memory": "131072",
+                  "processor": "16 Cores",
+                  "disk": "3840 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 683,
+                  "name": "voc-s-24c-192gb-3840s-amd",
+                  "price": 3000.0,
+                  "price_per_hour": 4.464285714285714,
+                  "bandwidth": 10240.0,
+                  "memory": "196608",
+                  "processor": "24 Cores",
+                  "disk": "3840 GB",
+                  "kind": "Storage Optimized Cloud"
+                },
+                {
+                  "id": 727,
+                  "name": "voc-s-32c-256gb-5760s-amd",
+                  "price": 4000.0,
+                  "price_per_hour": 5.9523809523809526,
+                  "bandwidth": 12288.0,
+                  "memory": "262144",
+                  "processor": "32 Cores",
+                  "disk": "5760 GB",
+                  "kind": "Storage Optimized Cloud"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Cloud Compute - Shared CPU",
+          "description": "Virtual machines for apps with bursty performance, e.g. low traffic websites, blogs, CMS, dev/test environments, and small databases.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 9,
+              "name": "AMD High Performance",
+              "description": "Powered by latest generation AMD EPYC CPUs and NVMe SSD.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 557,
+                  "name": "vhp-1c-1gb-amd",
+                  "price": 12.0,
+                  "price_per_hour": 0.017857142857142856,
+                  "bandwidth": 2048.0,
+                  "memory": "1024",
+                  "processor": "1 Core",
+                  "disk": "25",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 559,
+                  "name": "vhp-1c-2gb-amd",
+                  "price": 24.0,
+                  "price_per_hour": 0.03571428571428571,
+                  "bandwidth": 3072.0,
+                  "memory": "2048",
+                  "processor": "1 Core",
+                  "disk": "50",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 561,
+                  "name": "vhp-2c-2gb-amd",
+                  "price": 36.0,
+                  "price_per_hour": 0.05357142857142857,
+                  "bandwidth": 4096.0,
+                  "memory": "2048",
+                  "processor": "2 Cores",
+                  "disk": "60",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 563,
+                  "name": "vhp-2c-4gb-amd",
+                  "price": 48.0,
+                  "price_per_hour": 0.07142857142857142,
+                  "bandwidth": 5120.0,
+                  "memory": "4096",
+                  "processor": "2 Cores",
+                  "disk": "100",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 565,
+                  "name": "vhp-4c-8gb-amd",
+                  "price": 96.0,
+                  "price_per_hour": 0.14285714285714285,
+                  "bandwidth": 6144.0,
+                  "memory": "8192",
+                  "processor": "4 Cores",
+                  "disk": "180",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 567,
+                  "name": "vhp-4c-12gb-amd",
+                  "price": 144.0,
+                  "price_per_hour": 0.21428571428571427,
+                  "bandwidth": 7168.0,
+                  "memory": "12288",
+                  "processor": "4 Cores",
+                  "disk": "260",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 569,
+                  "name": "vhp-8c-16gb-amd",
+                  "price": 192.0,
+                  "price_per_hour": 0.2857142857142857,
+                  "bandwidth": 8192.0,
+                  "memory": "16384",
+                  "processor": "8 Cores",
+                  "disk": "350",
+                  "kind": "High Performance"
+                }
+              ]
+            },
+            {
+              "id": 10,
+              "name": "Intel High Performance",
+              "description": "Powered by new generations of Intel Xeon CPUs and NVMe SSD.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 573,
+                  "name": "vhp-1c-1gb-intel",
+                  "price": 12.0,
+                  "price_per_hour": 0.017857142857142856,
+                  "bandwidth": 2048.0,
+                  "memory": "1024",
+                  "processor": "1 Core",
+                  "disk": "25",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 575,
+                  "name": "vhp-1c-2gb-intel",
+                  "price": 24.0,
+                  "price_per_hour": 0.03571428571428571,
+                  "bandwidth": 3072.0,
+                  "memory": "2048",
+                  "processor": "1 Core",
+                  "disk": "50",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 577,
+                  "name": "vhp-2c-2gb-intel",
+                  "price": 36.0,
+                  "price_per_hour": 0.05357142857142857,
+                  "bandwidth": 4096.0,
+                  "memory": "2048",
+                  "processor": "2 Cores",
+                  "disk": "60",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 579,
+                  "name": "vhp-2c-4gb-intel",
+                  "price": 48.0,
+                  "price_per_hour": 0.07142857142857142,
+                  "bandwidth": 5120.0,
+                  "memory": "4096",
+                  "processor": "2 Cores",
+                  "disk": "100",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 581,
+                  "name": "vhp-4c-8gb-intel",
+                  "price": 96.0,
+                  "price_per_hour": 0.14285714285714285,
+                  "bandwidth": 6144.0,
+                  "memory": "8192",
+                  "processor": "4 Cores",
+                  "disk": "180",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 583,
+                  "name": "vhp-4c-12gb-intel",
+                  "price": 144.0,
+                  "price_per_hour": 0.21428571428571427,
+                  "bandwidth": 7168.0,
+                  "memory": "12288",
+                  "processor": "4 Cores",
+                  "disk": "260",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 585,
+                  "name": "vhp-8c-16gb-intel",
+                  "price": 192.0,
+                  "price_per_hour": 0.2857142857142857,
+                  "bandwidth": 8192.0,
+                  "memory": "16384",
+                  "processor": "8 Cores",
+                  "disk": "350",
+                  "kind": "High Performance"
+                },
+                {
+                  "id": 587,
+                  "name": "vhp-12c-24gb-intel",
+                  "price": 288.0,
+                  "price_per_hour": 0.42857142857142855,
+                  "bandwidth": 12288.0,
+                  "memory": "24576",
+                  "processor": "12 Cores",
+                  "disk": "500",
+                  "kind": "High Performance"
+                }
+              ]
+            },
+            {
+              "id": 11,
+              "name": "High Frequency",
+              "description": "Powered by 3GHz+ Intel Xeon CPUs and NVMe SSD.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 227,
+                  "name": "401-HIGHFREQUENCY",
+                  "price": 24.0,
+                  "price_per_hour": 0.03571428571428571,
+                  "bandwidth": 2048.0,
+                  "memory": "2048",
+                  "processor": "1 Core",
+                  "disk": "64 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 268,
+                  "name": "408-HIGHFREQUENCY",
+                  "price": 36.0,
+                  "price_per_hour": 0.05357142857142857,
+                  "bandwidth": 3072.0,
+                  "memory": "2048",
+                  "processor": "2 Cores",
+                  "disk": "80 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 228,
+                  "name": "402-HIGHFREQUENCY",
+                  "price": 48.0,
+                  "price_per_hour": 0.07142857142857142,
+                  "bandwidth": 3072.0,
+                  "memory": "4096",
+                  "processor": "2 Cores",
+                  "disk": "128 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 229,
+                  "name": "403-HIGHFREQUENCY",
+                  "price": 96.0,
+                  "price_per_hour": 0.14285714285714285,
+                  "bandwidth": 4096.0,
+                  "memory": "8192",
+                  "processor": "3 Cores",
+                  "disk": "256 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 230,
+                  "name": "404-HIGHFREQUENCY",
+                  "price": 192.0,
+                  "price_per_hour": 0.2857142857142857,
+                  "bandwidth": 5120.0,
+                  "memory": "16384",
+                  "processor": "4 Cores",
+                  "disk": "384 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 252,
+                  "name": "407-HIGHFREQUENCY",
+                  "price": 288.0,
+                  "price_per_hour": 0.42857142857142855,
+                  "bandwidth": 6144.0,
+                  "memory": "24576",
+                  "processor": "6 Cores",
+                  "disk": "448 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 231,
+                  "name": "405-HIGHFREQUENCY",
+                  "price": 384.0,
+                  "price_per_hour": 0.5714285714285714,
+                  "bandwidth": 7168.0,
+                  "memory": "32768",
+                  "processor": "8 Cores",
+                  "disk": "512 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 232,
+                  "name": "406-HIGHFREQUENCY",
+                  "price": 512.0,
+                  "price_per_hour": 0.7619047619047619,
+                  "bandwidth": 8192.0,
+                  "memory": "49152",
+                  "processor": "12 Cores",
+                  "disk": "768 GB",
+                  "kind": "High Frequency"
+                },
+                {
+                  "id": 555,
+                  "name": "409-HIGHFREQUENCY",
+                  "price": 640.0,
+                  "price_per_hour": 0.9523809523809523,
+                  "bandwidth": 9216.0,
+                  "memory": "59392",
+                  "processor": "16 Cores",
+                  "disk": "1024 GB",
+                  "kind": "High Frequency"
+                }
+              ]
+            },
+            {
+              "id": 12,
+              "name": "Regular Cloud Compute",
+              "description": "Powered by previous generation Intel CPUs and regular SSD.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 215,
+                  "name": "202-SSD",
+                  "price": 20.0,
+                  "price_per_hour": 0.02976190476190476,
+                  "bandwidth": 2048.0,
+                  "memory": "2048",
+                  "processor": "1 Core",
+                  "disk": "55",
+                  "kind": "Cloud Compute"
+                },
+                {
+                  "id": 538,
+                  "name": "vc2-2c-2gb",
+                  "price": 30.0,
+                  "price_per_hour": 0.044642857142857144,
+                  "bandwidth": 3072.0,
+                  "memory": "2048",
+                  "processor": "2 Cores",
+                  "disk": "65",
+                  "kind": "Cloud Compute"
+                },
+                {
+                  "id": 216,
+                  "name": "203-SSD",
+                  "price": 40.0,
+                  "price_per_hour": 0.05952380952380952,
+                  "bandwidth": 3072.0,
+                  "memory": "4096",
+                  "processor": "2 Cores",
+                  "disk": "80",
+                  "kind": "Cloud Compute"
+                },
+                {
+                  "id": 217,
+                  "name": "204-SSD",
+                  "price": 80.0,
+                  "price_per_hour": 0.11904761904761904,
+                  "bandwidth": 4096.0,
+                  "memory": "8192",
+                  "processor": "4 Cores",
+                  "disk": "160",
+                  "kind": "Cloud Compute"
+                },
+                {
+                  "id": 218,
+                  "name": "205-SSD",
+                  "price": 160.0,
+                  "price_per_hour": 0.23809523809523808,
+                  "bandwidth": 5120.0,
+                  "memory": "16384",
+                  "processor": "6 Cores",
+                  "disk": "320",
+                  "kind": "Cloud Compute"
+                },
+                {
+                  "id": 219,
+                  "name": "206-SSD",
+                  "price": 320.0,
+                  "price_per_hour": 0.47619047619047616,
+                  "bandwidth": 6144.0,
+                  "memory": "32768",
+                  "processor": "8 Cores",
+                  "disk": "640",
+                  "kind": "Cloud Compute"
+                },
+                {
+                  "id": 220,
+                  "name": "207-SSD",
+                  "price": 640.0,
+                  "price_per_hour": 0.9523809523809523,
+                  "bandwidth": 10240.0,
+                  "memory": "65536",
+                  "processor": "16 Cores",
+                  "disk": "1280",
+                  "kind": "Cloud Compute"
+                },
+                {
+                  "id": 221,
+                  "name": "208-SSD",
+                  "price": 1280.0,
+                  "price_per_hour": 1.9047619047619047,
+                  "bandwidth": 15360.0,
+                  "memory": "98304",
+                  "processor": "24 Cores",
+                  "disk": "1600",
+                  "kind": "Cloud Compute"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Cloud GPU",
+          "description": "Virtual machines with fractional or full NVIDIA GPUs for AI, machine learning, HPC, visual computing and VDI.",
+          "architecture": "X86",
+          "subcategories": [
+            {
+              "id": 13,
+              "name": "NVIDIA A100",
+              "description": "Delivering unprecedented acceleration and powering the world’s highest-performing AI, data analytics, and HPC workloads.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 694,
+                  "name": "vcg-a100-1c-6g-4vram",
+                  "price": 180.0,
+                  "price_per_hour": 0.26785714285714285,
+                  "bandwidth": 1024.0,
+                  "memory": "6144",
+                  "processor": "1 Core",
+                  "disk": "70",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 697,
+                  "name": "vcg-a100-1c-12g-8vram",
+                  "price": 360.0,
+                  "price_per_hour": 0.5357142857142857,
+                  "bandwidth": 1024.0,
+                  "memory": "12288",
+                  "processor": "1 Core",
+                  "disk": "140",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 698,
+                  "name": "vcg-a100-2c-15g-10vram",
+                  "price": 500.0,
+                  "price_per_hour": 0.7440476190476191,
+                  "bandwidth": 2048.0,
+                  "memory": "15360",
+                  "processor": "2 Cores",
+                  "disk": "170",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 701,
+                  "name": "vcg-a100-3c-30g-20vram",
+                  "price": 900.0,
+                  "price_per_hour": 1.3392857142857142,
+                  "bandwidth": 3072.0,
+                  "memory": "30720",
+                  "processor": "3 Cores",
+                  "disk": "350",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 705,
+                  "name": "vcg-a100-6c-60g-40vram",
+                  "price": 1750.0,
+                  "price_per_hour": 2.6041666666666665,
+                  "bandwidth": 6144.0,
+                  "memory": "61440",
+                  "processor": "6 Cores",
+                  "disk": "700",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 731,
+                  "name": "vcg-a100-12c-120g-80vram",
+                  "price": 3500.0,
+                  "price_per_hour": 5.208333333333333,
+                  "bandwidth": 10240.0,
+                  "memory": "122880",
+                  "processor": "12 Cores",
+                  "disk": "1400",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 712,
+                  "name": "vcg-a100-24c-240g-160vram",
+                  "price": 7000.0,
+                  "price_per_hour": 10.416666666666666,
+                  "bandwidth": 10240.0,
+                  "memory": "245760",
+                  "processor": "24 Cores",
+                  "disk": "1400",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 713,
+                  "name": "vcg-a100-48c-480g-320vram",
+                  "price": 14000.0,
+                  "price_per_hour": 20.833333333333332,
+                  "bandwidth": 15360.0,
+                  "memory": "491520",
+                  "processor": "48 Cores",
+                  "disk": "1400",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 717,
+                  "name": "vcg-a100-96c-960g-640vram",
+                  "price": 28000.0,
+                  "price_per_hour": 41.666666666666664,
+                  "bandwidth": 25600.0,
+                  "memory": "983040",
+                  "processor": "96 Cores",
+                  "disk": "3500",
+                  "kind": "Cloud GPU"
+                }
+              ]
+            },
+            {
+              "id": 14,
+              "name": "NVIDIA A40",
+              "description": "Combining professional graphics with powerful compute and AI, to meet today’s design, creative, and scientific challenges.",
+              "architecture": "X86",
+              "sizes": []
+            },
+            {
+              "id": 15,
+              "name": "NVIDIA A16",
+              "description": "Enabling virtual desktops and workstations with the power and performance to tackle any project from anywhere.",
+              "architecture": "X86",
+              "sizes": []
+            },
+            {
+              "id": 16,
+              "name": "NVIDIA L40S",
+              "description": "Breakthrough multi-workload acceleration for large language model (LLM) inference and training, graphics, and video applications based on the latest Ada Lovelace architecture.",
+              "architecture": "X86",
+              "sizes": [
+                {
+                  "id": 816,
+                  "name": "vdg-l40s-16c-180g-48vram",
+                  "price": 2440.0,
+                  "price_per_hour": 3.630952380952381,
+                  "bandwidth": 10240.0,
+                  "memory": "184320",
+                  "processor": "16 Cores",
+                  "disk": "1200",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 766,
+                  "name": "vdg-l40s-16c-240g-48vram",
+                  "price": 3000.0,
+                  "price_per_hour": 4.464285714285714,
+                  "bandwidth": 10240.0,
+                  "memory": "245760",
+                  "processor": "16 Cores",
+                  "disk": "1200",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 817,
+                  "name": "vdg-l40s-32c-375g-96vram",
+                  "price": 4880.0,
+                  "price_per_hour": 7.261904761904762,
+                  "bandwidth": 10240.0,
+                  "memory": "384000",
+                  "processor": "32 Cores",
+                  "disk": "2200",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 767,
+                  "name": "vdg-l40s-32c-480g-96vram",
+                  "price": 6000.0,
+                  "price_per_hour": 8.928571428571429,
+                  "bandwidth": 10240.0,
+                  "memory": "491520",
+                  "processor": "32 Cores",
+                  "disk": "2200",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 818,
+                  "name": "vdg-l40s-64c-750g-192vram",
+                  "price": 9760.0,
+                  "price_per_hour": 14.523809523809524,
+                  "bandwidth": 15360.0,
+                  "memory": "768000",
+                  "processor": "64 Cores",
+                  "disk": "2600",
+                  "kind": "Cloud GPU"
+                },
+                {
+                  "id": 819,
+                  "name": "vdg-l40s-128c-1500g-384vram",
+                  "price": 19520.0,
+                  "price_per_hour": 29.047619047619047,
+                  "bandwidth": 25600.0,
+                  "memory": "1536000",
+                  "processor": "128 Cores",
+                  "disk": "3400",
+                  "kind": "Cloud GPU"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
