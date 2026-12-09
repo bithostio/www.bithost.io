@@ -37,3 +37,4 @@ exclude:
   - vendor
   - node_modules
   - _backups
+  - bin                 # bin/sync-api-docs, a maintenance script
