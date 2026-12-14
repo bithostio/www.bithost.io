@@ -68,6 +68,11 @@ def render_api_docs(markdown)
   fragment = Nokogiri::HTML::DocumentFragment.parse html
 
   fragment.css("h1").each(&:remove)
+  # Dashboard docs still use the old spelling. Normalize visible prose only;
+  # preserve code examples, identifiers, URLs, and generated heading anchors.
+  fragment.xpath(".//text()[not(ancestor::code) and not(ancestor::pre)]").each do |node|
+    node.content = node.content.gsub(/(?<![\w\/.@-])bithost(?![\w\/@-]|\.\w)/i, "BitHost")
+  end
   fragment.css("h3").each do |heading|
     method = heading.children.first
     next unless method&.name == "code" && HTTP_METHODS.include?(method.text)

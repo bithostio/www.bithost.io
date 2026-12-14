@@ -1,3 +1,11 @@
+# Sync compatibility
+
+Verified `bin/sync` against the live dashboard marketing endpoints in an isolated copy of the redesign. Both the default network mode and local-file mode succeeded; a repeated sync left all five generated files unchanged. The synced site passed a production Jekyll build.
+
+The homepage rate and price schema consume the generated summary correctly. Pricing interaction checks passed for all three providers and 38 category/subtype selections, including selection of each provider's cheapest plan. API sidebar anchors resolve. Comparing tracked files confirmed that sync preserves design templates, styles, palette, and screenshot assets.
+
+Fixed one branding regression: the dashboard documentation still supplies “Bithost,” so the generator now normalizes rendered API prose to “BitHost.” Focused checks verified that code examples, inline code, URLs, email addresses, endpoint paths, and method styling remain intact. The original Markdown in `llms-full.txt` continues to mirror the upstream API reference. Live prices were used only in the temporary verification copy, not refreshed in this branch.
+
 # Product fidelity and dashboard palette correction
 
 The homepage now uses the original control-panel image and the existing top-up screenshot. The approximate HTML interfaces, interactive preview script, and generated mockup share image have been removed. The screenshot assets are unchanged, render at their intrinsic proportions, and link to their full-size originals.
