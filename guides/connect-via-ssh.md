@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Connect to Your VPS via SSH | Guides | bithost"
+title: "How to Connect to Your VPS via SSH | Guides | BitHost"
 h1: "How to Connect to Your VPS via SSH"
 description: "Generate SSH keys on Mac, Linux, or Windows, add your public key to the server, and connect from your terminal. Covers ed25519, PuTTY, and SSH config."
 canonical: "https://bithost.io/guides/connect-via-ssh/"
-og_title: "How to Connect to Your VPS via SSH - bithost Guide"
+og_title: "How to Connect to Your VPS via SSH - BitHost Guide"
 og_url: "https://bithost.io/guides/connect-via-ssh/"
 og_description: "Generate SSH keys on Mac, Linux, or Windows, add your public key to the server, and connect from your terminal. Covers ed25519, PuTTY, and SSH config."
 og_type: article
@@ -42,7 +42,7 @@ SSH is an encrypted protocol that lets you control your server from your
 computer\'s terminal (command line). Think of it as a secure remote
 control for your server.
 
-<img src="/assets/guides/ssh-connection-flow.svg" alt="How an SSH key connects your computer to your bithost server" width="1000" height="300" loading="lazy" style="width: 100%; height: auto; display: block; margin: 8px 0 28px;">
+<img src="/assets/guides/ssh-connection-flow.svg" alt="How an SSH key connects your computer to your BitHost server" width="1000" height="300" loading="lazy" style="width: 100%; height: auto; display: block; margin: 8px 0 28px;">
 
 ## Part 1: Generate an SSH Key (Recommended)   {#part-1-generate-an-ssh-key-recommended}
 

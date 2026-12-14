@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Set Up Docker on a VPS | Guides | bithost"
+title: "How to Set Up Docker on a VPS | Guides | BitHost"
 h1: "How to Set Up Docker on a VPS"
 description: "Set up Docker on a VPS (Ubuntu 22.04): install Docker and Compose, run your first container, and manage images and volumes for reproducible deployments."
 canonical: "https://bithost.io/guides/setup-docker/"
-og_title: "How to Set Up Docker on a VPS - bithost Guide"
+og_title: "How to Set Up Docker on a VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/setup-docker/"
 og_description: "Set up Docker on a VPS (Ubuntu 22.04): install Docker and Compose, run your first container, and manage images and volumes for reproducible deployments."
 og_type: article

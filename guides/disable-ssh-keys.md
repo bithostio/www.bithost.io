@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "Disable SSH Key Auth & Enable Password Login | bithost"
+title: "Disable SSH Key Auth & Enable Password Login | BitHost"
 h1: "Disable SSH Key Auth & Enable Password Login on Linux"
 description: "Step-by-step guide to disabling SSH key authentication and enabling password login on a Linux VPS. Edit sshd_config, restart SSH, and test access safely."
 canonical: "https://bithost.io/guides/disable-ssh-keys/"
-og_title: "Disable SSH Key Auth and Enable Password Login on Linux - bithost Guide"
+og_title: "Disable SSH Key Auth and Enable Password Login on Linux - BitHost Guide"
 og_url: "https://bithost.io/guides/disable-ssh-keys/"
 og_description: "How to switch your Linux VPS from SSH key authentication to password-based login - edit sshd_config, restart the SSH daemon, and test safely."
 og_type: article
@@ -32,7 +32,7 @@ sidebar:
   - { url: "/guides/", label: "All guides →" }
 ---
 
-By default, bithost deploys servers with [SSH key
+By default, BitHost deploys servers with [SSH key
 authentication](/guides/ssh-keys/){: style="color: var(--rd-indigo);"} -
 the most secure way to log in. But there are legitimate reasons to
 switch to password-based SSH login: legacy automation scripts, shared
@@ -56,7 +56,7 @@ limiting SSH access by IP.
 ## Prerequisites   {#prerequisites}
 
 * A running Linux VPS - [deploy one on
-  bithost](/guides/getting-started/){: style="color: var(--rd-indigo);"}
+  BitHost](/guides/getting-started/){: style="color: var(--rd-indigo);"}
   in under a minute.
 * An active SSH session connected via key auth (you need to be logged in
   before making changes).

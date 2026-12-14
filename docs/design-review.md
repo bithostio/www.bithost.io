@@ -1,8 +1,8 @@
-# Bithost website review and redesign
+# BitHost website review and redesign
 
 Software: cloud VPS resale, funded with cryptocurrency.
 
-Design: Bithost brand palette (dashboard light background #f9f9f9, ink #25252e, blue #4f64e1), Funnel Display / Funnel Sans / DM Mono, centred product hero, central navigation, column footer, wordmark close, surface-pair rhythm, solid buttons, sharp radii. All color tokens come from the dashboard's light-mode palette in app/assets/tailwind/application.css. The site uses the exact primary blue, hover blue, text, surface, border, and state colors. Taste skill 2.5.1 supplied the layout, type pairing, motion, and review tools.
+Design: BitHost brand palette (dashboard light background #f9f9f9, ink #25252e, blue #4f64e1), Funnel Display / Funnel Sans / DM Mono, centred product hero, central navigation, column footer, wordmark close, surface-pair rhythm, solid buttons, sharp radii. All color tokens come from the dashboard's light-mode palette in app/assets/tailwind/application.css. The site uses the exact primary blue, hover blue, text, surface, border, and state colors. Taste skill 2.5.1 supplied the layout, type pairing, motion, and review tools.
 
 ## Review of the starting site
 
@@ -57,9 +57,13 @@ Taste's single-page placeholder links do not apply to a real multi-page site: re
 - Shared navigation handles Escape, focus restoration, and background inertness on mobile. Pages keep working without JavaScript.
 - Both analytics choices persist; a footer control reopens preferences. Existing acceptance is migrated.
 - FAQ text and FAQ structured data share one YAML source. Starting prices in the homepage and its structured data use generated pricing.
-- The control panel uses assets/bithost-control-panel-img.webp and its existing responsive variant. Funding uses assets/screenshots/bithost_top_up_balance.webp. All screenshot files remain byte-for-byte unchanged. The terminal is a documented command example, not a simulation of the dashboard.
+- The control panel offers the original 1784px PNG alongside the existing WebP variants; its maximum display width is 892 CSS pixels for 2× density. Funding uses the original 812px assets/screenshots/bithost_top_up_balance.webp at a maximum of 406 CSS pixels. All screenshot files remain byte-for-byte unchanged. The terminal is a documented command example, not a simulation of the dashboard.
 - The homepage share image is the original control-panel PNG. Fonts are self-hosted with their OFL licenses.
 - Existing long-form articles and legal pages retain their content and receive the shared navigation, footer, and typography.
+
+## Brand naming
+
+Use **BitHost** in visible copy, page titles, metadata, structured data, and the footer. Only the navigation wordmark remains styled as **[bithost]**. Domains, paths, code identifiers, and text captured in original product screenshots are not renamed.
 
 ## Product fidelity and brand colors
 
@@ -80,6 +84,12 @@ The palette is copied into `assets/dashboard-palette.css` from the light-mode `:
 | `--bh-brand-tint` | `#e8eaf6` | Selected states |
 
 Marketing and legacy content styles reference these tokens. No screenshots were recolored to match the site.
+
+## Image sharpness
+
+Use available high-resolution originals before upscaling. The original hero PNG has 1784×1163 pixels, compared with the former 1072×700 WebP. Responsive selection now offers the PNG to high-density screens. Both screenshots are capped at half their source pixel width for at least 2× density at their largest display size.
+
+An AI super-resolution trial of the top-up screenshot was rejected: it changed the currency underline color and spacing. No generated image is shipped. The original product assets remain unchanged.
 
 ## Working branch
 

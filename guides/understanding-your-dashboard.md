@@ -2,13 +2,13 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "Understanding Your Server Dashboard | Guides | bithost"
+title: "Understanding Your Server Dashboard | Guides | BitHost"
 h1: "Understanding Your Server Dashboard and Control Panel"
-description: "A walkthrough of every tab in your bithost server dashboard - connection details, OS rebuild, plan resize, backups, snapshots, and power controls."
+description: "A walkthrough of every tab in your BitHost server dashboard - connection details, OS rebuild, plan resize, backups, snapshots, and power controls."
 canonical: "https://bithost.io/guides/understanding-your-dashboard/"
-og_title: "Understanding Your Server Dashboard and Control Panel - bithost Guide"
+og_title: "Understanding Your Server Dashboard and Control Panel - BitHost Guide"
 og_url: "https://bithost.io/guides/understanding-your-dashboard/"
-og_description: "A walkthrough of every tab in your bithost server dashboard - connection details, OS rebuild, plan resize, backups, snapshots, and power controls."
+og_description: "A walkthrough of every tab in your BitHost server dashboard - connection details, OS rebuild, plan resize, backups, snapshots, and power controls."
 og_type: article
 schema_type: Article
 category: "Getting Started"
@@ -31,12 +31,12 @@ sidebar:
   - { url: "/guides/", label: "All guides →" }
 ---
 
-Every server on bithost has its own control panel page. This is where
+Every server on BitHost has its own control panel page. This is where
 you manage everything - connection details, OS reinstalls, plan
 upgrades, backups, and more. Here\'s a walkthrough of each tab.
 
 <figure style="margin: 24px auto 32px; width: 100%; max-width: 640px;" markdown="1">
-![bithost server dashboard - Details
+![BitHost server dashboard - Details
 tab](/assets/screenshots/bithost_server_management_dashboard_1.webp){:
 width="1176" height="656" style="width: 100%; height: auto; display:
 block; border-radius: 8px; border: 1px solid var(--rd-line);"
@@ -68,7 +68,7 @@ Wipes the server and installs a fresh OS. Use this if you want to start
 over with a clean slate or switch to a different operating system.
 
 <figure style="margin: 24px auto 32px; width: 100%; max-width: 640px;" markdown="1">
-![bithost server - Rebuild tab, choosing a
+![BitHost server - Rebuild tab, choosing a
 distribution](/assets/screenshots/bithost_server_management_rebuild_2.webp){:
 width="1188" height="692" style="width: 100%; height: auto; display:
 block; border-radius: 8px; border: 1px solid var(--rd-line);"
@@ -80,7 +80,7 @@ CentOS, Debian, Fedora, Rocky Linux, or Ubuntu. The **Snapshot** sub-tab
 lets you rebuild from one of your own saved snapshots instead.
 
 <figure style="margin: 24px auto 32px; width: 100%; max-width: 640px;" markdown="1">
-![bithost server - Rebuild from snapshot
+![BitHost server - Rebuild from snapshot
 sub-tab](/assets/screenshots/bithost_server_management_rebuild_from_snapshot_3.webp){:
 width="1172" height="673" style="width: 100%; height: auto; display:
 block; border-radius: 8px; border: 1px solid var(--rd-line);"
@@ -99,7 +99,7 @@ Purpose, CPU-Optimized, Memory-Optimized, and Storage-Optimized. Not
 sure how big to go? See [choosing the right plan](/guides/choose-the-right-plan/){: style="color: var(--rd-indigo);"}.
 
 <figure style="margin: 24px auto 32px; width: 100%; max-width: 640px;" markdown="1">
-![bithost server - Resize tab showing plan
+![BitHost server - Resize tab showing plan
 options](/assets/screenshots/bithost_server_management_resize_4.webp){:
 width="1196" height="615" style="width: 100%; height: auto; display:
 block; border-radius: 8px; border: 1px solid var(--rd-line);"
@@ -121,7 +121,7 @@ Two options for protecting your data:
   See the full [backups guide](/guides/automated-backups/){: style="color: var(--rd-indigo);"}.
 
 <figure style="margin: 24px auto 32px; width: 100%; max-width: 640px;" markdown="1">
-![bithost server - Backups tab with automatic backups and snapshot
+![BitHost server - Backups tab with automatic backups and snapshot
 controls](/assets/screenshots/bithost_server_management_backups_and_snapshots_5.webp){:
 width="1180" height="644" style="width: 100%; height: auto; display:
 block; border-radius: 8px; border: 1px solid var(--rd-line);"
@@ -140,7 +140,7 @@ restarts, rebuilds, and more - with UTC timestamps. Useful for
 troubleshooting or auditing changes.
 
 <figure style="margin: 24px auto 32px; width: 100%; max-width: 640px;" markdown="1">
-![bithost server - Events tab showing action log with
+![BitHost server - Events tab showing action log with
 timestamps](/assets/screenshots/bithost_server_management_view_events_6.webp){:
 width="1162" height="610" style="width: 100%; height: auto; display:
 block; border-radius: 8px; border: 1px solid var(--rd-line);"
@@ -153,7 +153,7 @@ The power toggle and action buttons are always visible at the top right
 of the server page, regardless of which tab you\'re on.
 
 <figure style="margin: 24px auto 32px; width: 100%; max-width: 640px;" markdown="1">
-![bithost server - power toggle, Restart button, and Delete button
+![BitHost server - power toggle, Restart button, and Delete button
 highlighted](/assets/screenshots/bithost_server_management_stop_restart_delete_7.webp){:
 width="1232" height="632" style="width: 100%; height: auto; display:
 block; border-radius: 8px; border: 1px solid var(--rd-line);"

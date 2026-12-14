@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Set Up a WireGuard VPN on a VPS | Guides | bithost"
+title: "How to Set Up a WireGuard VPN on a VPS | Guides | BitHost"
 h1: "How to Set Up a WireGuard VPN on a VPS"
 description: "Set up your own WireGuard VPN on a VPS: install WireGuard, configure the server and client, and route traffic privately - no third-party VPN needed."
 canonical: "https://bithost.io/guides/setup-vpn-server/"
-og_title: "How to Set Up a WireGuard VPN on a VPS - bithost Guide"
+og_title: "How to Set Up a WireGuard VPN on a VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/setup-vpn-server/"
 og_description: "Set up your own WireGuard VPN on a VPS: install WireGuard, configure the server and client, and route traffic privately - no third-party VPN needed."
 og_type: article
@@ -57,7 +57,7 @@ private, self-hosted VPN endpoint you fully control. The upside:
 
 ## Prerequisites
 
-* A VPS running Ubuntu 22.04 ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with bithost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
+* A VPS running Ubuntu 22.04 ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with BitHost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
 * [SSH access to the server](/guides/connect-via-ssh/){: style="color: var(--rd-indigo);"}
 * A client device (phone, laptop) to connect from
 

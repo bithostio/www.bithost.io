@@ -169,11 +169,11 @@
 /* Product fidelity: render the supplied screenshots whole and unchanged. */
 .bh-hero.hero--centred{height:auto;min-height:100svh}
 .bh-hero>.wrap,.bh-hero>.wrap>.hero-text{height:auto}
-.bh-product-shot{display:block;width:min(100%,1072px);margin:40px auto 0}
+.bh-product-shot{display:block;width:min(100%,892px);margin:40px auto 0}
 .bh-product-shot picture,.bh-product-shot img{display:block;width:100%;height:auto}
 .bh-product-shot,.bh-funding-shot{border-radius:4px}
 .bh-product-shot:hover,.bh-funding-shot:hover{outline:2px solid var(--bh-brand);outline-offset:6px}
-.bh-funding-shot{display:block;align-self:center;width:100%;max-width:812px;margin-inline:auto}
+.bh-funding-shot{display:block;align-self:center;width:100%;max-width:406px;margin-inline:auto}
 .bh-funding-shot img{display:block;width:100%;height:auto}
-@media(min-width:640px) and (max-width:1023px){.bh-funding-shot{max-width:628px}}
+
 @media(max-width:639px){.bh-product-shot{margin-top:24px}}

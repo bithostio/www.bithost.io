@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Host a Node.js or Python App on a VPS | bithost"
+title: "How to Host a Node.js or Python App on a VPS | BitHost"
 h1: "How to Host a Node.js or Python App on a VPS"
 description: "Deploy a Node.js or Python web app on a VPS and keep it online 24/7 with a process manager (PM2 or systemd), Nginx as a reverse proxy, and free HTTPS."
 canonical: "https://bithost.io/guides/host-nodejs-python-app/"
-og_title: "How to Host a Node.js or Python App on a VPS - bithost Guide"
+og_title: "How to Host a Node.js or Python App on a VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/host-nodejs-python-app/"
 og_description: "Deploy a Node.js or Python web app on a VPS and keep it online 24/7 with a process manager (PM2 or systemd), Nginx as a reverse proxy, and free HTTPS."
 og_type: article
@@ -36,7 +36,7 @@ process manager and Nginx as a reverse proxy.
 
 ## Prerequisites
 
-* A VPS running Ubuntu 22.04 ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with bithost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
+* A VPS running Ubuntu 22.04 ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with BitHost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
 * [SSH access](/guides/connect-via-ssh/){: style="color: var(--rd-indigo);"} and a non-root sudo user
 * A [domain name](/guides/point-domain-to-server/){: style="color: var(--rd-indigo);"} (optional but recommended)
 * Your app code ready to deploy

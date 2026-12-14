@@ -6,11 +6,11 @@ layout: guide
 nav: guides
 jsonld: jsonld/guide.html        # auto-generates HowTo/Article + BreadcrumbList from the fields below
 schema_type: Article             # Article renders complete schema; only use "HowTo" if you populate step[] in the include
-title: "GUIDE TITLE | Guides | bithost"      # the <title> tag
+title: "GUIDE TITLE | Guides | BitHost"      # the <title> tag
 h1: "GUIDE TITLE"                            # on-page <h1>, breadcrumb, and schema name
 description: "Unique meta description, 120-160 characters."
 canonical: "https://bithost.io/guides/GUIDE-SLUG/"
-og_title: "GUIDE TITLE - bithost Guide"
+og_title: "GUIDE TITLE - BitHost Guide"
 og_url: "https://bithost.io/guides/GUIDE-SLUG/"
 og_description: "Open Graph description."
 og_type: article

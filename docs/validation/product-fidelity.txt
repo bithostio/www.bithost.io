@@ -5,3 +5,8 @@ PASS: original screenshots and product share image referenced in built HTML.
 PASS: no retired dashboard mockup controls, wallet mockup, or home.js script in built HTML.
 PASS: site-specific home and brand styles use shared dashboard color variables.
 Visual inspection: 1440px desktop, 768px tablet, 390px mobile.
+PASS: BitHost copy, titles, metadata, structured data and manifest; lowercase [bithost] navigation retained.
+PASS: 93 structured-data blocks still parse after naming changes; URLs and link destinations unchanged by capitalization.
+PASS: hero provides the original 1784px PNG, capped at 892 CSS px; top-up image capped at 406 CSS px from its original 812px source.
+Visual inspection after naming and image-density changes: desktop 1440px and narrow phone 320px, including footer wordmark.
+AI trial: built-in imagegen conservative 2x top-up upscale; rejected because it changed underline color and element spacing. No AI-generated asset is shipped.

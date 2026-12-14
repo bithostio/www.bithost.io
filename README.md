@@ -1,4 +1,4 @@
-# Bithost website
+# BitHost website
 
 Static Jekyll site, compatible with GitHub Pages.
 

@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Install WordPress on a VPS | Guides | bithost"
+title: "How to Install WordPress on a VPS | Guides | BitHost"
 h1: "How to Install WordPress on a VPS"
 description: "Install WordPress on a VPS step by step: set up the LEMP stack (Nginx, MySQL, PHP) on Ubuntu 22.04, configure your site, and add free HTTPS."
 canonical: "https://bithost.io/guides/install-wordpress/"
-og_title: "How to Install WordPress on a VPS - bithost Guide"
+og_title: "How to Install WordPress on a VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/install-wordpress/"
 og_description: "Install WordPress on a VPS step by step: set up the LEMP stack (Nginx, MySQL, PHP) on Ubuntu 22.04, configure your site, and add free HTTPS."
 og_type: article
@@ -39,7 +39,7 @@ WordPress with full control over your data.
 
 ## Prerequisites
 
-* A VPS running Ubuntu 22.04 with SSH access ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with bithost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
+* A VPS running Ubuntu 22.04 with SSH access ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with BitHost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
 * Nginx installed ([Host a Website with
   Nginx](/guides/host-a-website-with-nginx/){: style="color:
   var(--rd-indigo);"})

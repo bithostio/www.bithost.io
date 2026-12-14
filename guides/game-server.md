@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Run a Game Server on a VPS | bithost"
+title: "How to Run a Game Server on a VPS | BitHost"
 h1: "How to Run a Game Server on a VPS"
 description: "Run your own game server on a VPS: set up a Minecraft Java Edition server with the right specs, ports, and mods - the same steps work for other games."
 canonical: "https://bithost.io/guides/game-server/"
-og_title: "How to Run a Game Server on a VPS - bithost Guide"
+og_title: "How to Run a Game Server on a VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/game-server/"
 og_description: "Run your own game server on a VPS: set up a Minecraft Java Edition server with the right specs, ports, and mods - the same steps work for other games."
 og_type: article

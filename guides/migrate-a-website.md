@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Migrate a Website to a VPS | bithost"
+title: "How to Migrate a Website to a VPS | BitHost"
 h1: "How to Migrate a Website to a VPS"
 description: "Migrate a website to a VPS with minimal downtime: move your files and databases, update DNS, and test before cutting over from shared or cloud hosting."
 canonical: "https://bithost.io/guides/migrate-a-website/"
-og_title: "How to Migrate a Website to a VPS - bithost Guide"
+og_title: "How to Migrate a Website to a VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/migrate-a-website/"
 og_description: "Migrate a website to a VPS with minimal downtime: move your files and databases, update DNS, and test before cutting over from shared or cloud hosting."
 og_type: article
@@ -46,7 +46,7 @@ minimal downtime.
 
 A typical website migration involves:
 
-1.  Setting up the new server. Deploy your first [VPS with bithost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
+1.  Setting up the new server. Deploy your first [VPS with BitHost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
 2.  Copying files and database
 3.  Testing on the new server
 4.  Updating DNS to point to the new server

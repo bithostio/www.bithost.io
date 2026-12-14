@@ -2,13 +2,13 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Set Up SSH Keys for Your VPS | bithost"
+title: "How to Set Up SSH Keys for Your VPS | BitHost"
 h1: "How to Set Up SSH Keys for Your VPS"
-description: "Generate an SSH key pair and add your public key to your bithost account. Step-by-step setup for Mac, Linux, and Windows including Ed25519 key generation."
+description: "Generate an SSH key pair and add your public key to your BitHost account. Step-by-step setup for Mac, Linux, and Windows including Ed25519 key generation."
 canonical: "https://bithost.io/guides/ssh-keys/"
-og_title: "How to Set Up SSH Keys for Your VPS - bithost Guide"
+og_title: "How to Set Up SSH Keys for Your VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/ssh-keys/"
-og_description: "Generate an SSH key pair and add your public key to bithost before deploying a server. Ed25519 setup for Mac, Linux, and Windows."
+og_description: "Generate an SSH key pair and add your public key to BitHost before deploying a server. Ed25519 setup for Mac, Linux, and Windows."
 og_type: article
 schema_type: Article
 category: "Security"
@@ -19,7 +19,7 @@ date_modified: "2026-06-15"
 toc:
   - { id: "what-are-ssh-keys", label: "What are SSH keys?" }
   - { id: "generate", label: "1. Generate a key pair" }
-  - { id: "add-to-bithost", label: "2. Add key to bithost" }
+  - { id: "add-to-bithost", label: "2. Add key to BitHost" }
   - { id: "connect", label: "3. Connect with your key" }
   - { id: "multiple-keys", label: "Multiple keys" }
   - { id: "windows", label: "Windows setup" }
@@ -31,7 +31,7 @@ sidebar:
   - { url: "/guides/", label: "All guides →" }
 ---
 
-bithost uses SSH key authentication by default on all new servers. You
+BitHost uses SSH key authentication by default on all new servers. You
 need to add your public key to your account *before* deploying - it gets
 injected into the server at creation time and cannot be added after the
 fact without console access. Once your key is added and your server is
@@ -40,11 +40,11 @@ live, you can [connect via SSH](/guides/connect-via-ssh/){: style="color:var(--r
 ## What are SSH keys?   {#what-are-ssh-keys}
 
 SSH keys come in pairs: a private key (stays on your machine, never
-share it) and a public key (safe to share - you give this to bithost).
+share it) and a public key (safe to share - you give this to BitHost).
 When you connect to a server, the server checks your private key against
 the stored public key. If they match, you\'re in - no password needed.
 
-<img src="/assets/guides/ssh-connection-flow.svg" alt="How an SSH key connects your computer to your bithost server" width="1000" height="300" loading="lazy" style="width: 100%; height: auto; display: block; margin: 8px 0 28px;">
+<img src="/assets/guides/ssh-connection-flow.svg" alt="How an SSH key connects your computer to your BitHost server" width="1000" height="300" loading="lazy" style="width: 100%; height: auto; display: block; margin: 8px 0 28px;">
 
 The recommended algorithm today is **Ed25519** - it\'s faster and more
 secure than the older RSA.
@@ -71,7 +71,7 @@ View your public key:
 It will look like: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAI...
 your@email.com`
 
-## 2. Add your public key to bithost   {#add-to-bithost}
+## 2. Add your public key to BitHost   {#add-to-bithost}
 
 Log in to [dashboard.bithost.io][1]{: style="color:var(--rd-indigo);"},
 then go to **Account → SSH Keys** and click **Add SSH Key**. Paste your

@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Self-Host Cloud Storage with Nextcloud | bithost"
+title: "How to Self-Host Cloud Storage with Nextcloud | BitHost"
 h1: "How to Self-Host Cloud Storage with Nextcloud"
 description: "Self-host Nextcloud on a VPS for a private Google Drive alternative: file sync, photo backup, calendar, and contacts - all on your own server."
 canonical: "https://bithost.io/guides/nextcloud-cloud-storage/"
-og_title: "How to Self-Host Cloud Storage with Nextcloud - bithost Guide"
+og_title: "How to Self-Host Cloud Storage with Nextcloud - BitHost Guide"
 og_url: "https://bithost.io/guides/nextcloud-cloud-storage/"
 og_description: "Self-host Nextcloud on a VPS for a private Google Drive alternative: file sync, photo backup, calendar, and contacts - all on your own server."
 og_type: article
@@ -43,7 +43,7 @@ you control.
 
 ## Prerequisites
 
-* A VPS running Ubuntu 22.04 with at least 2 GB RAM ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with bithost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
+* A VPS running Ubuntu 22.04 with at least 2 GB RAM ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with BitHost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
 * A [domain name pointed to your server](/guides/point-domain-to-server/){: style="color: var(--rd-indigo);"}
 * Nginx and MySQL installed (or follow the steps below)
 

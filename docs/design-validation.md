@@ -2,7 +2,9 @@
 
 The homepage now uses the original control-panel image and the existing top-up screenshot. The approximate HTML interfaces, interactive preview script, and generated mockup share image have been removed. The screenshot assets are unchanged, render at their intrinsic proportions, and link to their full-size originals.
 
-All 27 light-mode color tokens in `assets/dashboard-palette.css` match the dashboard's `app/assets/tailwind/application.css` exactly. Primary blue is `#4f64e1`; hover is `#364ca1`. Page text, backgrounds, borders, links, and selected states use the corresponding dashboard tokens. Marketing typography remains separate from the product screenshots.
+All 27 light-mode color tokens in `assets/dashboard-palette.css` match the dashboard's `app/assets/tailwind/application.css` exactly. Primary blue is `#4f64e1`; hover is `#364ca1`. Page text, backgrounds, borders, links, and selected states use the corresponding dashboard tokens. Marketing typography remains separate from the product screenshots. The hero now offers the original 1784px PNG and is capped at 892 CSS pixels; the 812px top-up screenshot is capped at 406 CSS pixels. This supplies 2× density without altering the source images. A built-in imagegen trial was prompted to upscale the top-up screenshot 2× while preserving every word, color, position, size, shadow, and border. It was rejected because the output changed the currency underline color and element spacing. No generated asset is shipped.
+
+Brand naming uses **BitHost** throughout copy and metadata, with **[bithost]** retained only as the navigation wordmark. URLs, paths, code identifiers, and original screenshot pixels are unchanged.
 
 Verification for this correction:
 
@@ -10,7 +12,7 @@ Verification for this correction:
 - Compared all palette values directly with the dashboard source.
 - Compared the four referenced product assets byte-for-byte with the original website commit `be6e3cc`; they are unchanged.
 - Verified that built HTML includes the actual screenshots, original product share image, and palette stylesheet, and excludes the retired simulated controls and script.
-- Inspected updated desktop (1440px), tablet (768px), and phone (390px) renders, including the funding section. The complete hero image may extend beyond the desktop fold; it is not cropped to force a one-screen hero.
+- Inspected updated desktop (1440px), tablet (768px), and phone (390px and 320px) renders, including the funding section. The complete hero image may extend beyond the desktop fold; it is not cropped to force a one-screen hero.
 - Git whitespace checks passed.
 
 [Current mobile hero](validation/mobile-hero.jpg) · [Original control-panel image](../assets/bithost-control-panel-img.png)

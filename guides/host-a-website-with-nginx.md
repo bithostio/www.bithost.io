@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Host a Website on a VPS with Nginx | bithost"
+title: "How to Host a Website on a VPS with Nginx | BitHost"
 h1: "How to Host a Website on a VPS with Nginx"
 description: "Host a website with Nginx on a VPS: install and configure Nginx on Ubuntu 22.04, set up a server block, upload your site, and go live in minutes."
 canonical: "https://bithost.io/guides/host-a-website-with-nginx/"
-og_title: "How to Host a Website on a VPS with Nginx - bithost Guide"
+og_title: "How to Host a Website on a VPS with Nginx - BitHost Guide"
 og_url: "https://bithost.io/guides/host-a-website-with-nginx/"
 og_description: "Host a website with Nginx on a VPS: install and configure Nginx on Ubuntu 22.04, set up a server block, upload your site, and go live in minutes."
 og_type: article
@@ -40,7 +40,7 @@ your first website on a cloud server running Ubuntu 22.04.
 
 ## Prerequisites
 
-* A VPS running Ubuntu 22.04 ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with bithost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
+* A VPS running Ubuntu 22.04 ([see vps prices](/prices/){: style="color: var(--rd-indigo);"}). Deploy your first [VPS with BitHost](/guides/getting-started/){: style="color: var(--rd-indigo);"}.
 * SSH access to the server ([How to Connect via
   SSH](/guides/connect-via-ssh/){: style="color: var(--rd-indigo);"})
 * A [domain name pointed to your server\'s IP](/guides/point-domain-to-server/){: style="color: var(--rd-indigo);"} (optional, but recommended)

@@ -104,7 +104,7 @@ button,a{-webkit-tap-highlight-color:transparent}
   .bh-content{padding-top:88px}.bh-content .rd-block{padding:40px 0}
   .bh-content :is(.rd-sec-head h1,.rd-sec-head h2){overflow-wrap:break-word}
   .bh-footer,.bh-footer.closing{padding:64px 0 48px}.bh-close-row{align-items:flex-start;flex-direction:column;gap:24px}.bh-close-row .bh-button{width:100%}
-  .bh-large-mark{font-size:clamp(76px,22vw,140px);margin-top:32px}
+  .bh-large-mark{font-size:clamp(64px,21vw,140px);margin-top:32px}
   .bh-footer-columns{grid-template-columns:1fr 1fr;gap:32px 16px}
   .bh-footer-columns h3{font-size:14px}.bh-footer-columns a{font-size:14px}
   .bh-legal{flex-direction:column;align-items:flex-start;gap:4px}.bh-legal>div{flex-wrap:wrap;gap:20px}

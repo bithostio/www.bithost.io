@@ -4,7 +4,7 @@
 {% include head.html %}
 </head>
 <body data-theme="{{ page.theme | default: 'navy' }}" class="rd-page {% if page.home %}bh-home{% else %}bh-content{% endif %}">
-<!-- Bithost brand palette; Funnel type; centred hero; central nav; column footer; wordmark close; surface pairs; solid buttons. -->
+<!-- BitHost brand palette; Funnel type; centred hero; central nav; column footer; wordmark close; surface pairs; solid buttons. -->
 {% include nav.html %}
 {% if content contains '<main' %}
 {{ content }}

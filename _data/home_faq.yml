@@ -1,5 +1,5 @@
 - question: Do I need to verify my identity?
-  answer: Bithost does not require ID documents. You need a working email address and must confirm it before creating servers.
+  answer: BitHost does not require ID documents. You need a working email address and must confirm it before creating servers.
 - question: What does it cost to get started?
   answer: The minimum top-up is $20. Server plans start at [from_hourly], deducted from your balance.
 - question: Does a powered-off server still cost money?
@@ -7,4 +7,4 @@
 - question: Which cryptocurrencies can I use?
   answer: Bitcoin, Ethereum, USDC, Monero, and more. Available coins and networks are shown during crypto checkout.
 - question: Why do prices differ from the providers?
-  answer: Bithost is a reseller. Prices include the service of accepting crypto, funding your infrastructure, and managing it through one account.
+  answer: BitHost is a reseller. Prices include the service of accepting crypto, funding your infrastructure, and managing it through one account.

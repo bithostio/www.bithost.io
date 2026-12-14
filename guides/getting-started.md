@@ -2,14 +2,14 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Deploy a VPS with Bitcoin in 5 Minutes | bithost"
+title: "How to Deploy a VPS with Bitcoin in 5 Minutes | BitHost"
 h1: "Deploy your first VPS with Bitcoin"
 description: "Deploy a cloud VPS paid in Bitcoin in about 5 minutes: sign up with an email, top up in crypto, launch your server. No KYC, no card, from [from_hourly]."
 canonical: "https://bithost.io/guides/getting-started/"
 redirect_from:
   - /guides/set-up-your-first-server
   - /guides/set-up-your-first-server/
-og_title: "How to Deploy a VPS with Bitcoin in 5 Minutes | bithost"
+og_title: "How to Deploy a VPS with Bitcoin in 5 Minutes | BitHost"
 og_url: "https://bithost.io/guides/getting-started/"
 og_description: "Deploy a cloud VPS paid in Bitcoin in about 5 minutes: sign up with an email, top up in crypto, launch your server. No KYC, no card, from [from_hourly]."
 og_type: article
@@ -28,7 +28,7 @@ toc:
 ---
 
 This guide walks you through deploying your first VPS in about five
-minutes - create a bithost account, top up in
+minutes - create a BitHost account, top up in
 [Bitcoin](/bitcoin-vps/){: style="color: var(--rd-indigo);"} or another
 coin, and launch a server. No ID and no credit card, just an email
 address and some crypto. Servers start at {{ site.data.pricing.from_hourly }}, billed hourly.
@@ -47,7 +47,7 @@ Go to [dashboard.bithost.io/registration][1]{: style="color:
 var(--rd-indigo);"} and enter your email address and a password.
 
 <figure style="margin: 24px auto 32px; max-width: 640px;" markdown="1">
-![bithost registration form with email and password
+![BitHost registration form with email and password
 fields](/assets/screenshots/bithost_registration_form.webp){:
 width="497" height="478" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);"
@@ -57,21 +57,21 @@ fetchpriority="high" srcset="/assets/screenshots/bithost_registration_form_740w.
 Before completing registration, read the [Terms of Service](/terms/){: style="color: var(--rd-indigo);"}.
 
 <figure style="margin: 24px auto 32px; max-width: 640px;" markdown="1">
-![bithost registration - accepting the terms of
+![BitHost registration - accepting the terms of
 service](/assets/screenshots/bithost_registration_form_terms.webp){:
 width="970" height="660" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_registration_form_terms_740w.webp 740w, /assets/screenshots/bithost_registration_form_terms_1480w.webp 1480w" sizes="(max-width: 680px) 100vw, 640px"}
 </figure>
 
 <figure style="margin: 24px auto 32px; max-width: 640px;" markdown="1">
-![bithost registration complete
+![BitHost registration complete
 screen](/assets/screenshots/bithost_complete_registration.webp){:
 width="708" height="719" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_complete_registration_740w.webp 740w, /assets/screenshots/bithost_complete_registration.webp 1416w" sizes="(max-width: 680px) 100vw, 640px"}
 </figure>
 
 That\'s the entire signup flow - no phone number, no ID, no credit card.
-bithost does not require any address or KYC verification.
+BitHost does not require any address or KYC verification.
 
 You will receive a confirmation email. Click the link to verify your
 address (required to receive low-balance alerts).
@@ -81,7 +81,7 @@ address (required to receive low-balance alerts).
 Click the **Top up** button in the dashboard.
 
 <figure style="margin: 24px auto 32px; max-width: 640px;" markdown="1">
-![bithost dashboard with the Top up button
+![BitHost dashboard with the Top up button
 highlighted](/assets/screenshots/bithost_profile_view_top_up.webp){:
 width="1209" height="439" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_profile_view_top_up_740w.webp 740w, /assets/screenshots/bithost_profile_view_top_up_1480w.webp 1480w" sizes="(max-width: 680px) 100vw, 640px"}
@@ -91,7 +91,7 @@ Choose your preferred cryptocurrency and send the amount to the
 generated address.
 
 <figure style="margin: 24px auto 32px; max-width: 640px;" markdown="1">
-![bithost top up balance screen with cryptocurrency
+![BitHost top up balance screen with cryptocurrency
 options](/assets/screenshots/bithost_top_up_balance.webp){: width="406"
 height="239" style="max-width: 100%; height: auto; border-radius: 8px;
 border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_top_up_balance_740w.webp 740w, /assets/screenshots/bithost_top_up_balance.webp 812w" sizes="(max-width: 680px) 100vw, 640px"}
@@ -113,13 +113,13 @@ Go to [dashboard.bithost.io/servers][2]{: style="color:
 var(--rd-indigo);"} and click **Launch server**.
 
 <figure style="margin: 24px auto 32px; max-width: 640px;" markdown="1">
-![bithost servers dashboard with Launch server
+![BitHost servers dashboard with Launch server
 button](/assets/screenshots/bithost_launch_server_screen.webp){:
 width="889" height="477" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_launch_server_screen_740w.webp 740w, /assets/screenshots/bithost_launch_server_screen_1480w.webp 1480w" sizes="(max-width: 680px) 100vw, 640px"}
 </figure>
 
-**Pick a provider and region.** bithost runs on DigitalOcean, Linode,
+**Pick a provider and region.** BitHost runs on DigitalOcean, Linode,
 and Vultr across 30+ locations worldwide. Not sure which to choose? See
 the [choose the right plan guide](/guides/choose-the-right-plan/){:
 style="color: var(--rd-indigo);"}.
@@ -184,7 +184,7 @@ width="1210" height="458" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_create_server_image_select_740w.webp 740w, /assets/screenshots/bithost_create_server_image_select_1480w.webp 1480w" sizes="(max-width: 680px) 100vw, 640px"}
 </figure>
 
-**Add your SSH key.** bithost uses SSH key authentication - there are no
+**Add your SSH key.** BitHost uses SSH key authentication - there are no
 passwords emailed to you. Paste your public key and give it a name. If
 you don\'t have a key pair yet, [generate one
 first](/guides/ssh-keys/){: style="color: var(--rd-indigo);"}:
@@ -212,7 +212,7 @@ server setup will begin and it will take a moment to be completely
 ready.
 
 <figure style="margin: 24px auto 32px; max-width: 640px;" markdown="1">
-![bithost servers list showing the newly created
+![BitHost servers list showing the newly created
 server](/assets/screenshots/bithost_dashboard_servers_list.webp){:
 width="1203" height="514" style="max-width: 100%; height: auto;
 border-radius: 8px; border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bithost_dashboard_servers_list_740w.webp 740w, /assets/screenshots/bithost_dashboard_servers_list_1480w.webp 1480w" sizes="(max-width: 680px) 100vw, 640px"}

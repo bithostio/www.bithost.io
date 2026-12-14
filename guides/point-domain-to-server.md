@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Point Your Domain to Your VPS | Guides | bithost"
+title: "How to Point Your Domain to Your VPS | Guides | BitHost"
 h1: "How to Point Your Domain Name to Your VPS"
 description: "Point your domain to your VPS: find your server IP, add an A record at your registrar, wait for DNS propagation, and test before going live."
 canonical: "https://bithost.io/guides/point-domain-to-server/"
-og_title: "How to Point Your Domain to Your VPS - bithost Guide"
+og_title: "How to Point Your Domain to Your VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/point-domain-to-server/"
 og_description: "Point your domain to your VPS: find your server IP, add an A record at your registrar, wait for DNS propagation, and test before going live."
 og_type: article

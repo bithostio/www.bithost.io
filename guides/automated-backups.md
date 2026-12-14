@@ -2,13 +2,13 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Set Up Backups for Your VPS | Guides | bithost"
+title: "How to Set Up Backups for Your VPS | Guides | BitHost"
 h1: "How to Set Up Backups for Your VPS"
-description: "Learn how to back up your VPS with bithost: automatic backups, manual snapshots, rsync file backups, and database dumps. Protect your server in minutes."
+description: "Learn how to back up your VPS with BitHost: automatic backups, manual snapshots, rsync file backups, and database dumps. Protect your server in minutes."
 canonical: "https://bithost.io/guides/automated-backups/"
-og_title: "How to Set Up Backups for Your VPS - bithost Guide"
+og_title: "How to Set Up Backups for Your VPS - BitHost Guide"
 og_url: "https://bithost.io/guides/automated-backups/"
-og_description: "Learn how to back up your VPS with bithost: automatic backups, manual snapshots, rsync file backups, and database dumps. Protect your server in minutes."
+og_description: "Learn how to back up your VPS with BitHost: automatic backups, manual snapshots, rsync file backups, and database dumps. Protect your server in minutes."
 og_type: article
 schema_type: Article
 category: "Security"
@@ -18,7 +18,7 @@ date_published: "2026-05-01"
 date_modified: "2026-06-15"
 toc:
   - { id: "backup-strategy-the-3-2-1-rule", label: "Backup Strategy: The 3-2-1 Rule" }
-  - { id: "option-1-bithost-backups-and-snapshots-easiest", label: "Option 1: bithost Backups and Snapshots (Easiest)" }
+  - { id: "option-1-bithost-backups-and-snapshots-easiest", label: "Option 1: BitHost Backups and Snapshots (Easiest)" }
   - { id: "option-2-automated-file-backups-with-rsync", label: "Option 2: Automated File Backups with rsync" }
   - { id: "option-3-database-backups-mysqlmariadb", label: "Option 3: Database Backups (MySQL/MariaDB)" }
   - { id: "testing-your-backups", label: "Testing Your Backups" }
@@ -44,14 +44,14 @@ corruption, or a [security incident](/guides/secure-your-server/).
 At minimum: enable provider snapshots **and** back up critical files to
 an external location.
 
-## Option 1: bithost Backups and Snapshots (Easiest)
+## Option 1: BitHost Backups and Snapshots (Easiest)
 
-You don't need the command line for full-server recovery. Every bithost
+You don't need the command line for full-server recovery. Every BitHost
 server has a **Backups** tab with two built-in options: scheduled
 **automatic backups** and on-demand **snapshots**. Open your server from
 the **Servers** list and click the **Backups** tab.
 
-<img src="/assets/screenshots/bithost_server_management_backups_and_snapshots_5.webp" alt="bithost server Backups tab showing the Automatic backups toggle and the Create snapshot field" width="1176" height="656" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--rd-line);">
+<img src="/assets/screenshots/bithost_server_management_backups_and_snapshots_5.webp" alt="BitHost server Backups tab showing the Automatic backups toggle and the Create snapshot field" width="1176" height="656" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--rd-line);">
 
 ### Automatic backups
 

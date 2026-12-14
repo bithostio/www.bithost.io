@@ -2,11 +2,11 @@
 layout: guide
 nav: guides
 jsonld: jsonld/guide.html
-title: "How to Scale Your VPS Resources | Guides | bithost"
+title: "How to Scale Your VPS Resources | Guides | BitHost"
 h1: "How to Scale Your VPS Resources"
 description: "Scale your VPS as you grow: when to add CPU, RAM, or storage, how vertical resizing works, and how to resize safely without losing data."
 canonical: "https://bithost.io/guides/scale-server-resources/"
-og_title: "How to Scale Your VPS Resources - bithost Guide"
+og_title: "How to Scale Your VPS Resources - BitHost Guide"
 og_url: "https://bithost.io/guides/scale-server-resources/"
 og_description: "Scale your VPS as you grow: when to add CPU, RAM, or storage, how vertical resizing works, and how to resize safely without losing data."
 og_type: article
