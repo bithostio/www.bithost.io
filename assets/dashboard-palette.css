@@ -1,0 +1,32 @@
+/* Light-mode color tokens copied from dashboard.bithost.io:
+   app/assets/tailwind/application.css, :root in @layer base.
+   Keep the values synchronized with that source; do not approximate the blue. */
+:root {
+  --bh-brand-darker: #1e295a;
+  --bh-brand-dark: #364ca1;
+  --bh-brand: #4f64e1;
+  --bh-brand-light: #7097e6;
+  --bh-brand-lighter: #87b6ea;
+  --bh-success-lighter: #bdf4d9;
+  --bh-success: #5fc97b;
+  --bh-success-darker: #4da35f;
+  --bh-error-lighter: #ffaeae;
+  --bh-error: #ff7b7b;
+  --bh-error-darker: #c14c4c;
+  --bh-info-lighter: #aedeff;
+  --bh-info: #57aff7;
+  --bh-info-darker: #038be8;
+  --bh-black: #25252e;
+  --bh-gray-darker: #646570;
+  --bh-gray-dark: #8b8b94;
+  --bh-gray: #b1b2b7;
+  --bh-gray-light: #cdced1;
+  --bh-gray-lighter: #efefef;
+  --bh-white: #f9f9f9;
+  --bh-white-true: #fff;
+  --bh-on-brand: #f9f9f9;
+  --bh-link: #4f64e1;
+  --bh-raised: #f9f9f9;
+  --bh-scrim: #25252e;
+  --bh-brand-tint: #e8eaf6;
+}

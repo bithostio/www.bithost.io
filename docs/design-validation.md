@@ -1,3 +1,26 @@
+# Product fidelity and dashboard palette correction
+
+The homepage now uses the original control-panel image and the existing top-up screenshot. The approximate HTML interfaces, interactive preview script, and generated mockup share image have been removed. The screenshot assets are unchanged, render at their intrinsic proportions, and link to their full-size originals.
+
+All 27 light-mode color tokens in `assets/dashboard-palette.css` match the dashboard's `app/assets/tailwind/application.css` exactly. Primary blue is `#4f64e1`; hover is `#364ca1`. Page text, backgrounds, borders, links, and selected states use the corresponding dashboard tokens. Marketing typography remains separate from the product screenshots.
+
+Verification for this correction:
+
+- Jekyll production build passed.
+- Compared all palette values directly with the dashboard source.
+- Compared the four referenced product assets byte-for-byte with the original website commit `be6e3cc`; they are unchanged.
+- Verified that built HTML includes the actual screenshots, original product share image, and palette stylesheet, and excludes the retired simulated controls and script.
+- Inspected updated desktop (1440px), tablet (768px), and phone (390px) renders, including the funding section. The complete hero image may extend beyond the desktop fold; it is not cropped to force a one-screen hero.
+- Git whitespace checks passed.
+
+[Current mobile hero](validation/mobile-hero.jpg) · [Original control-panel image](../assets/bithost-control-panel-img.png)
+
+The taste gate, performance numbers, interaction harness results, and image-related waivers below describe the initial redesign at `371a5c6`. They are historical and are not fresh test results for this correction. The full taste gate was not rerun for this focused update.
+
+---
+
+## Initial redesign report
+
 GATE: OPEN 3 (rounds used up)
 
 Reviewed on 2026-12-14 with taste-skill 2.5.1. The three required gate rounds reduced 30 open findings to 3. This is a reviewable implementation with documented exceptions, not a clean taste-gate pass.
@@ -10,7 +33,7 @@ Reviewed on 2026-12-14 with taste-skill 2.5.1. The three required gate rounds re
 | `neighbour` | `#questions`, 390px | The checker’s section crop includes 421px of the footer for the same reason. |
 | `hero-maxchars` | Hero, 390px | A substituted 36-character stress-test headline makes the hero 882px tall in an 844px viewport. The actual headline and full preview fit, as shown in the mobile screenshot. A longer future headline needs another layout review. |
 
-The full gate output, including targets and suggested fixes, is in [taste-gate.txt](validation/taste-gate.txt). No further implementation changes were made after its final OPEN result.
+The full gate output, including targets and suggested fixes, is in [taste-gate.txt](validation/taste-gate.txt). This was the result at commit 371a5c6, before the product-fidelity correction.
 
 ## Five explicit waivers
 
@@ -51,4 +74,4 @@ No coined brand, invented customer figures, testimonials, address, opening hours
 
 The dashboard was read-only. Signup, real payments, server provisioning, production analytics, authenticated API requests, and deployment were not exercised. Existing long-form and legal content was not comprehensively rewritten.
 
-[Desktop hero / share image](../assets/og-home.jpg) · [Mobile hero](validation/mobile-hero.jpg) · [Review and decisions](design-review.md)
+[Desktop hero / share image](../assets/bithost-control-panel-img.png) · [Mobile hero](validation/mobile-hero.jpg) · [Review and decisions](design-review.md)

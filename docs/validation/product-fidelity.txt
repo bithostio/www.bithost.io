@@ -1,0 +1,7 @@
+PASS: Jekyll production build.
+PASS: 27 dashboard light color tokens match their source exactly.
+PASS: original control-panel WebP, mobile WebP, PNG and top-up screenshot unchanged from be6e3cc.
+PASS: original screenshots and product share image referenced in built HTML.
+PASS: no retired dashboard mockup controls, wallet mockup, or home.js script in built HTML.
+PASS: site-specific home and brand styles use shared dashboard color variables.
+Visual inspection: 1440px desktop, 768px tablet, 390px mobile.

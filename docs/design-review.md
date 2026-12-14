@@ -2,7 +2,7 @@
 
 Software: cloud VPS resale, funded with cryptocurrency.
 
-Design: Bithost brand palette (off-white #f5f6f8, ink #171b2c, blue #4f64e1), Funnel Display / Funnel Sans / DM Mono, centred product hero, central navigation, column footer, wordmark close, surface-pair rhythm, solid buttons, sharp radii. The existing blue connects the public site to the dashboard; it replaces the skill's green-black palette. Taste skill 2.5.1 supplied the layout, type pairing, motion, and review tools.
+Design: Bithost brand palette (dashboard light background #f9f9f9, ink #25252e, blue #4f64e1), Funnel Display / Funnel Sans / DM Mono, centred product hero, central navigation, column footer, wordmark close, surface-pair rhythm, solid buttons, sharp radii. All color tokens come from the dashboard's light-mode palette in app/assets/tailwind/application.css. The site uses the exact primary blue, hover blue, text, surface, border, and state colors. Taste skill 2.5.1 supplied the layout, type pairing, motion, and review tools.
 
 ## Review of the starting site
 
@@ -32,13 +32,13 @@ Reviewed branch base `be6e3cc`, the built homepage, shared layouts, pricing, pay
 | CLI commands and bearer-token API | generated `bithost-cli-api/cli.html`, `api.html` |
 | Since 2014, no ID required | existing website copy; retained as client-supplied claims |
 
-No live customer data, invented testimonials, uptime statistics, or deployment timing promises are used. The dashboard visual is a marketing preview of the documented create-server flow, not a connected account. Its provider selector changes the displayed starting rate and catalogue link; it does not provision infrastructure.
+No live customer data, invented testimonials, uptime statistics, or deployment timing promises are used. Product visuals use the original control-panel image and the existing top-up screenshot unchanged. They link to the full-size assets. There are no simulated dashboard controls.
 
 ## Page plan
 
-- **Hero, one screen:** category, signup, price link, $20 minimum, create-server preview with provider choices. Picture kind: product UI. The load entrance establishes the reading order. Fluted-glass ground is confined behind the UI, with a static fallback.
+- **Hero, natural height:** category, signup, price link, $20 minimum, and the original control-panel screenshot. Picture kind: actual product image. The complete image keeps its aspect ratio; preserving it takes precedence over forcing the hero into one viewport.
 - **Providers, one screen:** compare generated starting prices, regions, and memory ranges. Picture kind: original provider marks. Prices remain USD-denominated; no unsupported SLA or unlimited-bandwidth claim.
-- **Funding, one screen:** explain account confirmation, crypto checkout, and deployment. Picture kind: top-up UI and original currency icons. The dealt `word-highlight` moment reinforces the single prepaid balance. The second dealt transition is unused because the final page is fewer than eight sections.
+- **Funding, one screen:** explain account confirmation, crypto checkout, and deployment. Picture kind: the actual top-up screenshot from the existing guide assets. The dealt `word-highlight` moment reinforces the single prepaid balance. The second dealt transition is unused because the final page is fewer than eight sections.
 - **Developer tools, one screen:** supported CLI commands and API documentation. Picture kind: terminal UI. Copy never pretends that an example command has run.
 - **Questions, one screen:** the five decisions that matter before signup, with answers visible.
 - **Close and footer, one screen on desktop:** signup, brand wordmark, site directory, legal links, and inline analytics preference. Mobile height grows to fit all links.
@@ -53,13 +53,33 @@ Taste's single-page placeholder links do not apply to a real multi-page site: re
 
 ## Implementation details
 
-- Starting plan selection chooses the cheapest available category and subtype for each provider. Homepage provider choices link directly to the matching catalogue.
+- Starting plan selection chooses the cheapest available category and subtype for each provider. Provider hashes still select the matching catalogue.
 - Shared navigation handles Escape, focus restoration, and background inertness on mobile. Pages keep working without JavaScript.
 - Both analytics choices persist; a footer control reopens preferences. Existing acceptance is migrated.
 - FAQ text and FAQ structured data share one YAML source. Starting prices in the homepage and its structured data use generated pricing.
-- The provider preview and top-up card are HTML, with original provider and coin assets. The terminal contains real documented commands. None are connected to customer accounts.
-- The homepage share image is its rendered first screen. Fonts are self-hosted with their OFL licenses.
+- The control panel uses assets/bithost-control-panel-img.webp and its existing responsive variant. Funding uses assets/screenshots/bithost_top_up_balance.webp. All screenshot files remain byte-for-byte unchanged. The terminal is a documented command example, not a simulation of the dashboard.
+- The homepage share image is the original control-panel PNG. Fonts are self-hosted with their OFL licenses.
 - Existing long-form articles and legal pages retain their content and receive the shared navigation, footer, and typography.
+
+## Product fidelity and brand colors
+
+User correction: the website must show the product that exists. Use supplied product screenshots; any future HTML recreation requires pixel-perfect fidelity to the actual product, verified against it. A merely similar layout is not acceptable. The first redesign's invented create-server and top-up interfaces were removed, including their script, styles, and generated share image.
+
+The palette is copied into `assets/dashboard-palette.css` from the light-mode `:root` in `../dashboard.bithost.io/app/assets/tailwind/application.css`:
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `--bh-brand` | `#4f64e1` | Primary blue and links |
+| `--bh-brand-dark` | `#364ca1` | Hover state |
+| `--bh-brand-darker` | `#1e295a` | Dark blue |
+| `--bh-black` | `#25252e` | Main text |
+| `--bh-gray-darker` | `#646570` | Secondary text |
+| `--bh-gray-light` | `#cdced1` | Borders |
+| `--bh-gray-lighter` | `#efefef` | Secondary surfaces |
+| `--bh-white` | `#f9f9f9` | Page background and on-brand text |
+| `--bh-brand-tint` | `#e8eaf6` | Selected states |
+
+Marketing and legacy content styles reference these tokens. No screenshots were recolored to match the site.
 
 ## Working branch
 
