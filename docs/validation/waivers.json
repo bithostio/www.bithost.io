@@ -1,0 +1,27 @@
+[
+  {
+    "check": "no-visual",
+    "target": "section#providers",
+    "reason": "The comparison uses the three existing provider logos as its visual material; a photograph or extra decorative graphic would not help compare real plans."
+  },
+  {
+    "check": "no-visual",
+    "target": "section#developers",
+    "reason": "The right column is a complete terminal UI showing documented CLI commands. It is rendered in HTML for selectable, accessible text."
+  },
+  {
+    "check": "text-only",
+    "target": "section#questions",
+    "reason": "This section is an FAQ with all five answers visible. Text is the useful content; adding an unrelated picture would obstruct the pre-signup questions."
+  },
+  {
+    "check": "copy-headings",
+    "target": "h2#payments-h",
+    "reason": "Payments, balance, top-up, server configuration, and terminal are concrete product concepts verified in the dashboard and CLI source. The cloud VPS category-word matcher does not recognize these nouns."
+  },
+  {
+    "check": "container-edges",
+    "target": "div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar",
+    "reason": "This is the wordmark inside the product preview's blue application bar. Its internal inset is independent of the page's outer columns."
+  }
+]

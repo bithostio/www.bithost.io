@@ -1,0 +1,290 @@
+consistency  /Users/genadi/Developer/bithost/www.bithost.io-design-review/_site/index.html
+
+1440x900  7 screens  7 FAIL  11 WARN
+  FAIL no-visual       section#providers  "Choose your cloud."
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-01-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#developers  "Your servers, from the terminal."
+       no picture, effect or mock in this section; a feature section needs a visual  [1440-07-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#questions  "Cloud server questions."
+       the closing section is only text: no picture, icon, mock or effect in it  [1440-11-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  FAIL copy-headings   h2#payments-h  "Crypto payments, one balance."
+       "Crypto payments, one balance." names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: "A crypto top-up", "Server configuration", "Your servers, from the t")  [1440-03-copy-headings.jpg]
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  WARN scroll-linked   div.bh-split > div.bh-funding-copy > p.mo-wh__text > span.mo-w:nth-of-type(11)  "providers."
+       its colour changes with the scroll and changes back when the scroll goes back (colour), with 1 part inside it, eased after the scroll stops; 2 more parts of this section change with the scroll too (span.mo-w:nth-of-type(12), span.mo-w:nth-of-type(16)) (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [1440-04-scroll-linked.jpg]
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  WARN scroll-reveal   div.wrap > div.bh-split > div.bh-funding-copy > p.mo-wh__text  "Your crypto funds one balance for server"
+       starts "color" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [1440-05-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN copy-buttons    div#cookie-preferences > div > button:nth-of-type(1)  "Decline"
+       "Decline" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: "Allow analytics")  [1440-13-copy-buttons.jpg]
+       fix: label buttons with a verb and what the visitor gets ("Book a room", "Start free trial")
+  WARN section-gaps    main#main-content > section.hero.hero--centred / section#providers
+       155px between these sections, -31% against the median 226px  [1440-02-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#developers / section#questions
+       309px between these sections, +37% against the median 226px of gaps at a change of ground  [1440-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#developers / section#questions
+       uneven space at the edge of a band: 194px outside its edge, 115px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [1440-09-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN stranded-action section#providers > div.wrap > div.bh-provider-foot > a.btn.btn--secondary  "Compare prices →"
+       stands 663px across from the nearest text of its block ("Prices in USD. Billed hourly f")  [1440-06-stranded-action.jpg]
+       fix: put the button under or beside the text it belongs to
+  WARN fade-cut        div.bh-terminal.frame > div.bh-terminal-content > pre:nth-of-type(3) > code  "$ bh regions \ --provider digital_ocean"
+       a line of div.bh-terminal.frame fades out under its edge ("$ bh regions \ --provi"): drawn at a fraction of #ffffff on #171b2c, half-erased  [1440-10-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN copy-length     section#questions  "Cloud server questions."
+       1 section over 90 words a screen outside the UI mocks ("Cloud server questions." 135); 76 words a screen across the page (382 words in 5 screens): a tech page says it in about 80 or fewer  [1440-12-copy-length.jpg]
+       fix: cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences
+  WARN action-repeat   header.bh-header.nav > div.bh-wrap.wrap > div.bh-auth > a.btn.btn--primary:nth-of-type(2)  "create an account"
+       "create an account" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1440-14-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+  FAIL section-height  footer.bh-footer.closing  "Your next server starts here.Create an a"
+       the section's content does not fit it: its lowest content ends 876px below its top, past 828px (the section less 72px of bottom padding) (SR-2)  [1440-rhythm-01-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL section-height  section#providers  "Choose your cloud.The infrastructure you"
+       the section's content does not fit it: its lowest content ends 839px below its top, past 828px (the section less 72px of bottom padding) (SR-2)  [1440-rhythm-02-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL container-edges div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar > span.bh-app-brand  "[bithost]"
+       1 text block starts on a left line at x 225, 145px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)  [1440-rhythm-03-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  WARN container-edges ol.bh-steps > li:nth-of-type(1) > div > p  "Use your email and password, then confir"
+       3 text blocks start on a left line at x 120, 40px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also "Top up at least $20. Your paymen", "Select a provider, region, size,") (it is in a scroll scene: told as a WARN) (SR-6)  [1440-rhythm-04-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+
+1024x768  8 screens  4 FAIL  6 WARN
+  FAIL cut-text        strong#preview-rate  "$0.018/hr"
+       cut 5px at the bottom by the overflow of section.hero.hero--centred > div.wrap > div.hero-text > div.hero__window.bh-product-ground (and 2 more like it: "18", "↗ API access")  [1024-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL no-visual       section#providers  "Choose your cloud."
+       no picture, effect or mock in this section; a feature section needs a visual  [1024-02-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#developers  "Your servers, from the terminal."
+       no picture, effect or mock in this section; a feature section needs a visual  [1024-06-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#questions  "Cloud server questions."
+       the closing section is only text: no picture, icon, mock or effect in it  [1024-09-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  WARN scroll-linked   div.bh-split > div.bh-funding-copy > p.mo-wh__text > span.mo-w:nth-of-type(7)  "servers"
+       its colour changes with the scroll and changes back when the scroll goes back (colour), with 1 part inside it, eased after the scroll stops; 4 more parts of this section change with the scroll too (span.mo-w:nth-of-type(8), span.mo-w:nth-of-type(11), span.mo-w:nth-of-type(12), span.mo-w:nth-of-type(16)) (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [1024-03-scroll-linked.jpg]
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  WARN scroll-reveal   div.wrap > div.bh-split > div.bh-funding-copy > p.mo-wh__text  "Your crypto funds one balance for server"
+       starts "color" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [1024-04-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN section-gaps    section#developers / section#questions
+       212px between these sections, +28% against the median 165px of gaps at a change of ground  [1024-07-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN stranded-action section#providers > div.wrap > div.bh-provider-foot > a.btn.btn--secondary  "Compare prices →"
+       stands 311px across from the nearest text of its block ("Prices in USD. Billed hourly f")  [1024-05-stranded-action.jpg]
+       fix: put the button under or beside the text it belongs to
+  WARN fade-cut        div.bh-terminal.frame > div.bh-terminal-content > pre:nth-of-type(3) > code  "$ bh regions \ --provider digital_ocean"
+       a line of div.bh-terminal.frame fades out under its edge ("$ bh regions \ --provi"): drawn at a fraction of #ffffff on #171b2c, half-erased  [1024-08-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN action-repeat   header.bh-header.nav > div.bh-wrap.wrap > div.bh-auth > a.btn.btn--primary:nth-of-type(2)  "create an account"
+       "create an account" shows 2 times on the first screen at 1024px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1024-10-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+
+820x1180  7 screens  6 FAIL  6 WARN
+  FAIL no-visual       section#providers  "Choose your cloud."
+       no picture, effect or mock in this section; a feature section needs a visual  [820-01-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#developers  "Your servers, from the terminal."
+       no picture, effect or mock in this section; a feature section needs a visual  [820-05-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#questions  "Cloud server questions."
+       the closing section is only text: no picture, icon, mock or effect in it  [820-08-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  WARN scroll-linked   div.bh-split > div.bh-funding-copy > p.mo-wh__text > span.mo-w:nth-of-type(16)  "checkout."
+       its colour changes with the scroll and changes back when the scroll goes back (colour), with 1 part inside it, eased after the scroll stops (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [820-03-scroll-linked.jpg]
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  WARN scroll-reveal   div.wrap > div.bh-split > div.bh-funding-copy > p.mo-wh__text  "Your crypto funds one balance for server"
+       starts "color" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [820-04-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN section-gaps    main#main-content > section.hero.hero--centred / section#providers
+       140px between these sections, -58% against the median 331px  [820-02-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#developers / section#questions
+       uneven space at the edge of a band: 223px outside its edge, 108px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [820-06-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN fade-cut        div.bh-terminal.frame > div.bh-terminal-content > pre:nth-of-type(3) > code  "$ bh regions \ --provider digital_ocean"
+       a line of div.bh-terminal.frame fades out under its edge ("$ bh regions \ --provi"): drawn at a fraction of #ffffff on #171b2c, half-erased  [820-07-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  FAIL section-height  footer.bh-footer.closing  "Your next server starts here.Create an a"
+       the section's content does not fit it: its lowest content ends 1156px below its top, past 1108px (the section less 72px of bottom padding) (SR-2)  [820-rhythm-01-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL one-section     div.hero-text > div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar  "[bithost]Control panelServer configurati"
+       a band: a box 82% of the section wide on a ground of its own that holds only text: the section's own ground is the band (SR-4)  [820-rhythm-02-one-section.jpg]
+       fix: put every block of <main> in a <section>, and give a band its own section instead of a ground inside one
+  FAIL container-edges div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar > span.bh-app-brand  "[bithost]"
+       3 text blocks start on a left line at x 97, 49px from the container's left: text starts on the container's left, or on one split line (x 360, 422, 484) (also "Create server", "Starting rate") (SR-6)  [820-rhythm-03-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  WARN container-edges ol.bh-steps > li:nth-of-type(1) > div > p  "Use your email and password, then confir"
+       1 text block starts on a left line at x 76, 28px from the container's left: text starts on the container's left, or on one split line (x 360, 422, 484) (it is in a scroll scene: told as a WARN) (SR-6)  [820-rhythm-04-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+
+768x1024  7 screens  6 FAIL  6 WARN
+  FAIL no-visual       section#providers  "Choose your cloud."
+       no picture, effect or mock in this section; a feature section needs a visual  [768-01-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#developers  "Your servers, from the terminal."
+       no picture, effect or mock in this section; a feature section needs a visual  [768-04-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#questions  "Cloud server questions."
+       the closing section is only text: no picture, icon, mock or effect in it  [768-07-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  WARN scroll-linked   div.bh-split > div.bh-funding-copy > p.mo-wh__text > span.mo-w:nth-of-type(16)  "checkout."
+       its colour changes with the scroll and changes back when the scroll goes back (colour), with 1 part inside it, eased after the scroll stops (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [768-02-scroll-linked.jpg]
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  WARN scroll-reveal   div.wrap > div.bh-split > div.bh-funding-copy > p.mo-wh__text  "Your crypto funds one balance for server"
+       starts "color" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [768-03-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN section-gaps    section#questions / footer.bh-footer.closing
+       249px between these sections, +42% against the median 175px  [768-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#developers / section#questions
+       uneven space at the edge of a band: 67px outside its edge, 108px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [768-05-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN fade-cut        div.bh-terminal.frame > div.bh-terminal-content > pre:nth-of-type(3) > code  "$ bh regions \ --provider digital_ocean"
+       a line of div.bh-terminal.frame fades out under its edge ("$ bh regions \ --provi"): drawn at a fraction of #ffffff on #171b2c, half-erased  [768-06-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  FAIL section-height  footer.bh-footer.closing  "Your next server starts here.Create an a"
+       the section's content does not fit it: its lowest content ends 1000px below its top, past 952px (the section less 72px of bottom padding) (SR-2)  [768-rhythm-01-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL one-section     div.hero-text > div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar  "[bithost]Control panelServer configurati"
+       a band: a box 81% of the section wide on a ground of its own that holds only text: the section's own ground is the band (SR-4)  [768-rhythm-02-one-section.jpg]
+       fix: put every block of <main> in a <section>, and give a band its own section instead of a ground inside one
+  FAIL container-edges div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar > span.bh-app-brand  "[bithost]"
+       3 text blocks start on a left line at x 97, 49px from the container's left: text starts on the container's left, or on one split line (x 338, 396, 454) (also "Create server", "Starting rate") (SR-6)  [768-rhythm-03-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  WARN container-edges ol.bh-steps > li:nth-of-type(1) > div > p  "Use your email and password, then confir"
+       1 text block starts on a left line at x 76, 28px from the container's left: text starts on the container's left, or on one split line (x 338, 396, 454) (it is in a scroll scene: told as a WARN) (SR-6)  [768-rhythm-04-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+
+390x844  10 screens  15 FAIL  7 WARN
+  FAIL no-visual       section#providers  "Choose your cloud."
+       no picture, effect or mock in this section; a feature section needs a visual  [390-01-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL no-visual       section#developers  "Your servers, from the terminal."
+       no picture, effect or mock in this section; a feature section needs a visual  [390-04-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL text-only       section#questions  "Cloud server questions."
+       the closing section is only text: no picture, icon, mock or effect in it  [390-06-text-only.jpg]
+       fix: give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground
+  WARN scroll-linked   div.bh-split > div.bh-funding-copy > p.mo-wh__text > span.mo-w:nth-of-type(2)  "crypto"
+       its colour changes with the scroll and changes back when the scroll goes back (colour), with 1 part inside it, eased after the scroll stops; 6 more parts of this section change with the scroll too (span.mo-w:nth-of-type(5), span.mo-w:nth-of-type(7), span.mo-w:nth-of-type(8), span.mo-w:nth-of-type(11), ...) (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [390-02-scroll-linked.jpg]
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  WARN scroll-reveal   div.wrap > div.bh-split > div.bh-funding-copy > p.mo-wh__text  "Your crypto funds one balance for server"
+       starts "color" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [390-03-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN off-grid        div#cookie-preferences > div > button:nth-of-type(2)  "Allow analytics"
+       left edge at 201px, 2px off a common edge of its section at 203px (12 elements, like a:nth-of-type(4))  [390-08-off-grid.jpg]
+       fix: move it onto the page margin, or the column edge its section uses
+  WARN section-gaps    section#developers / section#questions
+       uneven space at the edge of a band: 48px outside its edge, 76px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [390-07-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN fade-cut        div.bh-terminal.frame > div.bh-terminal-content > pre:nth-of-type(3) > code  "$ bh regions \ --provider digital_ocean"
+       a line of div.bh-terminal.frame fades out under its edge ("$ bh regions \ --provi"): drawn at a fraction of #ffffff on #171b2c, half-erased  [390-05-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  FAIL section-height  section#questions  "Cloud server questions.The details worth"
+       the section is 1267px tall (1.5 screens), 421px short of two screens (1688px): every section after the hero is one screen or two, 2px either way (SR-2)  [390-rhythm-01-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#payments  "Crypto payments, one balance. Your crypt"
+       the scene's section is 1285px tall (1.5 screens), 403px short of two screens (1688px): every section after the hero is one screen or two, 2px either way; a pinned scene is (hold + 1) screens tall, so write data-big-scene-opts='{"hold": 1}' (two screens) and keep --h on the section (SR-2)  [390-rhythm-02-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  footer.bh-footer.closing  "Your next server starts here.Create an a"
+       the section is 1226px tall (1.5 screens), 382px over one screen (844px): every section after the hero is one screen or two, 2px either way (and 2 more like it: "Choose your cloud.The in", "Your servers, from the t") (SR-2)  [390-rhythm-03-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#payments  "Crypto payments, one balance. Your crypt"
+       the section starts at 2013px, 325px below the screen grid (2 x 844px): sections start on whole screens (SR-2)  [390-rhythm-04-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#questions  "Cloud server questions.The details worth"
+       the section starts at 4434px, 214px below the screen grid (5 x 844px): sections start on whole screens (SR-2)  [390-rhythm-05-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer.bh-footer.closing  "Your next server starts here.Create an a"
+       the section starts at 5701px, 207px above the screen grid (7 x 844px): sections start on whole screens (and 1 more like it: "Your servers, from the t") (SR-2)  [390-rhythm-06-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer.bh-footer.closing  "Your next server starts here.Create an a"
+       the section's content does not fit it: its lowest content ends 1202px below its top, past 1178px (the section less 48px of bottom padding) (SR-2)  [390-rhythm-07-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL one-section     section#providers  "Choose your cloud.The infrastructure you"
+       the screen at scroll 1688px (stride 2) shows 261px of section 2 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [390-rhythm-08-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     div.bh-wrap.wrap > div.bh-close.closing__cta > div.bh-close-row > h2  "Your next server starts here."
+       the screen at scroll 5064px (stride 6) shows 207px of section 6 and the heading of section 6 whole and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [390-rhythm-09-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#developers  "Your servers, from the terminal. Use the"
+       the screen at scroll 2532px (stride 3) shows 77px of section 4 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [390-rhythm-10-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL container-edges div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar > span.bh-app-brand  "[bithost]"
+       3 text blocks start on a left line at x 53, 29px from the container's left: text starts on the container's left, or on one split line (x 177, 207, 238) (also "Create server", "Starting rate") (SR-6)  [390-rhythm-11-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  WARN container-edges ol.bh-steps > li:nth-of-type(1) > div > p  "Use your email and password, then confir"
+       3 text blocks start on a left line at x 64, 40px from the container's left: text starts on the container's left, or on one split line (x 177, 207, 238) (also "Top up at least $20. Your paymen", "Select a provider, region, size,") (it is in a scroll scene: told as a WARN) (SR-6)  [390-rhythm-13-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL row-lines       div.bh-app.app-frame > div.bh-app-body > div.bh-app-main > div.bh-app-summary  "Starting rate$0.018/hr Available regions"
+       a row of 2 items: its first item starts at 53px, the container's left line at 24px; its last item ends at 337px, the container's right line at 366px (2px either way) (SR-7)  [390-rhythm-12-row-lines.jpg]
+       fix: start the row's first item on the container's left line and end its last on the right line, every item one height
+  WARN row-lines       div.bh-split > div.bh-wallet-frame.frame > div.bh-wallet > div.bh-wallet-title  "[bithost]Account balance"
+       a row of 2 items: its first item starts at 62px, the container's left line at 24px; its last item ends at 328px, the container's right line at 366px (2px either way) (it is in a scroll scene: told as a WARN) (SR-7)  [390-rhythm-14-row-lines.jpg]
+       fix: start the row's first item on the container's left line and end its last on the right line, every item one height
+
+first screen at 1280, 1152, 896  0 FAIL  0 WARN
+
+the page at 320x640, walked for what runs past the screen's edge  0 FAIL
+
+checks
+  PASS assets                 PASS shader-lint            PASS gl-fallback
+  PASS empty-visual           PASS hero-fill              PASS flush
+  PASS placeholder            PASS sample-label           PASS caption
+  PASS credit-wall            PASS nav                    PASS nav-covers
+  PASS spill                  PASS off-viewport           PASS fold-card
+  PASS hover-spill            PASS overlap-text           PASS collide
+  PASS tap-size               PASS row-gap                FAIL cut-text
+  PASS fold-cut               PASS marquee                WARN scroll-linked
+  WARN scroll-reveal          PASS pinned                 PASS loop-pause
+  PASS reduced-motion         PASS hidden-content         PASS webgl
+  FAIL no-visual              FAIL text-only              PASS card-visual
+  PASS hidden-visual          PASS card-family            PASS card-layout
+  PASS nesting                PASS effect-repeat          PASS ui-fit
+  PASS ui-centre              PASS dark-ground            PASS button-styles
+  PASS button-shape           PASS same-action            PASS button-picture
+  PASS cta                    PASS pricing-tiers          PASS copy-headline
+  PASS copy-fact              FAIL copy-headings          WARN copy-buttons
+  PASS copy-actions           PASS heading-scale          PASS stagger
+  PASS top-stagger            WARN off-grid               PASS col-edge
+  PASS right-edge             PASS centre-axis            PASS tilt
+  PASS contrast               PASS text-contrast          PASS body-size
+  PASS busy-ground            WARN section-gaps           PASS proximity
+  PASS hole                   PASS links                  PASS forms
+  PASS photo-upscale          PASS photo-set              PASS photo-credit
+  PASS nav-family             PASS nav-labels             PASS link-styles
+  PASS heading-align          PASS label-centre           PASS fake-button
+  WARN stranded-action        PASS orphan                 PASS unit-break
+  PASS tab-wrap               PASS effects-fit            WARN fade-cut
+  PASS photo-weight           WARN copy-length            PASS nav-current
+  PASS progress-bar           PASS photo-repeat           PASS button-contrast
+  PASS photo-print            PASS grounds                PASS split-align
+  PASS fact-agree             PASS fold-action            PASS action-count
+  PASS one-screen             PASS hover                  PASS hover-move
+  PASS product-shown          PASS same-object            PASS font-load
+  PASS visual-caption         PASS visual-empty           PASS effect-kind
+  PASS hero-enter             PASS moment-none            PASS street-number
+  PASS postcode               PASS coordinates            PASS company-number
+  PASS phone-number           PASS hero-screen            FAIL section-height
+  PASS section-air            FAIL one-section            PASS one-heading
+  FAIL container-edges        FAIL row-lines              PASS split-pair
+  PASS motion-layer           PASS count-text             PASS loop-cycle
+  PASS section-tile           PASS empty-area             PASS a11y-name
+  PASS img-alt                PASS field-label            PASS heading-order
+  PASS tabindex               PASS focus-ring             PASS focus-visible
+  PASS focus-hidden           PASS skip-link              PASS menu-toggle
+  PASS lang                   PASS page-meta              PASS share-meta
+  WARN action-repeat          PASS map-link               PASS open-now
+  PASS assumed                PASS run-on                 PASS form-fields
+  PASS form-send
+
+total  38 FAIL  36 WARN  (crops and report.json in /tmp/bithost-review/consistency-final)

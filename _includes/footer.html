@@ -1,59 +1,22 @@
-<!-- Site footer (server-rendered; was assets/footer.js). -->
-<footer class="rd-foot" aria-label="Site footer">
-  <div class="rd-foot-inner">
-    <div class="rd-foot-top">
-      <div>
-        <div class="rd-foot-brand">
-          <img src="/assets/logo-white-ce5f5b6b661137f848342518267ebf9b77d7e5dd90236b775503cdcd3d0c64f0.svg" alt="bithost" width="22" height="22">
-          <span class="rd-wordmark">[bithost]</span>
-        </div>
-        <p class="rd-blurb">Bithost is a privacy-first cloud reseller for DigitalOcean, Linode, and Vultr. Pay in crypto. No KYC. Hourly billing. Since 2014.</p>
-      </div>
-      <div>
-        <p class="rd-foot-col-title">Product</p>
-        <a href="/prices/">Prices</a>
-        <a href="/bithost-cli-api/">API &amp; CLI</a>
-        <a href="/anonymous-vps/">Anonymous VPS</a>
-        <a href="/windows-vps-bitcoin/">Windows VPS</a>
-        <a href="/bitcoin-vps/">VPS with Bitcoin</a>
-        <a href="/usdc-vps/">VPS with USDC</a>
-        <a href="/monero-vps/">VPS with Monero</a>
-        <a href="/digitalocean-with-crypto/">DigitalOcean with crypto</a>
-        <a href="/linode-with-crypto/">Linode with crypto</a>
-        <a href="/vultr-with-crypto/">Vultr with crypto</a>
-      </div>
-      <div>
-        <p class="rd-foot-col-title">Resources</p>
-        <a href="/guides/">Guides</a>
-        <a href="/pay-with-crypto/">Pay with Crypto</a>
-        <a href="/accepted-cryptocurrencies/">Accepted coins</a>
-        <a href="/bithost-cli-api/api/">API Docs</a>
-        <a href="/bithost-cli-api/cli/">CLI Docs</a>
-        <a href="/faq/">FAQ</a>
-      </div>
-      <div>
-        <p class="rd-foot-col-title">Company</p>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms of Service</a>
-      </div>
-      <div>
-        <p class="rd-foot-col-title">Partners</p>
-        <a href="https://www.superbithost.com/domains/domain-search" target="_blank" rel="noopener">Buy Domains with crypto</a>
-        <a href="https://www.superbithost.com/ssl-certificates/" target="_blank" rel="noopener">Buy SSL with crypto</a>
-        <a href="https://www.superbithost.com/" target="_blank" rel="noopener">Buy dedicated servers with crypto</a>
-      </div>
+<footer class="bh-footer{% if page.home %} closing{% endif %}">
+  <div class="bh-wrap wrap">
+    <div class="bh-close closing__cta close--word">
+      <div class="bh-close-row"><h2>Your next server starts here.</h2><a class="btn btn--primary bh-button" href="https://dashboard.bithost.io/registration">Create an account <span aria-hidden="true">↗</span></a></div>
+      <div class="bh-large-mark" aria-hidden="true">[bithost]</div>
     </div>
-    <div class="rd-foot-bottom">
-      <span>&#169; 2014 - 2026 &middot; bithost</span>
-      <span class="rd-foot-status">
-        {% if page.maintenance %}
-        <span class="rd-live-dot" style="background: #f0a53a; box-shadow: 0 0 0 4px rgba(240, 165, 58, 0.18);" aria-hidden="true"></span>
-        maintenance in progress
-        {% else %}
-        <span class="rd-live-dot" aria-hidden="true"></span>
-        all systems operational
-        {% endif %}
-      </span>
+    <div class="bh-directory">
+      <div class="bh-footer-columns">
+        <div><h3>Cloud servers</h3><a href="/prices/">Pricing</a><a href="/digitalocean-with-crypto/">DigitalOcean</a><a href="/linode-with-crypto/">Linode</a><a href="/vultr-with-crypto/">Vultr</a><a href="/windows-vps-bitcoin/">Windows VPS</a></div>
+        <div><h3>Crypto hosting</h3><a href="/pay-with-crypto/">How payments work</a><a href="/accepted-cryptocurrencies/">Accepted currencies</a><a href="/bitcoin-vps/">Bitcoin VPS</a><a href="/monero-vps/">Monero VPS</a><a href="/usdc-vps/">USDC VPS</a><a href="/anonymous-vps/">VPS without ID</a></div>
+        <div><h3>Resources</h3><a href="/guides/">Guides</a><a href="/bithost-cli-api/">Developer tools</a><a href="/bithost-cli-api/api/">API reference</a><a href="/bithost-cli-api/cli/">CLI reference</a><a href="/faq/">FAQ</a></div>
+        <div><h3>More with crypto</h3><a href="https://www.superbithost.com/domains/domain-search" rel="noopener">Domain names ↗</a><a href="https://www.superbithost.com/ssl-certificates/" rel="noopener">SSL certificates ↗</a><a href="https://www.superbithost.com/" rel="noopener">Dedicated servers ↗</a><a href="https://dashboard.bithost.io/">Account &amp; support ↗</a></div>
+      </div>
+      <div class="bh-legal"><span>© {{ 'now' | date: '%Y' }} Bithost</span><span>Cloud infrastructure. Crypto payments.</span><div><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button type="button" class="bh-cookie-settings" hidden>Cookie settings</button></div></div>
+      <div class="bh-consent" id="cookie-preferences" aria-label="Analytics preferences" hidden>
+        <p>Allow analytics cookies to help us understand site visits? <a href="/privacy/">Privacy policy</a></p>
+        <div><button type="button" data-consent="declined">Decline</button><button type="button" data-consent="accepted">Allow analytics</button></div>
+      </div>
+      <p class="bh-consent-status" role="status" aria-live="polite"></p>
     </div>
   </div>
 </footer>

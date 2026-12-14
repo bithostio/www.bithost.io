@@ -1,13 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="software" data-radius="sharp" data-buttons="solid" data-motion>
 <head>
 {% include head.html %}
 </head>
-<body data-theme="{{ page.theme | default: 'navy' }}" class="rd-page">
-{% if page.promo %}{% include promo-bar.html %}{% endif %}
+<body data-theme="{{ page.theme | default: 'navy' }}" class="rd-page {% if page.home %}bh-home{% else %}bh-content{% endif %}">
+<!-- Bithost brand palette; Funnel type; centred hero; central nav; column footer; wordmark close; surface pairs; solid buttons. -->
 {% include nav.html %}
+{% if content contains '<main' %}
 {{ content }}
+{% else %}
+<main id="main-content" tabindex="-1">
+{{ content }}
+</main>
+{% endif %}
 {% include footer.html %}
 {% include cookie-consent.html %}
+{% if page.home %}
+<script type="module" src="/assets/taste/system.js"></script>
+<script type="module" src="/assets/taste/layout/layout.js"></script>
+<script type="module" src="/assets/taste/motion/motion.js"></script>
+<script src="/assets/home.js" defer></script>
+{% endif %}
 </body>
 </html>

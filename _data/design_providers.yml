@@ -1,0 +1,15 @@
+- id: digitalocean
+  name: DigitalOcean
+  description: Droplets for apps, websites, and development.
+  icon: digitalocean-201fe9edbb73f3eec3b3febfda07d6fcaa4d1efe40bdf76fd9202e7524d6067b.png
+  url: /digitalocean-with-crypto/
+- id: linode
+  name: Linode
+  description: Akamai cloud compute, from Nanodes to dedicated CPUs.
+  icon: linode-669ae2d982bc7697f1bb14e9034d28af95355e90ef327b2e53f512b3d910a5a3.png
+  url: /linode-with-crypto/
+- id: vultr
+  name: Vultr
+  description: Cloud compute, high frequency instances, and GPUs.
+  icon: vultr-be998126632d56141ca769d232fbad4571ebe430eb6ad4d59bb120c9a959256b.png
+  url: /vultr-with-crypto/

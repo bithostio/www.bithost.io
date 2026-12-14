@@ -22,22 +22,21 @@ jsonld: jsonld/prices.html
       <span class="rd-breadcrumb-current">Prices</span>
     </nav>
     <div class="rd-sec-head" style="display: block; margin-bottom: 32px;">
-      <h1 id="pricing-heading">VPS pricing. <em>Hourly billing - pay only what you run.</em></h1>
+      <h1 id="pricing-heading">Cloud server pricing.<br><em>Funded with crypto.</em></h1>
     </div>
 
     <p class="rd-pricing-intro">
-      To pay for bithost servers, you must top up at least $20 in <a href="/pay-with-crypto/" style="color: var(--rd-indigo);">crypto</a>.<br>
-      Servers are billed on per-hour basis and don&#39;t require a minimum period of usage. If you used a server for less than a month, you only pay the hour-based usage. Servers are billed as long as they exist even if they are powered off. If you no longer need a server, delete it to avoid further charges. Not sure which to pick? See <a href="/guides/choose-the-right-plan/" style="color: var(--rd-indigo);">how to choose the right plan</a>, or <a href="/bitcoin-vps/" style="color: var(--rd-indigo);">buy a VPS with Bitcoin</a>.
+      Top up at least $20 in <a href="/pay-with-crypto/">crypto</a>. Plans are priced in USD and billed hourly from your balance. Servers accrue charges while they exist, including when powered off. Delete a server to stop its charges. Need help choosing? Read <a href="/guides/choose-the-right-plan/">the plan guide</a>.
     </p>
 
     <!-- Provider tabs -->
-    <div class="rd-provider-tabs" role="tablist" aria-label="Select provider" id="rd-ptabs"></div>
+    <div class="rd-provider-tabs" role="group" aria-label="Select provider" id="rd-ptabs"></div>
 
     <!-- Category cards -->
-    <div class="rd-cat-cards" id="rd-cat-cards"></div>
+    <div class="rd-cat-cards" id="rd-cat-cards" role="group" aria-label="Select server category"></div>
 
     <!-- Sub-type tabs -->
-    <div class="rd-subtype-tabs" id="rd-subtype-tabs" style="display:none"></div>
+    <div class="rd-subtype-tabs" id="rd-subtype-tabs" role="group" aria-label="Select server type" style="display:none"></div>
 
     <!-- Plan rows -->
     <ul class="rd-pricing-rows" id="rd-plan-rows" aria-label="Server plans"></ul>
@@ -59,53 +58,9 @@ jsonld: jsonld/prices.html
       <p>Plans scale from basic shared-CPU instances up to dedicated-CPU, high-memory, storage-optimized, and GPU servers. Prices are shown in USD equivalent and charged hourly from your crypto balance until the monthly cap is reached. <a href="https://dashboard.bithost.io/registration">Create an account</a> to see the full live plan list, or read <a href="/guides/choose-the-right-plan/">how to choose the right plan</a>.</p>
     </noscript>
 
-    <p style="margin-top: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: var(--rd-ink-mute); line-height: 1.6;">
+    <p class="bh-price-note">
       All prices in USD equivalent. All prices are subject to change without notice. Servers accrue charges even when powered off. Delete to stop billing.
     </p>
-  </section>
-
-  <!-- CTA BAND -->
-  <section style="
-    background: var(--rd-hero-bg);
-    color: var(--rd-hero-fg);
-    position: relative;
-    overflow: hidden;
-    padding: 96px 56px;
-    text-align: center;
-    border-top: 1px solid var(--rd-navy-3);
-  ">
-    <!-- grid overlay identical to homepage hero -->
-    <div aria-hidden="true" style="
-      position: absolute; inset: 0; pointer-events: none;
-      background-image:
-        linear-gradient(var(--rd-hero-grid) 1px, transparent 1px),
-        linear-gradient(90deg, var(--rd-hero-grid) 1px, transparent 1px);
-      background-size: 64px 64px;
-      mask-image: radial-gradient(ellipse 90% 80% at 50% 50%, #000 30%, transparent 85%);
-      -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 50%, #000 30%, transparent 85%);
-    "></div>
-
-    <div style="position: relative; max-width: 720px; margin: 0 auto;">      <h2 style="
-        font-size: clamp(2rem, 5vw, 3.2rem);
-        font-weight: 700;
-        line-height: 1.12;
-        letter-spacing: -0.02em;
-        color: var(--rd-hero-fg);
-        margin: 0 0 24px;
-      ">Top up in crypto.<br>Be root in a minute.</h2>
-
-      <p style="
-        font-size: 1rem;
-        line-height: 1.65;
-        color: var(--rd-hero-mute);
-        max-width: 480px;
-        margin: 0 auto 40px;
-      ">No cards. No KYC. Uninterrupted service since 2014. For people who'd rather not explain why they need a server.</p>
-
-      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-        <a class="rd-btn solid lg" href="https://dashboard.bithost.io/registration">Deploy a server →</a>
-      </div>
-    </div>
   </section>
 
   </main>
@@ -145,6 +100,21 @@ jsonld: jsonld/prices.html
       var RD_PRICING = rdTranslatePricing(JSON.parse(sourceEl.dataset.props));
 
       var state = { provider: 0, category: 0, subcategory: 0 };
+      function selectStartingPlan() {
+        var cheapest = Infinity;
+        RD_PRICING[state.provider].categories.forEach(function (category, ci) {
+          category.subcategories.forEach(function (subcategory, si) {
+            subcategory.plans.forEach(function (plan) {
+              var price = parseFloat(plan.mo.replace('$', ''));
+              if (price < cheapest) { cheapest = price; state.category = ci; state.subcategory = si; }
+            });
+          });
+        });
+      }
+      var requestedProvider = location.hash.slice(1);
+      var providerIndex = RD_PRICING.findIndex(function (p) { return p.id === requestedProvider; });
+      if (providerIndex >= 0) state.provider = providerIndex;
+      selectStartingPlan();
       var elPtabs    = document.getElementById('rd-ptabs');
       var elCatCards = document.getElementById('rd-cat-cards');
       var elSubtabs  = document.getElementById('rd-subtype-tabs');
@@ -155,7 +125,7 @@ jsonld: jsonld/prices.html
       function renderRows() {
         var sub = RD_PRICING[state.provider].categories[state.category].subcategories[state.subcategory];
         elRows.innerHTML = sub.plans.map(function(p) {
-          return '<li class="rd-prow"><div class="rd-pp"><span class="rd-mo">'+p.mo+'</span><span class="rd-hr">'+p.hr+'</span></div><div class="rd-specs">'+pill('RAM',p.ram)+pill('CPU',p.cpu+' vCPU')+pill('DISK',p.disk)+(p.traffic?pill('TRAFFIC',p.traffic):'')+'</div></li>';
+          return '<li class="rd-prow"><div class="rd-pp"><span class="rd-mo">'+p.mo+'</span><span class="rd-hr">'+p.hr+'</span></div><div class="rd-specs">'+pill('RAM',p.ram)+pill('CPU', /core|cpu/i.test(p.cpu) ? p.cpu : p.cpu+' vCPU')+pill('DISK',p.disk)+(p.traffic?pill('TRAFFIC',p.traffic):'')+'</div></li>';
         }).join('');
       }
       function renderSubtabs() {
@@ -163,26 +133,26 @@ jsonld: jsonld/prices.html
         if (cat.subcategories.length <= 1) { elSubtabs.style.display='none'; return; }
         elSubtabs.style.display = 'flex';
         elSubtabs.innerHTML = cat.subcategories.map(function(s,i){
-          return '<button class="rd-subtab'+(i===state.subcategory?' on':'')+'" data-si="'+i+'">'+s.name+'</button>';
+          return '<button class="rd-subtab'+(i===state.subcategory?' on':'')+'" aria-pressed="'+(i===state.subcategory)+'" data-si="'+i+'">'+s.name+'</button>';
         }).join('');
         elSubtabs.querySelectorAll('.rd-subtab').forEach(function(btn){
-          btn.addEventListener('click', function(){ state.subcategory=parseInt(this.dataset.si); elSubtabs.querySelectorAll('.rd-subtab').forEach(function(b){b.classList.remove('on');}); this.classList.add('on'); renderRows(); });
+          btn.addEventListener('click', function(){ state.subcategory=parseInt(this.dataset.si); elSubtabs.querySelectorAll('.rd-subtab').forEach(function(b){b.classList.remove('on'); b.setAttribute('aria-pressed','false');}); this.classList.add('on'); this.setAttribute('aria-pressed','true'); renderRows(); });
         });
       }
       function renderCatCards() {
         elCatCards.innerHTML = RD_PRICING[state.provider].categories.map(function(cat,i){
-          return '<button class="rd-cat-card'+(i===state.category?' on':'')+'" data-ci="'+i+'"><div class="rd-cat-card-name">'+cat.name+'</div><div class="rd-cat-card-desc">'+cat.description+'</div></button>';
+          return '<button class="rd-cat-card'+(i===state.category?' on':'')+'" aria-pressed="'+(i===state.category)+'" data-ci="'+i+'"><div class="rd-cat-card-name">'+cat.name+'</div><div class="rd-cat-card-desc">'+cat.description+'</div></button>';
         }).join('');
         elCatCards.querySelectorAll('.rd-cat-card').forEach(function(card){
-          card.addEventListener('click', function(){ state.category=parseInt(this.dataset.ci); state.subcategory=0; elCatCards.querySelectorAll('.rd-cat-card').forEach(function(c){c.classList.remove('on');}); this.classList.add('on'); renderSubtabs(); renderRows(); });
+          card.addEventListener('click', function(){ state.category=parseInt(this.dataset.ci); state.subcategory=0; elCatCards.querySelectorAll('.rd-cat-card').forEach(function(c){c.classList.remove('on'); c.setAttribute('aria-pressed','false');}); this.classList.add('on'); this.setAttribute('aria-pressed','true'); renderSubtabs(); renderRows(); });
         });
       }
       function renderProviderTabs() {
         elPtabs.innerHTML = RD_PRICING.map(function(p,i){
-          return '<button class="rd-ptab rd-ptab-'+p.id.substring(0,2)+(i===state.provider?' on':'')+'" role="tab" aria-selected="'+(i===state.provider)+'" data-pi="'+i+'">'+p.label+'</button>';
+          return '<button class="rd-ptab rd-ptab-'+p.id.substring(0,2)+(i===state.provider?' on':'')+'" aria-pressed="'+(i===state.provider)+'" data-pi="'+i+'">'+p.label+'</button>';
         }).join('');
         elPtabs.querySelectorAll('.rd-ptab').forEach(function(tab){
-          tab.addEventListener('click', function(){ state.provider=parseInt(this.dataset.pi); state.category=0; state.subcategory=0; elPtabs.querySelectorAll('.rd-ptab').forEach(function(t){t.classList.remove('on'); t.setAttribute('aria-selected','false');}); this.classList.add('on'); this.setAttribute('aria-selected','true'); renderCatCards(); renderSubtabs(); renderRows(); });
+          tab.addEventListener('click', function(){ state.provider=parseInt(this.dataset.pi); selectStartingPlan(); history.replaceState(null, '', '#' + RD_PRICING[state.provider].id); elPtabs.querySelectorAll('.rd-ptab').forEach(function(t){t.classList.remove('on'); t.setAttribute('aria-pressed','false');}); this.classList.add('on'); this.setAttribute('aria-pressed','true'); renderCatCards(); renderSubtabs(); renderRows(); });
         });
       }
       renderProviderTabs(); renderCatCards(); renderSubtabs(); renderRows();

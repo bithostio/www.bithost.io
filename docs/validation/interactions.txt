@@ -1,0 +1,1 @@
+PASS: provider preview; menu Escape/focus/inert; default, accepted, declined, reload and unavailable-storage consent; three pricing deep links and cheapest plans; provider switching. DOM-level checks, not rendered browser interaction.

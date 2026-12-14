@@ -1,18 +1,29 @@
   <meta charset="utf-8">
+  <script>document.documentElement.classList.add("bh-js")</script>
   <title>{{ page.title }}</title>
 
-  <!-- Fonts (self-hosted woff2; replaces Google Fonts to remove the third-party dependency and the refresh flash) -->
-  <link rel="preload" href="/assets/fonts/sora-v17-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/jetbrains-mono-v24-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/sora-v17-latin-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/sora-v17-latin-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/sora-v17-latin-700.woff2" as="font" type="font/woff2" crossorigin>
-
-  <!-- Logo preload -->
-  <link rel="preload" href="/assets/logo-white-ce5f5b6b661137f848342518267ebf9b77d7e5dd90236b775503cdcd3d0c64f0.svg" as="image" type="image/svg+xml">
-
-  <!-- Design system CSS -->
-  <link rel="stylesheet" href="/assets/redesign.css?v=5" media="all" />
+  {% unless page.home %}
+  <link rel="stylesheet" href="/assets/redesign.css?v=5">
+  {% endunless %}
+  <link rel="preload" href="/assets/fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {% if page.home %}
+  <link rel="stylesheet" href="/assets/taste/system.css">
+  <link rel="stylesheet" href="/assets/taste/ui/cards.css">
+  <link rel="stylesheet" href="/assets/taste/motion/motion.css">
+  <link rel="stylesheet" href="/assets/taste/backgrounds/backgrounds.css">
+  <link rel="stylesheet" href="/assets/taste/layout/layout.css">
+  {% endif %}
+  <link rel="stylesheet" href="/assets/brand.css">
+  {% if page.home %}
+  <link rel="stylesheet" href="/assets/home.css">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(function(){document.documentElement.classList.add('m-enter-done')},700)</script>
+  <link rel="modulepreload" href="/assets/taste/moments/moments.js">
+  <link rel="modulepreload" href="/assets/taste/moments/lib.js">
+  <link rel="modulepreload" href="/assets/taste/moments/word-highlight/moment.js">
+  {% endif %}
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
 
   <!-- Icons & PWA -->
   <link href="/apple-icon-57x57.png" rel="apple-touch-icon" sizes="57x57">
@@ -48,8 +59,8 @@
   <meta property="og:description" content="{{ page.og_description | default: page.description | replace: "[from_hourly]", site.data.pricing.from_hourly }}">
   <meta property="og:type" content="{{ page.og_type | default: 'website' }}">
   <meta property="og:image" content="{{ page.og_image | default: 'https://bithost.io/assets/og-image.png' }}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="{{ page.og_image_width | default: 1200 }}">
+  <meta property="og:image:height" content="{{ page.og_image_height | default: 630 }}">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
@@ -62,4 +73,4 @@
 
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#4f64e1">
+  <meta name="theme-color" content="#f5f6f8">

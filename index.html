@@ -1,539 +1,143 @@
 ---
 layout: default
+home: true
 permalink: /
-promo: true
-title: "Buy a VPS with Crypto & Bitcoin - No KYC | bithost"
-description: "Buy a VPS with crypto - pay for DigitalOcean, Linode & Vultr cloud servers in Bitcoin or 300+ coins. No KYC, anonymous signup, hourly billing. Since 2014."
-keywords: "crypto vps, cryptocurrency hosting, buy vps with crypto, buy server with crypto, crypto vps hosting, vps with crypto, crypto server hosting, vps pay with crypto, no kyc vps, anonymous vps hosting"
+title: "Bithost — Cloud servers paid in crypto"
+description: "Pay for DigitalOcean, Linode and Vultr cloud servers with Bitcoin and other cryptocurrencies. Hourly billing from [from_hourly]. Minimum top-up $20."
 canonical: "https://bithost.io/"
-og_title: "Bithost - VPS Hosting Paid in Bitcoin &amp; Crypto | No KYC Since 2014"
-og_url: "https://bithost.io"
-og_description: "Buy DigitalOcean, Linode, and Vultr servers with Bitcoin, ETH, LTC, DOGE and more. No KYC, anonymous signup, hourly billing. 30K+ users since 2014."
-twitter_title: "Bithost - Crypto VPS Hosting Paid in Bitcoin &amp; Crypto"
-twitter_description: "DigitalOcean, Linode, and Vultr servers paid in Bitcoin, Monero, and other coins. No KYC. Anonymous signup. Hourly billing. Since 2014."
+og_title: "Bithost — Cloud servers paid in crypto"
+og_url: "https://bithost.io/"
+og_image: "https://bithost.io/assets/og-home.jpg"
+og_image_width: 1440
+og_image_height: 900
+og_description: "DigitalOcean, Linode and Vultr. One prepaid balance, funded with crypto. No ID required. Hourly billing."
 jsonld: jsonld/home.html
 ---
-
-
-
-  <!-- ===== HERO ===== -->
-  <section class="rd-hero" aria-labelledby="hero-heading">
-    <div class="rd-hero-grid">
-      <div class="rd-hero-left">
-        <h1 id="hero-heading">
-          Buy VPS<br>
-          with <span class="rd-alt">Bitcoin &amp; Crypto.</span>
-        </h1>
-        <p class="rd-sub">
-          Deploy <a href="https://m.do.co/c/39a3000d9437" target="_blank" rel="noopener sponsored" style="color: var(--rd-indigo);">DigitalOcean</a>, <a href="https://www.linode.com/?r=5f337a992b6647af32e5c3ce9cc84ae666b80fc1" target="_blank" rel="noopener sponsored" style="color: var(--rd-indigo);">Linode</a> &amp; <a href="https://www.vultr.com/?ref=8536801" target="_blank" rel="noopener sponsored" style="color: var(--rd-indigo);">Vultr</a> VPS servers in seconds - paid entirely in Bitcoin and crypto.
-          <b>No KYC, no credit card, no paperwork.</b> Just top up your balance and deploy. Trusted since 2014.
-        </p>
-        <div class="rd-hero-ctas">
-          <a class="rd-btn solid lg" href="https://dashboard.bithost.io/registration">Deploy a server →</a>
-          <a class="rd-btn lg" href="/prices/">See prices</a>
+<main id="main-content" tabindex="-1">
+  <section class="hero hero--centred bh-hero" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__c">
+        <p class="bh-notice">Independent cloud hosting since 2014</p>
+        <h1 id="hero-h">Cloud servers.<br>Paid in crypto.</h1>
+        <p class="hero__lead">Run your projects on DigitalOcean, Linode, and Vultr.<br class="bh-desktop-break"> Pay from one crypto-funded balance. No ID required.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://dashboard.bithost.io/registration">Create an account <span aria-hidden="true">↗</span></a>
+          <a class="btn btn--secondary" href="/prices/">Compare prices <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="bh-hero-note">From {{ site.data.pricing.from_hourly }} <span aria-hidden="true">·</span> $20 minimum top-up</p>
+      </div>
+      <div class="hero__window bh-product-ground" data-fx="fluted-glass" data-fx-seed="14" aria-label="Create-server interface preview">
+        <div class="bh-app app-frame" data-enter-media>
+          <div class="bh-app-bar"><span class="bh-app-brand">[bithost]</span><span>Control panel</span><span class="bh-app-preview">Server configuration</span></div>
+          <div class="bh-app-body">
+            <div class="bh-app-sidebar" aria-hidden="true"><span class="is-selected">▤ &nbsp; Servers</span><span>▧ &nbsp; Backups</span><span>⌘ &nbsp; SSH keys</span><span>↗ &nbsp; API access</span></div>
+            <div class="bh-app-main">
+              <div class="bh-app-title"><strong>Create server</strong><span>01 / Provider</span></div>
+              <div class="bh-provider-picker" role="group" aria-label="Preview a cloud provider">
+                {% for provider in site.data.design_providers %}
+                {% assign rates = site.data.pricing.providers[provider.id] %}
+                <button type="button" class="bh-provider-option{% if forloop.first %} is-selected{% endif %}" data-provider="{{ provider.id }}" data-rate="{{ rates.from_hourly }}" data-regions="{{ rates.regions }}" data-name="{{ provider.name }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">
+                  <img src="/assets/providers/{{ provider.icon }}" alt="" width="24" height="24">
+                  <span>{{ provider.name }}</span><span class="bh-radio" aria-hidden="true"></span>
+                </button>
+                {% endfor %}
+              </div>
+              <div class="bh-app-summary">
+                <div><span class="bh-app-label">Starting rate</span><strong id="preview-rate">{{ site.data.pricing.providers.digitalocean.from_hourly }}</strong></div>
+                <div><span class="bh-app-label">Available regions</span><strong id="preview-regions">{{ site.data.pricing.providers.digitalocean.regions }}</strong></div>
+                <a id="preview-plans" href="/prices/#digitalocean">See provider plans <span aria-hidden="true">→</span></a>
+              </div>
+              <p class="bh-app-hint" id="preview-status" aria-live="polite">DigitalOcean · Choose your region, size, image, and SSH key in the dashboard.</p>
+            </div>
+          </div>
         </div>
       </div>
-
-      <aside class="rd-control-panel-shot" aria-label="Bithost control panel preview">
-        <div class="rd-cp-frame">
-          <div class="rd-cp-bar">
-            <span class="rd-cp-lights" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span class="rd-cp-ttl">bithost.io · control panel</span>
-            <span class="rd-cp-live">live</span>
-          </div>
-          <picture>
-            <source type="image/webp" srcset="/assets/bithost-control-panel-img-mobile.webp 846w, /assets/bithost-control-panel-img.webp 1072w" sizes="(max-width: 1024px) 100vw, 640px">
-            <img src="/assets/bithost-control-panel-img.webp" alt="Bithost dashboard showing server management interface" class="rd-cp-img" width="640" height="400" loading="eager" fetchpriority="high">
-          </picture>
-        </div>
-      </aside>
-    </div>
-
+    </div></div>
   </section>
 
-  <!-- Accepted coins strip -->
-  <div style="background: var(--rd-navy); border-top: 1px solid var(--rd-navy-3); border-bottom: 1px solid var(--rd-navy-3);">
-    <div class="rd-hero-strip" aria-label="Accepted cryptocurrencies" style="margin: 0 auto; padding: 20px 32px;">
-      <div class="rd-lbl">accepted →</div>
-      <div class="rd-coins">
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">₿</span>BTC</span>
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">Ξ</span>ETH</span>
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">Ł</span>LTC</span>
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">Ð</span>DOGE</span>
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">◎</span>USDC</span>
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">ⓜ</span>XMR</span>
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">ⓩ</span>ZEC</span>
-        <span class="rd-coin"><span class="rd-sym" aria-hidden="true">✕</span>XRP</span>
-        <a href="/pay-with-crypto/" style="text-decoration: none; color: inherit;" aria-label="See all accepted cryptocurrencies"><span class="rd-coin rd-more">+ more</span></a>
+  <section class="section bh-providers" id="providers" aria-labelledby="providers-h">
+    <div class="wrap">
+      <div class="bh-section-heading"><h2 id="providers-h">Choose your cloud.</h2><p>The infrastructure you know, with crypto payments<br class="bh-desktop-break"> and server management through Bithost.</p></div>
+      <div class="bh-provider-table">
+        <div class="bh-provider-table-head" aria-hidden="true"><span>Provider</span><span>Regions</span><span>Memory range</span><span>Starting rate</span></div>
+        {% for provider in site.data.design_providers %}
+        {% assign rates = site.data.pricing.providers[provider.id] %}
+        <a class="bh-provider-row" href="{{ provider.url }}">
+          <div class="bh-provider-name"><img src="/assets/providers/{{ provider.icon }}" alt="" width="42" height="42" loading="lazy"><div><h3>{{ provider.name }}</h3><p>{{ provider.description }}</p></div></div>
+          <div class="bh-provider-region"><span class="bh-mobile-label">Regions</span>{{ rates.regions }}</div>
+          <div class="bh-provider-memory"><span class="bh-mobile-label">Memory</span>{{ rates.memory }}</div>
+          <div class="bh-provider-price"><span class="bh-mobile-label">From</span>{{ rates.from_hourly }} <span aria-hidden="true">↗</span></div>
+        </a>
+        {% endfor %}
       </div>
+      <div class="bh-provider-foot"><p>Prices in USD. Billed hourly from your balance.<br>Delete a server to stop its charges, even if it is powered off.</p><a class="btn btn--secondary" href="/prices/">Compare prices <span aria-hidden="true">→</span></a></div>
     </div>
-  </div>
-
-  <!-- ===== STATS TICKER ===== -->
-  <div class="rd-ticker" aria-label="Key statistics">
-    <div class="rd-ticker-inner">
-      <div class="rd-cell">
-        <div class="rd-k">trusted since</div>
-        <div class="rd-v">2014</div>
-        <div class="rd-sub2">uninterrupted</div>
-      </div>
-      <div class="rd-cell">
-        <div class="rd-k">total users</div>
-        <div class="rd-v">30K<span class="rd-unit">+</span></div>
-        <div class="rd-sub2">developers, ops &amp; privacy folks</div>
-      </div>
-      <div class="rd-cell">
-        <div class="rd-k">total servers</div>
-        <div class="rd-v">210K<span class="rd-unit">+</span></div>
-        <div class="rd-sub2">deployed across 3 providers</div>
-      </div>
-      <div class="rd-cell">
-        <div class="rd-k">human support</div>
-        <div class="rd-v">Yes<span class="rd-unit">.</span></div>
-        <div class="rd-sub2">replies &lt; 2h · 7 days a week</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===== 01 · PROVIDERS ===== -->
-  <section class="rd-infra-section" aria-labelledby="providers-heading">
-
-    <!-- Top bar: eyebrow label + entry count -->
-    <div class="rd-infra-topbar">
-      <div class="rd-num rd-eyebrow">01 · infrastructure</div>
-      <div class="rd-num rd-eyebrow">Providers</div>
-    </div>
-
-    <!-- Two-column split: heading left · provider rows right -->
-    <div class="rd-infra-layout">
-
-      <!-- Left: heading column -->
-      <div class="rd-infra-left">
-        <h2 id="providers-heading">
-          Three operators.<br>
-          <em>One checkout.</em> Paid<br>
-          in crypto.
-        </h2>
-        <p class="rd-infra-sub">
-          Spin up production VPS instances on any of three top-tier providers, settle the bill in BTC, ETH, USDC, SOL and <a href="/pay-with-crypto/" style="color: #4f64e1; text-decoration: underline;">more</a>.
-        </p>
-        <div class="rd-infra-cta">
-          <a href="/prices/" class="rd-infra-cta-link">COMPARE SPECS →</a>
-          <span class="rd-infra-cta-note">prices in USD equivalent</span>
-        </div>
-      </div>
-
-      <!-- Right: provider rows -->
-      <div class="rd-providers">
-
-        <article class="rd-prov">
-          <div class="rd-idx">001</div>
-          <div class="rd-prov-main">
-            <div class="rd-pname">
-              <a href="/digitalocean-with-crypto/" style="color: inherit; text-decoration: none;">DigitalOcean</a>
-            </div>
-            <div class="rd-desc">125+ instances, 100% network SLA, premium Intel and AMD droplets.</div>
-            <div class="rd-specs">
-              <span class="rd-spec-item"><span class="rd-l">regions</span><span class="rd-r">14</span></span>
-              <span class="rd-spec-item"><span class="rd-l">ram</span><span class="rd-r">1 → 256 GB</span></span>
-              <span class="rd-spec-item"><span class="rd-l">storage</span><span class="rd-r">NVMe SSD</span></span>
-              <span class="rd-spec-item"><span class="rd-l">traffic</span>&nbsp;<span class="rd-r" style="font-weight:700;border:1.5px solid #4f64e1;border-radius:4px;padding:1px 6px;color:#4f64e1;">Unlimited*</span></span>
-            </div>
-          </div>
-          <div class="rd-from">
-            <div class="rd-price"><span class="rd-u" style="font-size: 0.38em; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(14,17,36,0.65); display: block; margin-bottom: 2px;">from</span>$0.018<span class="rd-u">/hr</span></div>
-            <div class="rd-alt-price">paid in crypto</div>
-            <div class="rd-badge">most popular</div>
-          </div>
-        </article>
-
-        <article class="rd-prov">
-          <div class="rd-idx">002</div>
-          <div class="rd-prov-main">
-            <div class="rd-pname">
-              <a href="/linode-with-crypto/" style="color: inherit; text-decoration: none;">Linode</a>
-            </div>
-            <div class="rd-desc">50+ instances, 99.9% uptime, high-memory plans up to 192 GB and <a href="/prices/" style="color: var(--rd-indigo);">dedicated CPU instances</a>.</div>
-            <div class="rd-specs">
-              <span class="rd-spec-item"><span class="rd-l">regions</span><span class="rd-r">11</span></span>
-              <span class="rd-spec-item"><span class="rd-l">ram</span><span class="rd-r">1 → 192 GB</span></span>
-              <span class="rd-spec-item"><span class="rd-l">storage</span><span class="rd-r">NVMe SSD</span></span>
-              <span class="rd-spec-item"><span class="rd-l">traffic</span>&nbsp;<span class="rd-r" style="font-weight:700;border:1.5px solid #4f64e1;border-radius:4px;padding:1px 6px;color:#4f64e1;">Unlimited*</span></span>
-            </div>
-          </div>
-          <div class="rd-from">
-            <div class="rd-price"><span class="rd-u" style="font-size: 0.38em; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(14,17,36,0.65); display: block; margin-bottom: 2px;">from</span>$0.015<span class="rd-u">/hr</span></div>
-            <div class="rd-alt-price">paid in crypto</div>
-            <div class="rd-badge">best value</div>
-          </div>
-        </article>
-
-        <article class="rd-prov">
-          <div class="rd-idx">003</div>
-          <div class="rd-prov-main">
-            <div class="rd-pname">
-              <a href="/vultr-with-crypto/" style="color: inherit; text-decoration: none;">Vultr</a>
-            </div>
-            <div class="rd-desc">100+ instances, latest Nvidia GPUs, Intel and AMD CPUs, NVMe drives, 32 locations worldwide including US, Europe, Asia.</div>
-            <div class="rd-specs">
-              <span class="rd-spec-item"><span class="rd-l">regions</span><span class="rd-r">32</span></span>
-              <span class="rd-spec-item"><span class="rd-l">ram</span><span class="rd-r">512 MB → 96 GB</span></span>
-              <span class="rd-spec-item"><span class="rd-l">storage</span><span class="rd-r">NVMe SSD</span></span>
-              <span class="rd-spec-item"><span class="rd-l">traffic</span>&nbsp;<span class="rd-r" style="font-weight:700;border:1.5px solid #4f64e1;border-radius:4px;padding:1px 6px;color:#4f64e1;">Unlimited*</span></span>
-            </div>
-          </div>
-          <div class="rd-from">
-            <div class="rd-price"><span class="rd-u" style="font-size: 0.38em; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(14,17,36,0.65); display: block; margin-bottom: 2px;">from</span>$0.018<span class="rd-u">/hr</span></div>
-            <div class="rd-alt-price">paid in crypto</div>
-            <div class="rd-badge">widest reach</div>
-          </div>
-        </article>
-
-      </div><!-- /.rd-providers -->
-    </div><!-- /.rd-infra-layout -->
-
-    <p style="margin-top: 28px; font-size: 12px; color: var(--rd-ink-mute); font-family: 'JetBrains Mono', monospace; text-align: center; max-width: 720px; margin-left: auto; margin-right: auto; line-height: 1.6;">* Unlimited traffic is subject to fair and reasonable use. Excessive or abusive bandwidth consumption that impacts other users or provider infrastructure may be subject to throttling, review or additional charges.</p>
   </section>
 
-  <!-- ===== 02 · HOW IT WORKS ===== -->
-  <div class="rd-dark">
-    <div class="rd-inner">
-      <style>
-        @media (min-width: 1200px) {
-          #rd-loop-head { max-width: none; white-space: nowrap; font-size: clamp(30px, 3vw, 40px); }
-        }
-      </style>
-      <div class="rd-sec-head">
-        <div class="rd-num rd-eyebrow">02 · the loop</div>
-        <h2 id="rd-loop-head">Top up. Deploy. <em>Forget the invoice.</em></h2>
-        <div class="rd-aux">three steps · zero forms</div>
-      </div>
-
-      <div class="rd-steps">
-        <div class="rd-step">
-          <div class="rd-step-num">step 01 - fund</div>
-          <h3>Load credits.</h3>
-          <p>Top up with your crypto of choice - secure, straightforward, no surprises. No auto-renewals, no hidden fees. Minimum top up: $20.</p>
+  <section class="section ground-surface bh-funding" id="payments" data-moment="word-highlight" aria-labelledby="payments-h">
+    <div class="wrap">
+      <h2 id="payments-h">Crypto payments, one balance.</h2>
+      <div class="bh-split">
+        <div class="bh-funding-copy">
+          <p class="mo-wh__text">Your crypto funds one balance for servers across all three providers. Choose your coin at checkout.</p>
+          <ol class="bh-steps">
+            <li><span>01</span><div><h3>Your Bithost account</h3><p>Use your email and password, then confirm your email.</p></div></li>
+            <li><span>02</span><div><h3>A crypto top-up</h3><p>Top up at least $20. Your payment credits a USD balance.</p></div></li>
+            <li><span>03</span><div><h3>Server configuration</h3><p>Select a provider, region, size, image, and SSH key.</p></div></li>
+          </ol>
+          <a class="link" href="/pay-with-crypto/">See payment options</a>
         </div>
-
-        <div class="rd-step">
-          <div class="rd-step-num">step 02 - provision</div>
-          <h3>Pick a region. Pick a size.</h3>
-          <p>Linux or <a href="/windows-vps-bitcoin/" style="color: var(--rd-indigo);">Windows*</a>, 30+ locations, endless possibilities. GPU powerhouses, memory monsters, storage beasts, CPU crunchers, or a perfectly balanced general purpose machine with Intel's finest inside - whatever your workload demands, we've got the instance for it.<br><span style="font-size: 12px; color: rgba(255,255,255,0.45); font-family: 'JetBrains Mono', monospace;">* Windows available on Vultr servers only.</span></p>
-        </div>
-
-        <div class="rd-step">
-          <div class="rd-step-num">step 03 - operate</div>
-          <h3>Run it. Resize it. Snapshot it.</h3>
-          <p>Full root via SSH. Reboot, rebuild, resize from the dashboard or the <a href="/bithost-cli-api/cli/" style="color: #4f64e1; text-decoration: none;"><code style="font-family: 'JetBrains Mono',monospace; color: #4f64e1;">bh</code> CLI</a>. Hourly billing. Burn it down when you're done.</p>
-        </div>
-      </div>
-
-      <!-- Step flow connector -->
-      <div style="display:flex; align-items:center; justify-content:space-between; padding:1.5rem 2rem; gap:0; margin-top: 32px;">
-
-        <div style="display:flex; flex-direction:column; align-items:center; gap:8px; flex:1;">
-          <div style="width:48px;height:48px;border-radius:50%;border:1.5px solid #4f64e1;display:flex;align-items:center;justify-content:center;">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4f64e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 8v-3a1 1 0 0 0 -1 -1h-10a2 2 0 0 0 0 4h12a1 1 0 0 1 1 1v3m0 4v3a1 1 0 0 1 -1 1h-12a2 2 0 0 1 -2 -2v-12"/><path d="M20 12v4h-4a2 2 0 0 1 0 -4h4"/></svg>
+        <div class="bh-wallet-frame frame" role="img" aria-label="Top-up flow: add 20 US dollars of credit, select a cryptocurrency at checkout, then deploy a server">
+          <div class="bh-wallet">
+            <div class="bh-wallet-title"><span>[bithost]</span><span>Account balance</span></div>
+            <div class="bh-wallet-amount"><span>Top-up amount</span><div>$20<span>.00</span><small>USD</small></div></div>
+            <div class="bh-wallet-currencies">
+              <span><img src="/assets/coins/btc.svg" alt="" width="32" height="32" loading="lazy">Bitcoin<small>BTC</small></span>
+              <span><img src="/assets/coins/eth.svg" alt="" width="32" height="32" loading="lazy">Ethereum<small>ETH</small></span>
+              <span><img src="/assets/coins/usdc.svg" alt="" width="32" height="32" loading="lazy">USD Coin<small>USDC</small></span>
+              <span><img src="/assets/coins/xmr.svg" alt="" width="32" height="32" loading="lazy">Monero<small>XMR</small></span>
+            </div>
+            <div class="bh-wallet-bottom"><span>Crypto checkout</span><span aria-hidden="true">↗</span></div>
           </div>
-          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.1em;color:rgba(255,255,255,0.4);text-transform:uppercase;">Fund</span>
         </div>
-
-        <div style="flex:1; height:1.5px; background:#4f64e1; margin:0 4px; margin-bottom:22px; opacity:0.5;"></div>
-
-        <div style="display:flex; flex-direction:column; align-items:center; gap:8px; flex:1;">
-          <div style="width:48px;height:48px;border-radius:50%;border:1.5px solid #4f64e1;display:flex;align-items:center;justify-content:center;">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4f64e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z"/></svg>
-          </div>
-          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.1em;color:rgba(255,255,255,0.4);text-transform:uppercase;">Provision</span>
-        </div>
-
-        <div style="flex:1; height:1.5px; background:#4f64e1; margin:0 4px; margin-bottom:22px; opacity:0.5;"></div>
-
-        <div style="display:flex; flex-direction:column; align-items:center; gap:8px; flex:1;">
-          <div style="width:48px;height:48px;border-radius:50%;border:1.5px solid #4f64e1;display:flex;align-items:center;justify-content:center;">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4f64e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M8 9l3 3l-3 3"/><path d="M13 15l3 0"/><path d="M3 4m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z"/></svg>
-          </div>
-          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.1em;color:rgba(255,255,255,0.4);text-transform:uppercase;">Operate</span>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-
-  <!-- ===== 03 · WHY BITHOST ===== -->
-  <section class="rd-block rd-tight" aria-labelledby="why-heading">
-    <div class="rd-sec-head">
-      <div class="rd-num rd-eyebrow">03 · why bithost</div>
-      <h2 id="why-heading"><em>"Just works"</em> since 2014. For people who'd rather not show their ID.</h2>
-      <div class="rd-aux">trust · privacy · ops</div>
-    </div>
-
-    <div class="rd-trust-grid">
-      <div class="rd-trust-cell" style="grid-column: span 4; display: flex; flex-direction: column;">
-        <div class="rd-tt">privacy</div>
-        <div class="rd-big" style="min-height: 110px;">No KYC. No paperwork. No drama.</div>
-        <p style="margin-top: 12px; color: var(--rd-ink-mute); font-size: 14px; line-height: 1.55;">
-          We don't ask for ID. We don't issue invoices in your real name unless you want one. Email and password is the whole onboarding - the simplest way to run an <a href="/anonymous-vps/" style="color: var(--rd-indigo);">anonymous VPS</a>.
-        </p>
-      </div>
-
-      <div class="rd-trust-cell rd-feat" style="grid-column: span 4; display: flex; flex-direction: column;">
-        <div class="rd-tt">variety</div>
-        <div class="rd-big" style="color: var(--rd-paper); min-height: 110px;">Top-tier providers.</div>
-        <p style="margin-top: 12px; color: var(--rd-white-mute); font-size: 14px; line-height: 1.55;">
-          We ride with the best. 125+ DigitalOcean, 100+ Vultr, 50+ Linode. Hundreds of instances across the top providers in the game.
-        </p>
-      </div>
-
-      <div class="rd-trust-cell rd-dark-cell" style="grid-column: span 4; display: flex; flex-direction: column;">
-        <div class="rd-tt">payments</div>
-        <div class="rd-big" style="color: var(--rd-paper); min-height: 110px;">Bitcoin & other coins accepted. No fees.</div>
-        <p style="margin-top: 12px; color: var(--rd-white-mute); font-size: 14px; line-height: 1.55;">
-          Got crypto? We speak your language. Buy a <a href="/bitcoin-vps/" style="color: var(--rd-indigo);">Bitcoin VPS</a>, pay with <a href="/usdc-vps/" style="color: var(--rd-indigo);">USDC</a>, go private with <a href="/monero-vps/" style="color: var(--rd-indigo);">Monero</a>, or see <a href="/pay-with-crypto/" style="color: var(--rd-indigo);">all accepted coins</a>.
-        </p>
-      </div>
-
-      <div class="rd-trust-cell" style="grid-column: span 6;">
-        <div class="rd-tt">just in</div>
-        <p class="rd-quote">Rent a GPU beast in seconds. Raw power on demand. Train your AI, render your vision, and scale like you mean it. No long-term commitments, just pure, unthrottled performance...paid hourly in crypto.</p>
-      </div>
-
-      <div class="rd-trust-cell rd-dark-cell" style="grid-column: span 3;">
-        <div class="rd-tt">deployed · all time</div>
-        <div class="rd-big" style="color: var(--rd-paper); font-size: 48px;">210K+</div>
-        <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: var(--rd-white-mute); letter-spacing: .06em; margin-top: 8px;">servers spun up since 2014</div>
-      </div>
-
-      <div class="rd-trust-cell" style="grid-column: span 3;">
-        <div class="rd-tt">support</div>
-        <div class="rd-big" style="font-size: 28px;">Reply in &lt; 2h</div>
-        <div style="font-family:'JetBrains Mono',monospace; font-size: 11px; color: var(--rd-ink-mute); letter-spacing: .06em; margin-top: 8px;">human, on email · 7 days/week</div>
       </div>
     </div>
   </section>
 
-  <!-- ===== 04 · CLI & API ===== -->
-  <div id="cli-api" class="rd-dark" style="border-top: 1px solid var(--rd-navy-3);">
-    <div class="rd-inner">
-      <div class="rd-sec-head">
-        <div class="rd-num rd-eyebrow">04 · cli &amp; api</div>
-        <h2>Live in your terminal as <em>bh</em>, or hit the <em>REST API</em> directly.</h2>
-        <div class="rd-aux">one-line install · bearer auth</div>
-      </div>
-
-      <div class="rd-cli-api">
-        <div class="rd-cli-api-col">
-          <div class="rd-col-eyebrow">
-            <span class="rd-col-num">A</span>
-            <span class="rd-col-tag">CLI · <span style="font-family:'JetBrains Mono',monospace;">bh</span></span>
-          </div>
-          <h3 class="rd-col-h">Skip the dashboard. Pipe it.</h3>
-          <p class="rd-col-p">Every action in the web app maps to a <code style="font-family:'JetBrains Mono',monospace; color: #4f64e1;">bh</code> subcommand. Scriptable, idempotent, JSON-out. Built for the kind of person who deploys 30 staging boxes and tears them down before lunch.</p>
-          <ul class="rd-col-list">
-            <li><span class="rd-k">01</span><span class="rd-v"><b>bh servers new</b> - spin up a server in one command.</span></li>
-            <li><span class="rd-k">02</span><span class="rd-v"><b>bh user</b> - what's left in your account.</span></li>
-            <li><span class="rd-k">03</span><span class="rd-v"><b>bh regions</b> - list all available regions.</span></li>
-            <li><span class="rd-k">04</span><span class="rd-v"><b>bh servers delete</b> - tear down a server when you're done.</span></li>
-          </ul>
-
-          <div class="rd-term" role="img" aria-label="CLI installation and usage example">
-            <div class="rd-term-bar">
-              <div class="rd-term-lights" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="rd-term-ttl">~/bithost - bh - 86×24</span>
-              <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color: var(--rd-white-mute);">zsh</span>
-            </div>
-            <div class="rd-term-body">
-              <div class="rd-row"><span class="rd-prompt">$</span><span><span class="rd-arg">curl</span> -fsSL https://bithost.io/cli | bash</span></div>
-              <div class="rd-row"><span></span><span class="rd-out">Fetching latest release...</span></div>
-              <div class="rd-row"><span></span><span class="rd-out">Downloading bh v0.1.1 for linux/amd64...</span></div>
-              <div class="rd-row"><span></span><span class="rd-out"><span class="rd-ok">Installed bh v0.1.1 to ~/.local/bin/bh</span></span></div>
-              <div class="rd-row" style="margin-top: 8px;"><span class="rd-prompt">$</span><span><span class="rd-arg">bh</span> servers new <span class="rd-flag">--name</span> myserver <span class="rd-flag">--provider</span> vultr <span class="rd-flag">--size</span> vc2-2c-4gb <span class="rd-flag">--region</span> ams</span></div>
-              <div class="rd-row"><span></span><span class="rd-out">→ provisioning droplet  . . . . . . . <span class="rd-ok">ok · 38s</span></span></div>
-              <div class="rd-row"><span></span><span class="rd-out">→ pinning floating ipv4 . . . . . . . <span class="rd-ok">ok</span></span></div>
-              <div class="rd-row"><span></span><span class="rd-out">→ ssh key (id_ed25519.pub) . . . . . <span class="rd-ok">ok</span></span></div>
-              <div class="rd-row" style="margin-top: 8px;"><span></span><span>
-                <span class="rd-term-pill">bithost · 198.51.100.42 · up</span>
-              </span></div>
-              <div class="rd-row" style="margin-top: 10px;"><span class="rd-prompt">$</span><span>ssh root@198.51.100.42<span class="rd-cursor" aria-hidden="true"></span></span></div>
-            </div>
-          </div>
+  <section class="section bh-developers" id="developers" aria-labelledby="developers-h">
+    <div class="wrap">
+      <h2 id="developers-h">Your servers, from the terminal.</h2>
+      <div class="bh-split">
+        <div class="bh-developer-copy">
+          <p class="bh-lead">Use the dashboard for the first server.<br class="bh-desktop-break"> Use <code>bh</code> for the next hundred.</p>
+          <p>List instances, inspect your balance, and automate server management with the Bithost CLI or REST API.</p>
+          <dl class="bh-tool-facts"><div><dt>Authentication</dt><dd>Bearer token</dd></div><div><dt>API format</dt><dd>JSON</dd></div><div><dt>Command line</dt><dd>Linux &amp; macOS</dd></div></dl>
+          <a class="link" href="/bithost-cli-api/">Read the developer docs</a>
         </div>
-
-        <div class="rd-cli-api-col">
-          <div class="rd-col-eyebrow">
-            <span class="rd-col-num">B</span>
-            <span class="rd-col-tag">REST API</span>
-          </div>
-          <h3 class="rd-col-h">Pipe servers into existence from any language.</h3>
-          <p class="rd-col-p">Bearer-token auth, JSON in / JSON out. Deploy, resize, snapshot, and tear down programmatically - the same primitives the dashboard and the <code style="font-family:'JetBrains Mono',monospace; color: #4f64e1;">bh</code> CLI use under the hood.</p>
-          <ul class="rd-col-list">
-            <li><span class="rd-k">post</span><span class="rd-v"><b>/servers</b> - provision a new VM across any provider.</span></li>
-            <li><span class="rd-k">get</span><span class="rd-v"><b>/servers/:id</b> - full state, including IP &amp; billing meter.</span></li>
-            <li><span class="rd-k">post</span><span class="rd-v"><b>/servers/:id/resize</b> - bump size, reboot once.</span></li>
-            <li><span class="rd-k">del</span><span class="rd-v"><b>/servers/:id</b> - stop billing immediately.</span></li>
-          </ul>
-
-          <div class="rd-term" role="img" aria-label="REST API usage example">
-            <div class="rd-term-bar">
-              <div class="rd-term-lights" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="rd-term-ttl">POST · /api/v1/servers</span>
-              <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color: var(--rd-white-mute);">curl</span>
-            </div>
-            <div class="rd-term-body">
-              <div class="rd-row"><span class="rd-prompt">$</span><span><span class="rd-arg">curl</span> <span class="rd-flag">-X POST</span> https://dashboard.bithost.io/api/v1/servers \</span></div>
-              <div class="rd-row"><span></span><span>  <span class="rd-flag">-H</span> <span class="rd-arg">"Authorization: Bearer YOUR_TOKEN"</span> \</span></div>
-              <div class="rd-row"><span></span><span>  <span class="rd-flag">-d</span> '{</span></div>
-              <div class="rd-row"><span></span><span>    <span class="rd-json-k">"name"</span>: <span class="rd-json-s">"web-prod-02"</span>,</span></div>
-              <div class="rd-row"><span></span><span>    <span class="rd-json-k">"provider"</span>: <span class="rd-json-s">"digital_ocean"</span>,</span></div>
-              <div class="rd-row"><span></span><span>    <span class="rd-json-k">"size_id"</span>: <span class="rd-json-n">5</span>,</span></div>
-              <div class="rd-row"><span></span><span>    <span class="rd-json-k">"region_id"</span>: <span class="rd-json-n">10</span>,</span></div>
-              <div class="rd-row"><span></span><span>    <span class="rd-json-k">"image_id"</span>: <span class="rd-json-n">20</span></span></div>
-              <div class="rd-row"><span></span><span>  }'</span></div>
-              <div class="rd-row" style="margin-top: 10px;"><span></span><span class="rd-out">← 201 created · server.id=<span class="rd-ok">88241</span> · ready in 38s</span></div>
-            </div>
-          </div>
-          <div style="margin-top: 20px; text-align: right;">
-            <a href="/bithost-cli-api/" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #4f64e1; text-decoration: none; border-bottom: 1px solid rgba(79,100,225,0.4); padding-bottom: 2px;">Full API & CLI documentation →</a>
+        <div class="bh-terminal frame app-frame" aria-label="Bithost CLI commands">
+          <div class="bh-terminal-bar"><span>Terminal</span><span>bh · command reference</span></div>
+          <div class="bh-terminal-content">
+            <p class="bh-code-comment"># List your servers</p><pre><code><span>$</span> bh servers list</code></pre>
+            <p class="bh-code-comment"># Check your account and balance</p><pre><code><span>$</span> bh user</code></pre>
+            <p class="bh-code-comment"># Find a DigitalOcean region</p><pre><code><span>$</span> bh regions \
+    --provider digital_ocean</code></pre>
+            <div class="bh-terminal-foot"><span>One account. Dashboard, CLI, and API.</span><span aria-hidden="true">↵</span></div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-
-  <!-- ===== 05 · PRICING PREVIEW ===== -->
-  <section class="rd-block" aria-labelledby="pricing-heading">
-    <div class="rd-sec-head">
-      <div class="rd-num rd-eyebrow">05 · prices</div>
-      <h2 id="pricing-heading">Hourly billing. <em>Pay only what you run.</em></h2>
-      <div class="rd-aux"><a href="/prices/">full pricelist →</a></div>
-    </div>
-
-    <p class="rd-pricing-intro">
-      Bithost servers are billed on a per-hour basis and don&#39;t require a minimum period of usage. If you used a server for less than a month, you only pay the hourly usage. Servers are billed as long as they exist even if they are powered off. If you no longer need a server, delete it to avoid further charges.
-    </p>
-
-    <!-- Provider tabs -->
-    <div class="rd-provider-tabs" role="tablist" aria-label="Select provider" id="rd-ptabs"></div>
-
-    <!-- Category cards -->
-    <div class="rd-cat-cards" id="rd-cat-cards"></div>
-
-    <!-- Sub-type tabs -->
-    <div class="rd-subtype-tabs" id="rd-subtype-tabs" style="display:none"></div>
-
-    <!-- Plan rows -->
-    <ul class="rd-pricing-rows" id="rd-plan-rows" aria-label="Server plans"></ul>
-
-    <div class="rd-pricing-cta-row">
-      <a href="/prices/" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #4f64e1; text-decoration: none; border-bottom: 1px solid rgba(79,100,225,0.4); padding-bottom: 2px;">Full pricelist →</a>
     </div>
   </section>
 
-    <!-- ===== 06 · FAQ ===== -->
-  <div class="rd-dark" style="border-top: 1px solid var(--rd-navy-3);">
-    <div class="rd-inner">
-      <div class="rd-sec-head">
-        <div class="rd-num rd-eyebrow">06 · faq</div>
-        <h2>Reasonable questions, <em>in plain English.</em></h2>
-        <div class="rd-aux"><a href="/faq/">full faq →</a></div>
-      </div>
-
-      <div class="rd-faqs">
-        <div class="rd-faq">
-          <h3>What are the supported cryptocurrencies on Bithost?</h3>
-          <p>We support BTC, LTC, XRP, BCH, BSV, DASH, DOGE, EOS, ETH, USDC, and ZEC. <a href="/pay-with-crypto/" style="color: var(--rd-indigo);">See all supported coins &rarr;</a></p>
-        </div>
-        <div class="rd-faq">
-          <h3>Should I use a valid email?</h3>
-          <p>Yes, you must use a valid email. We will send you reminders if your account balance is too low before your server is removed. Users who use disposable e-mails will be banned without any notification.</p>
-        </div>
-        <div class="rd-faq">
-          <h3>Why do you have a server limit with Bithost?</h3>
-          <p>By default, all accounts are limited on how many servers they can deploy. If you would like this limit increased, then please just submit a support ticket.</p>
-        </div>
-        <div class="rd-faq">
-          <h3>Is it secure?</h3>
-          <p>We do not store any card details, so you do not need to worry about them being leaked. You can also protect your account with 2-step verification. <a href="/guides/enable-2fa/" style="color: var(--rd-indigo);">Learn how to enable it &rarr;</a></p>
-        </div>
-        <div class="rd-faq">
-          <h3>Why is it more expensive than DigitalOcean, Linode, and Vultr?</h3>
-          <p>This is to mitigate the risk of converting cryptocurrencies back to USD, cover all bank taxes etc, and to help with the running costs of bithost.</p>
-        </div>
-      </div>
-
-      <div class="rd-pricing-cta-row">
-        <a href="/faq/" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #4f64e1; text-decoration: none; border-bottom: 1px solid rgba(79,100,225,0.4); padding-bottom: 2px;">View full FAQ →</a>
+  <section class="section ground-surface bh-questions" id="questions" aria-labelledby="questions-h">
+    <div class="wrap">
+      <div class="bh-split">
+        <div><h2 id="questions-h">Cloud server<br> questions.</h2><p class="bh-questions-intro">The details worth knowing before you deploy.</p><a class="link" href="/faq/">Read the full FAQ</a></div>
+        <dl class="bh-faq">
+          {% for item in site.data.home_faq %}
+          <div><dt>{{ item.question }}</dt><dd>{{ item.answer | replace: "[from_hourly]", site.data.pricing.from_hourly }}</dd></div>
+          {% endfor %}
+        </dl>
       </div>
     </div>
-  </div>
-
-
-  <!-- Sizes and prices from _data/prices.json, generated by bin/sync from the dashboard -->
-  <div id="rd-pricing-source" data-component="marketing.ProviderPrices" data-props="{{ site.data.prices | jsonify | escape }}" style="display:none"></div>
-
-  <!-- Pricing data + interactive engine -->
-  <script>
-    function rdTranslatePricing(raw) {
-      var META = { 'digitalocean':{label:'DigitalOcean',abbr:'DO'}, 'linode':{label:'Linode',abbr:'Li'}, 'vultr':{label:'Vultr',abbr:'Vu'}, 'hetzner':{label:'Hetzner',abbr:'He'} };
-      function fmtMoney(n)  { return '$'+parseFloat(n).toFixed(2)+'/mo'; }
-      function fmtHourly(n) { return '($'+parseFloat(n).toFixed(3)+'/hr)'; }
-      function fmtMemory(v) { var s=String(v).trim(); if(/[A-Z]/i.test(s)) return s; var mb=parseFloat(s); return mb>=1024?(mb/1024)+' GB':mb+' MB'; }
-      function fmtDisk(v)   { var s=String(v).trim(); if(/[A-Z]/i.test(s)) return s; var gb=parseFloat(s); return gb>=1000?parseFloat((gb/1024).toFixed(1))+' TB':gb+' GB'; }
-      function fmtBw(v)     { var n=parseFloat(v); if(!n) return ''; if(n<100) return Math.round(n)+' TB'; if(n>=1024) return Math.round(n/1024)+' TB'; return Math.round(n)+' GB'; }
-      return raw.prices.map(function(p) {
-        var m = META[p.name] || { label:p.name, abbr:p.name.substring(0,2) };
-        return { id:p.name, label:m.label, abbr:m.abbr,
-          categories: p.size_categories.filter(function(cat) { return cat.subcategories.some(function(sub) { return sub.sizes.length; }); }).map(function(cat) {
-            return { name:cat.name, description:cat.description||'',
-              subcategories: cat.subcategories.filter(function(sub) { return sub.sizes.length; }).map(function(sub) {
-                return { name:sub.name, plans:sub.sizes.map(function(s) {
-                  return { mo:fmtMoney(s.price), hr:fmtHourly(s.price_per_hour),
-                           ram:fmtMemory(s.memory), cpu:String(s.processor),
-                           disk:fmtDisk(s.disk), traffic:fmtBw(s.bandwidth) };
-                })};
-              })
-            };
-          })
-        };
-      });
-    }
-
-    (function () {
-      var state = { provider: 0, category: 0, subcategory: 0 };
-      var elPtabs    = document.getElementById('rd-ptabs');
-      var elCatCards = document.getElementById('rd-cat-cards');
-      var elSubtabs  = document.getElementById('rd-subtype-tabs');
-      var elRows     = document.getElementById('rd-plan-rows');
-      if (!elPtabs) return;
-
-      var sourceEl = document.getElementById('rd-pricing-source');
-      var RD_PRICING = rdTranslatePricing(JSON.parse(sourceEl.dataset.props));
-
-      function pill(k, v) { return '<span class="rd-spec-pill"><span class="rd-k">'+k+'</span><span class="rd-v">'+v+'</span></span>'; }
-      function renderRows() {
-        var sub = RD_PRICING[state.provider].categories[state.category].subcategories[state.subcategory];
-        elRows.innerHTML = sub.plans.map(function(p) {
-          return '<li class="rd-prow"><div class="rd-pp"><span class="rd-mo">'+p.mo+'</span><span class="rd-hr">'+p.hr+'</span></div><div class="rd-specs">'+pill('RAM',p.ram)+pill('CPU',p.cpu+' vCPU')+pill('DISK',p.disk)+(p.traffic?pill('TRAFFIC',p.traffic):'')+'</div></li>';
-        }).join('');
-      }
-      function renderSubtabs() {
-        var cat = RD_PRICING[state.provider].categories[state.category];
-        if (cat.subcategories.length <= 1) { elSubtabs.style.display='none'; return; }
-        elSubtabs.style.display = 'flex';
-        elSubtabs.innerHTML = cat.subcategories.map(function(s,i){ return '<button class="rd-subtab'+(i===state.subcategory?' on':'')+'" data-si="'+i+'">'+s.name+'</button>'; }).join('');
-        elSubtabs.querySelectorAll('.rd-subtab').forEach(function(btn){ btn.addEventListener('click', function(){ state.subcategory=parseInt(this.dataset.si); elSubtabs.querySelectorAll('.rd-subtab').forEach(function(b){b.classList.remove('on');}); this.classList.add('on'); renderRows(); }); });
-      }
-      function renderCatCards() {
-        elCatCards.innerHTML = RD_PRICING[state.provider].categories.map(function(cat,i){ return '<button class="rd-cat-card'+(i===state.category?' on':'')+'" data-ci="'+i+'"><div class="rd-cat-card-name">'+cat.name+'</div><div class="rd-cat-card-desc">'+cat.description+'</div></button>'; }).join('');
-        elCatCards.querySelectorAll('.rd-cat-card').forEach(function(card){ card.addEventListener('click', function(){ state.category=parseInt(this.dataset.ci); state.subcategory=0; elCatCards.querySelectorAll('.rd-cat-card').forEach(function(c){c.classList.remove('on');}); this.classList.add('on'); renderSubtabs(); renderRows(); }); });
-      }
-      function renderProviderTabs() {
-        elPtabs.innerHTML = RD_PRICING.map(function(p,i){ return '<button class="rd-ptab rd-ptab-'+p.id.substring(0,2)+(i===state.provider?' on':'')+'" role="tab" aria-selected="'+(i===state.provider)+'" data-pi="'+i+'">'+p.label+'</button>'; }).join('');
-        elPtabs.querySelectorAll('.rd-ptab').forEach(function(tab){ tab.addEventListener('click', function(){ state.provider=parseInt(this.dataset.pi); state.category=0; state.subcategory=0; elPtabs.querySelectorAll('.rd-ptab').forEach(function(t){t.classList.remove('on'); t.setAttribute('aria-selected','false');}); this.classList.add('on'); this.setAttribute('aria-selected','true'); renderCatCards(); renderSubtabs(); renderRows(); }); });
-      }
-      renderProviderTabs(); renderCatCards(); renderSubtabs(); renderRows();
-    })();
-  </script>
-
+  </section>
+</main>

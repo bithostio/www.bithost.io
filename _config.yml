@@ -38,3 +38,5 @@ exclude:
   - node_modules
   - _backups
   - bin                 # bin/sync, a maintenance script
+  - docs
+  - .taste-skill

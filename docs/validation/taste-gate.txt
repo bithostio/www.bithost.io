@@ -1,0 +1,19 @@
+gate: checking _site/index.html (software); this takes a few minutes on a CPU Chrome
+gate: rounds used up; 3 FAIL open
+  FAIL neighbour        #payments section.section.ground-surface "Crypto payments, one balance. Yo"  [390]
+       framed, 101px of #developers section.section.bh-developers "Your servers, from the terminal." shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL neighbour        #questions section.section.ground-surface "Cloud server questions.The detai"  [390]
+       framed, 421px of the footer shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL hero-maxchars    section.hero.hero--centred section.hero.hero--centred "Independent cloud hosting since "  [390]
+       with a 36-character h1 (heroes.json maxChars): ends at y 882, past the fold (844): 1.05 screens tall
+       fix: shorten the h1 or give the hero room for the longest headline
+  WAIVED no-visual section#providers "Choose your cloud.": The comparison uses the three existing provider logos as its visual material; a photograph or extra decorative graphic would not help compare real plans.
+  WAIVED no-visual section#developers "Your servers, from the terminal.": The right column is a complete terminal UI showing documented CLI commands. It is rendered in HTML for selectable, accessible text.
+  WAIVED text-only section#questions "Cloud server questions.": This section is an FAQ with all five answers visible. Text is the useful content; adding an unrelated picture would obstruct the pre-signup questions.
+  WAIVED copy-headings h2#payments-h "Crypto payments, one balance.": Payments, balance, top-up, server configuration, and terminal are concrete product concepts verified in the dashboard and CLI source. The cloud VPS category-word matcher does not recognize these nouns.
+  WAIVED container-edges div.hero__window.bh-product-ground > div.bh-app.app-frame > div.bh-app-bar > spa: This is the wordmark inside the product preview's blue application bar. Its internal inset is independent of the page's outer columns.
+  11 WARN (not blocking), first: scroll-reveal div.wrap > div.bh-split > div.bh-funding; copy-buttons div#cookie-preferences > div > button:nt; section-gaps main#main-content > section.hero.hero--c; section-gaps section#developers / section#questions; stranded-action section#providers > div.wrap > div.bh-pr
+Stop fixing: put these open FAILs and the waivers in your report, then finish.
+GATE: OPEN 3 (rounds used up)

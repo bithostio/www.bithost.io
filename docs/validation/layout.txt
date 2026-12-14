@@ -1,0 +1,52 @@
+
+1440x900  lines x 80 and 1360, nav 72px, one screen 900px
+  hero 900 tall; h1 87.84px/0.98, 2 lines, 521x172 at 459,150; lead 20/29, 2 lines, 470 wide; buttons 2 x 48; visual 1280x317 at 80,543
+  stress: centred h1 at 36 of 36 characters takes 2 lines, hero 900 tall
+  section section.hero.hero--centred section.hero.hero--centred "Indep y     0  h   900  content 748
+  section #providers section.section.bh-providers "Choose your cloud.T y   900  h   900  content 681
+  section #payments section.section.ground-surface "Crypto payments, o y  1800  h   900  content 695
+  section #developers section.section.bh-developers "Your servers, fro y  2700  h   900  content 586
+  section #questions section.section.ground-surface "Cloud server ques y  3600  h   900  content 648
+  no findings
+
+1024x768  lines x 48 and 976, nav 72px, one screen 768px
+  hero 768 tall; h1 60px/0.98, 2 lines, 356x118 at 334,134; lead 18/26.1, 2 lines, 423 wide; buttons 2 x 48; visual 928x305 at 48,431
+  stress: centred h1 at 36 of 36 characters takes 2 lines, hero 768 tall
+  section section.hero.hero--centred section.hero.hero--centred "Indep y     0  h   768  content 640
+  section #providers section.section.bh-providers "Choose your cloud.T y   768  h   814  content 670
+  section #payments section.section.ground-surface "Crypto payments, o y  1582  h   791  content 647
+  section #developers section.section.bh-developers "Your servers, fro y  2374  h   768  content 553
+  section #questions section.section.ground-surface "Cloud server ques y  3142  h   793  content 628
+  no findings
+
+820x1180  lines x 48 and 772, nav 72px, one screen 1180px
+  hero 1180 tall; h1 70px/0.98, 2 lines, 415x137 at 202,142; lead 18/26.1, 2 lines, 423 wide; buttons 2 x 48; visual 724x661 at 48,487
+  stress: centred h1 at 36 of 36 characters takes 2 lines, hero 1180 tall
+  section section.hero.hero--centred section.hero.hero--centred "Indep y     0  h  1180  content 1044
+  section #providers section.section.bh-providers "Choose your cloud.T y  1180  h  1180  content 742
+  section #payments section.section.ground-surface "Crypto payments, o y  2360  h  1180  content 761
+  section #developers section.section.bh-developers "Your servers, fro y  3540  h  1180  content 845
+  section #questions section.section.ground-surface "Cloud server ques y  4720  h  1180  content 758
+  no findings
+
+768x1024  lines x 48 and 720, nav 72px, one screen 1024px
+  hero 1024 tall; h1 70px/0.98, 2 lines, 415x137 at 176,142; lead 18/26.1, 2 lines, 423 wide; buttons 2 x 48; visual 672x505 at 48,487
+  stress: centred h1 at 36 of 36 characters takes 2 lines, hero 1024 tall
+  section section.hero.hero--centred section.hero.hero--centred "Indep y     0  h  1024  content 888
+  section #providers section.section.bh-providers "Choose your cloud.T y  1024  h  1024  content 742
+  section #payments section.section.ground-surface "Crypto payments, o y  2048  h  1024  content 786
+  section #developers section.section.bh-developers "Your servers, fro y  3072  h  1024  content 845
+  section #questions section.section.ground-surface "Cloud server ques y  4096  h  1024  content 758
+  no findings
+
+390x844  lines x 24 and 366, nav 64px, one screen 844px
+  hero 844 tall; h1 52px/1.02, 2 lines, 312x106 at 39,132; lead 17/23.8, 3 lines, 299 wide; buttons 2 x 48; visual 342x304 at 24,501
+  stress: centred h1 at 36 of 36 characters takes 3 lines, hero 882 tall
+  section section.hero.hero--centred section.hero.hero--centred "Indep y     0  h   844  content 709
+  section #providers section.section.bh-providers "Choose your cloud.T y   844  h  1169  content 1041
+  section #payments section.section.ground-surface "Crypto payments, o y  2013  h  1285  content 1157
+  section #developers section.section.bh-developers "Your servers, fro y  3299  h  1135  content 1007
+  section #questions section.section.ground-surface "Cloud server ques y  4434  h  1267  content 1114
+  neighbour        #payments section.section.ground-surface "Crypto payments, one balance: framed, 101px of #developers section.section.bh-developers "Your servers, from the terminal." shows
+  neighbour        #questions section.section.ground-surface "Cloud server questions.The : framed, 421px of the footer shows
+  hero-maxchars    section.hero.hero--centred section.hero.hero--centred "Independent clo: with a 36-character h1 (heroes.json maxChars): ends at y 882, past the fold (844): 1.05 screens tall

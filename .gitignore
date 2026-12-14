@@ -8,3 +8,6 @@ _site/
 # Local `bundle install` output (GitHub builds server-side; never commit these)
 vendor/
 .bundle/
+
+# Local design-tool reports and browser profiles
+.taste-skill/
