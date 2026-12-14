@@ -28,7 +28,7 @@ sidebar:
   - { url: "/guides/connect-via-ssh/", label: "Connect via SSH" }
   - { url: "/guides/secure-your-server/", label: "Secure your server" }
   - { url: "/guides/getting-started/", label: "Deploy your first server" }
-  - { url: "/guides/", label: "All guides →" }
+  - { url: "/guides/", label: "All guides" }
 ---
 
 BitHost uses SSH key authentication by default on all new servers. You

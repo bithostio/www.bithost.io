@@ -30,7 +30,7 @@ sidebar:
   - { url: "/guides/automated-backups/", label: "Set up automated backups" }
   - { url: "/guides/monitor-suspicious-activity/", label: "Monitor for threats" }
   - { url: "/guides/disable-ssh-keys/", label: "Disable SSH key auth" }
-  - { url: "/guides/", label: "All guides →" }
+  - { url: "/guides/", label: "All guides" }
 ---
 
 A freshly deployed server is exposed to the internet and needs to be

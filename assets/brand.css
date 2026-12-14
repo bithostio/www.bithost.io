@@ -13,6 +13,8 @@
   --bh-line:var(--bh-gray-light);--bh-gutter:80px;
 }
 *{box-sizing:border-box}
+/* Link labels stand on their own; disable Taste's generated arrows. */
+.link::after,.btn--arrow::after{content:none}
 html{scroll-padding-top:88px}
 body{margin:0;font-family:var(--font-text);color:var(--p-ink);background:var(--p-bg);-webkit-font-smoothing:antialiased}
 button,input,select{font:inherit}

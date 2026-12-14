@@ -100,8 +100,7 @@ border: 1px solid var(--rd-line);" loading="lazy" srcset="/assets/screenshots/bi
 * **Bitcoin (BTC)** - On-chain. Credits once the transaction has 1
   confirmation (typically 10-20 min).
 * **ETH, LTC, DOGE, [USDC](/usdc-vps/){: style="color: var(--rd-indigo);"}, XRP, ZEC, BCH and more** - Credits after
-  network confirmation. [Full list of supported coins
-  →](/pay-with-crypto/){: style="color: var(--rd-indigo);"}
+  network confirmation. [Full list of supported coins](/pay-with-crypto/){: style="color: var(--rd-indigo);"}
 
 Your balance is denominated in USD and converted at the exchange rate at
 the time of deposit. A fresh deposit address is generated for each

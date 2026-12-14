@@ -91,6 +91,10 @@ Use available high-resolution originals before upscaling. The original hero PNG 
 
 An AI super-resolution trial of the top-up screenshot was rejected: it changed the currency underline color and spacing. No generated image is shipped. The original product assets remain unchanged.
 
+## Link treatment
+
+Do not append decorative arrows to links or buttons. Use descriptive labels, link styling, and hover/focus states to communicate interactivity. This applies to navigation, calls to action, provider rows, footer links, and guide links; an optional Taste style is not a reason to reintroduce arrows. Arrows that explain a sequence in instructional prose or separate breadcrumb levels serve a different purpose.
+
 ## Working branch
 
 The redesign is on `design/crypto-cloud-redesign` in the sibling worktree `www.bithost.io-design-review`. Another design process was changing the original checkout during the review; using this isolated worktree keeps the changes independently reviewable.

@@ -21,8 +21,8 @@ jsonld: jsonld/home.html
         <h1 id="hero-h">Cloud servers.<br>Paid in crypto.</h1>
         <p class="hero__lead">Run your projects on DigitalOcean, Linode, and Vultr.<br class="bh-desktop-break"> Pay from one crypto-funded balance. No ID required.</p>
         <div class="btn-row">
-          <a class="btn btn--primary" href="https://dashboard.bithost.io/registration">Create an account <span aria-hidden="true">↗</span></a>
-          <a class="btn btn--secondary" href="/prices/">Compare prices <span aria-hidden="true">→</span></a>
+          <a class="btn btn--primary" href="https://dashboard.bithost.io/registration">Create an account</a>
+          <a class="btn btn--secondary" href="/prices/">Compare prices</a>
         </div>
         <p class="bh-hero-note">From {{ site.data.pricing.from_hourly }} <span aria-hidden="true">·</span> $20 minimum top-up</p>
       </div>
@@ -45,11 +45,11 @@ jsonld: jsonld/home.html
           <div class="bh-provider-name"><img src="/assets/providers/{{ provider.icon }}" alt="" width="42" height="42" loading="lazy"><div><h3>{{ provider.name }}</h3><p>{{ provider.description }}</p></div></div>
           <div class="bh-provider-region"><span class="bh-mobile-label">Regions</span>{{ rates.regions }}</div>
           <div class="bh-provider-memory"><span class="bh-mobile-label">Memory</span>{{ rates.memory }}</div>
-          <div class="bh-provider-price"><span class="bh-mobile-label">From</span>{{ rates.from_hourly }} <span aria-hidden="true">↗</span></div>
+          <div class="bh-provider-price"><span class="bh-mobile-label">From</span>{{ rates.from_hourly }}</div>
         </a>
         {% endfor %}
       </div>
-      <div class="bh-provider-foot"><p>Prices in USD. Billed hourly from your balance.<br>Delete a server to stop its charges, even if it is powered off.</p><a class="btn btn--secondary" href="/prices/">Compare prices <span aria-hidden="true">→</span></a></div>
+      <div class="bh-provider-foot"><p>Prices in USD. Billed hourly from your balance.<br>Delete a server to stop its charges, even if it is powered off.</p><a class="btn btn--secondary" href="/prices/">Compare prices</a></div>
     </div>
   </section>
 

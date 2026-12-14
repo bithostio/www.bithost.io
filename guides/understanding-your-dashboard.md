@@ -28,7 +28,7 @@ sidebar:
   - { url: "/guides/getting-started/", label: "Deploy your first server" }
   - { url: "/guides/choose-the-right-plan/", label: "Choose the right plan" }
   - { url: "/guides/connect-via-ssh/", label: "Connect via SSH" }
-  - { url: "/guides/", label: "All guides →" }
+  - { url: "/guides/", label: "All guides" }
 ---
 
 Every server on BitHost has its own control panel page. This is where

@@ -30,7 +30,7 @@ sidebar:
   - { url: "/guides/host-a-website-with-nginx/", label: "Host a website with Nginx" }
   - { url: "/guides/setup-ssl-https/", label: "Set up HTTPS (SSL)" }
   - { url: "/guides/point-domain-to-server/", label: "Point domain to server" }
-  - { url: "/guides/", label: "All guides →" }
+  - { url: "/guides/", label: "All guides" }
 ---
 
 This guide walks you through installing WordPress on a VPS running Ubuntu

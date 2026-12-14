@@ -28,7 +28,7 @@ sidebar_title: "Troubleshooting"
 sidebar:
   - { url: "/guides/failed-deployment/", label: "Recover from failed deploy" }
   - { url: "/guides/common-errors/", label: "Common error messages" }
-  - { url: "/guides/", label: "All guides →" }
+  - { url: "/guides/", label: "All guides" }
 ---
 
 If you can\'t connect to your server via SSH or your website is down,

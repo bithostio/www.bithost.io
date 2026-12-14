@@ -25,7 +25,7 @@ toc:
 sidebar_title: "Getting Started"
 sidebar:
   - { url: "/guides/getting-started/", label: "Deploy your first server" }
-  - { url: "/guides/", label: "All guides →" }
+  - { url: "/guides/", label: "All guides" }
 ---
 
 Intro paragraph describing what this guide covers and who it's for.

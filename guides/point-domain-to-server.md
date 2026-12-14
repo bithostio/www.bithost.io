@@ -30,7 +30,7 @@ sidebar:
   - { url: "/guides/host-a-website-with-nginx/", label: "Host a website with Nginx" }
   - { url: "/guides/install-wordpress/", label: "Install WordPress" }
   - { url: "/guides/setup-ssl-https/", label: "Set up HTTPS (SSL)" }
-  - { url: "/guides/", label: "All guides →" }
+  - { url: "/guides/", label: "All guides" }
 ---
 
 To make your website accessible via a domain (e.g. `yoursite.com`
