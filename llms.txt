@@ -21,6 +21,8 @@ bithost lets anyone deploy a Linux or Windows cloud server anonymously using cry
 
 ## Buy a VPS with crypto
 
+- [Best VPS with Crypto](https://bithost.io/best-vps-with-crypto): Compares the main no-KYC crypto VPS hosts (bithost, SporeStack, Njalla, 1984 Hosting, FlokiNET) by coins accepted, KYC, infrastructure, and jurisdiction. bithost accepts the most coins (300+ incl. Monero) and runs on DigitalOcean, Linode, and Vultr
+- [BitLaunch Alternative](https://bithost.io/bitlaunch-alternative): bithost vs BitLaunch - both no-KYC resellers of DigitalOcean, Linode, and Vultr with email-only signup and hourly billing, but bithost accepts 300+ coins incl. Monero and stablecoins while BitLaunch accepts only Bitcoin, Litecoin, and Ethereum
 - [Bitcoin VPS](https://bithost.io/bitcoin-vps): Buy a DigitalOcean, Linode, or Vultr VPS with Bitcoin - run a node, BTCPay Server, or any Linux workload
 - [Anonymous VPS](https://bithost.io/anonymous-vps): No-KYC, no-card VPS hosting - email-only signup, paid in crypto, since 2014
 - [Windows VPS with Bitcoin](https://bithost.io/windows-vps-bitcoin): Windows Server VPS on Vultr paid in crypto, full RDP access, licence included
