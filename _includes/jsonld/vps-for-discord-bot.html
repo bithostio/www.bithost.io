@@ -1,0 +1,97 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://bithost.io/vps-for-discord-bot#service",
+    "name": "Discord bot hosting on a crypto VPS - bithost",
+    "description": "Host a Discord or Telegram bot 24/7 on a Linux VPS, paid in Bitcoin or 300+ cryptocurrencies. No KYC, full root access, from $0.015/hr.",
+    "url": "https://bithost.io/vps-for-discord-bot/",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://bithost.io/#organization",
+      "name": "bithost",
+      "url": "https://bithost.io"
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "VPS for a Discord or Telegram bot - paid with crypto",
+      "description": "Cloud VPS on DigitalOcean, Linode, or Vultr for running a Discord or Telegram bot 24/7, paid with cryptocurrency. No KYC, hourly billing.",
+      "url": "https://bithost.io/vps-for-discord-bot/",
+      "priceCurrency": "USD",
+      "price": "0.015",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0.015",
+        "priceCurrency": "USD",
+        "unitCode": "HUR",
+        "unitText": "hour"
+      }
+    }
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bithost.io/" },
+      { "@type": "ListItem", "position": 2, "name": "Discord Bot Hosting", "item": "https://bithost.io/vps-for-discord-bot/" }
+    ]
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What size VPS do I need for a Discord bot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most bots are light. A 1 vCPU / 1 GB server runs a typical command or utility bot comfortably. Step up to 2 GB if your bot is in many servers at once, holds a lot in memory, or is a music bot streaming audio, which uses more CPU and bandwidth."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I keep the bot running 24/7?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Run it under a process manager rather than a plain terminal. On Node.js, PM2 keeps the process alive and restarts it on crashes; on Python, a systemd service does the same. Enable startup on boot so the bot also comes back after a server reboot."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I host a Telegram bot too?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The same small Linux VPS runs Telegram bots (python-telegram-bot, aiogram, Telegraf) exactly like Discord bots - install the runtime, upload your code, and keep it alive with a process manager."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does it cost to host a bot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A small server starts at $0.015/hr, billed hourly from a prepaid crypto balance, with a $20 minimum top-up and no contract. An always-on hobby bot costs only cents a day, and billing stops the moment you delete the server."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Node.js or Python for a Discord bot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both are fine - it comes down to what you know. Node.js with discord.js is the most common and has the largest ecosystem; Python with discord.py is popular for its readability. The VPS runs either, plus Go, Rust, Java, and anything else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I pay for bot hosting anonymously?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. bithost needs only an email - no name, ID, or card - and you pay in cryptocurrency, including Monero for stronger payment privacy. Your bot runs on real DigitalOcean, Linode, or Vultr infrastructure, managed from the bithost dashboard."
+        }
+      }
+    ]
+  }
+</script>

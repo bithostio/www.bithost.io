@@ -36,9 +36,9 @@ games like Valheim, Terraria, or CS2.
 ## Prerequisites
 
 * A cloud server with at least **2 vCPUs and 4 GB RAM** (8 GB
-  recommended for modded Minecraft, or a
-  [dedicated server](/bitcoin-vps/){: style="color: var(--rd-indigo);"}
-  for a big community) - see [how to choose a
+  recommended for modded Minecraft) - deploy a
+  [Minecraft server VPS](/vps-for-minecraft/){: style="color: var(--rd-indigo);"}
+  paid in crypto, or see [how to choose a
   plan](/guides/choose-the-right-plan/){: style="color: var(--rd-indigo);"}
 * Ubuntu 22.04 with [SSH access](/guides/connect-via-ssh/){: style="color: var(--rd-indigo);"}
 * Port 25565 open in your firewall (for Minecraft)

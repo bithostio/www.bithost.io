@@ -40,8 +40,8 @@ Running your own VPN server gives you full privacy control, lets you
 bypass geo-restrictions, and secures your traffic on public Wi-Fi -
 without trusting a third-party VPN provider. This guide uses
 **WireGuard**, the fastest and easiest modern VPN protocol. For an exit
-node that isn\'t tied to your identity, run it on an [anonymous VPS](/anonymous-vps/){: style="color: var(--rd-indigo);"}
-paid in crypto.
+node that isn\'t tied to your identity, run it on a [VPS for a VPN](/vps-for-vpn/){: style="color: var(--rd-indigo);"}
+paid in crypto, with no KYC.
 
 <img src="/assets/guides/wireguard-vpn-flow.svg" alt="How a self-hosted WireGuard VPN routes your traffic through your VPS" width="1000" height="300" loading="lazy" style="width: 100%; height: auto; display: block; margin: 8px 0 28px;">
 

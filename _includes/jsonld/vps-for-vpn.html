@@ -1,0 +1,97 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://bithost.io/vps-for-vpn#service",
+    "name": "VPS for a VPN - bithost",
+    "description": "Deploy a VPS to run your own WireGuard or OpenVPN server, paid in Bitcoin, Monero, or 300+ cryptocurrencies. No KYC, no card, from $0.015/hr.",
+    "url": "https://bithost.io/vps-for-vpn/",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://bithost.io/#organization",
+      "name": "bithost",
+      "url": "https://bithost.io"
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "VPS for a self-hosted VPN - paid with crypto",
+      "description": "Cloud VPS on DigitalOcean, Linode, or Vultr for running a WireGuard or OpenVPN server, paid with cryptocurrency. No KYC, hourly billing.",
+      "url": "https://bithost.io/vps-for-vpn/",
+      "priceCurrency": "USD",
+      "price": "0.015",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0.015",
+        "priceCurrency": "USD",
+        "unitCode": "HUR",
+        "unitText": "hour"
+      }
+    }
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bithost.io/" },
+      { "@type": "ListItem", "position": 2, "name": "VPS for a VPN", "item": "https://bithost.io/vps-for-vpn/" }
+    ]
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is a self-hosted VPN better than a commercial VPN?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on your goal. A self-hosted VPN gives you a server you fully control, a dedicated IP, and no third-party VPN company in the middle - ideal for securing your own traffic and avoiding shared-IP blocklists. A commercial VPN is easier and blends your traffic with many other users. If control and a clean, dedicated IP matter more than one-click convenience, run your own on a VPS."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What size VPS do I need for a VPN?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Very little. WireGuard is lightweight, so a 1 vCPU / 1 GB server handles a personal VPN for several devices comfortably. The limit is usually bandwidth, not CPU or RAM. Scale up only if you add many users or push sustained high-throughput traffic."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I pay for a VPN VPS anonymously?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. bithost needs only an email to sign up - no name, ID, or card - and you pay in cryptocurrency, from Bitcoin to Monero to any of 300+ coins. Combined with a server you control, that keeps both how you pay and how you connect private."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "WireGuard or OpenVPN - which should I use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Start with WireGuard. It is faster, uses less battery on mobile, and is far simpler to configure. Choose OpenVPN only if you need to get through a restrictive network that blocks WireGuard, since OpenVPN on TCP port 443 looks like ordinary HTTPS traffic."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I put the server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In any DigitalOcean, Linode, or Vultr region bithost offers, across the Americas, Europe, and Asia-Pacific. Pick a location close to you for speed, or in another country to change where your traffic appears to originate. You can move it any time by redeploying in a different region."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does it cost to run?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A small VPN VPS starts at $0.015/hr, billed hourly from your prepaid crypto balance, with a $20 minimum top-up and no contract or auto-renewal. Because billing is hourly, a VPN you only spin up occasionally costs very little - and you stop paying the moment you delete it."
+        }
+      }
+    ]
+  }
+</script>
