@@ -1,0 +1,89 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://bithost.io/ethereum-vps#service",
+    "name": "VPS with Ethereum - bithost",
+    "description": "Pay for a VPS with Ethereum (ETH) on mainnet or a low-fee layer-2. No KYC, no credit card. Deploy on DigitalOcean, Linode, or Vultr.",
+    "url": "https://bithost.io/ethereum-vps/",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://bithost.io/#organization",
+      "name": "bithost",
+      "url": "https://bithost.io"
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "VPS hosting - pay with Ethereum",
+      "description": "Cloud VPS on DigitalOcean, Linode, or Vultr paid with Ethereum (ETH). No KYC, hourly billing.",
+      "url": "https://bithost.io/ethereum-vps/",
+      "priceCurrency": "USD",
+      "price": "0.015",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0.015",
+        "priceCurrency": "USD",
+        "unitCode": "HUR",
+        "unitText": "hour"
+      }
+    }
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bithost.io/" },
+      { "@type": "ListItem", "position": 2, "name": "VPS with Ethereum", "item": "https://bithost.io/ethereum-vps/" }
+    ]
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I really pay for a VPS with Ethereum?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Ethereum (ETH) is one of the 300+ cryptocurrencies bithost accepts. Top up your balance with ETH and deploy servers on DigitalOcean, Linode, or Vultr - no card and no KYC required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which Ethereum network is cheapest to pay on?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A layer-2 such as Arbitrum or Base is far cheaper than Ethereum mainnet, with fees of a few cents and near-instant settlement. Send on mainnet only if that is where your ETH sits and the amount is large enough that gas is a small share of it. Always send to the deposit address matching your chosen network."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between paying with ETH and a stablecoin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ETH can move in price between when you send it and when it credits, like Bitcoin. A stablecoin such as USDC is pegged to the dollar, so there is no price movement - better for exact budgeting. Both land in the same USD balance, so the choice is whether you want to spend ETH you hold or lock in a dollar amount."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the minimum top-up for Ethereum?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The minimum is $20 USD equivalent in ETH, plus the network fee to send it. Using a layer-2 keeps that fee tiny. Your balance carries over month to month with no expiry."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is paying for a VPS with Ethereum anonymous?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Signup is email-only, with no ID and no card, so nothing ties the server to your real identity at checkout. On-chain ETH payments are public, though, so for stronger payment privacy consider paying with Monero instead."
+        }
+      }
+    ]
+  }
+</script>

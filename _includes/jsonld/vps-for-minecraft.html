@@ -1,0 +1,97 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://bithost.io/vps-for-minecraft#service",
+    "name": "Minecraft server VPS paid in crypto - bithost",
+    "description": "Host your own Minecraft server on a Linux VPS with full root access, paid in Bitcoin or 300+ cryptocurrencies. No KYC, any mods or plugins, from $0.015/hr.",
+    "url": "https://bithost.io/vps-for-minecraft/",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://bithost.io/#organization",
+      "name": "bithost",
+      "url": "https://bithost.io"
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "VPS for a Minecraft server - paid with crypto",
+      "description": "Cloud VPS on DigitalOcean, Linode, or Vultr for running a Minecraft server, paid with cryptocurrency. No KYC, hourly billing, full root access.",
+      "url": "https://bithost.io/vps-for-minecraft/",
+      "priceCurrency": "USD",
+      "price": "0.015",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0.015",
+        "priceCurrency": "USD",
+        "unitCode": "HUR",
+        "unitText": "hour"
+      }
+    }
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bithost.io/" },
+      { "@type": "ListItem", "position": 2, "name": "Minecraft Server VPS", "item": "https://bithost.io/vps-for-minecraft/" }
+    ]
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much RAM do I need for a Minecraft server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For a light vanilla or Paper world with a few friends, 2 to 4 GB is enough. Paper with plugins and more players wants 4 to 6 GB, and modded packs (Fabric or Forge) want 6 to 10 GB or more. RAM is the main constraint, so when in doubt, size up or resize later."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I run mods and plugins?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You have full root access, so run Paper or Spigot for plugins, or Fabric and Forge for mod packs, on any Minecraft version. Nothing is limited to a provider's catalogue the way it is on a managed Minecraft host."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this work for Java or Bedrock Edition?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both. A Linux VPS runs the Java Edition server directly, and you can run a Bedrock server (or a bridge like GeyserMC on a Paper server) to let Bedrock players join. Java is the most common choice for a VPS-hosted server."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many players can it handle?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no fixed player cap - it depends on RAM, CPU, and your mods. As a guide, 4 GB comfortably handles a small group, and you add RAM as the player count or mod load grows. Paper is more efficient than vanilla for larger groups."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I keep the server running when I log out?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Start it inside a screen or tmux session, or set it up as a systemd service, so it keeps running after you close your SSH connection. A systemd service also restarts the server automatically if it crashes or the VPS reboots."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I pay for a Minecraft server anonymously?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. bithost needs only an email - no name, ID, or card - and you pay in cryptocurrency, including Monero for stronger payment privacy. The server runs on genuine DigitalOcean, Linode, or Vultr infrastructure, managed from the bithost dashboard."
+        }
+      }
+    ]
+  }
+</script>

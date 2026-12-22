@@ -1,0 +1,81 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://bithost.io/ubuntu-vps#service",
+    "name": "Ubuntu VPS paid in crypto - bithost",
+    "description": "Deploy an Ubuntu LTS VPS on DigitalOcean, Linode, or Vultr with full root access, paid in Bitcoin or 300+ cryptocurrencies. No KYC, from $0.015/hr.",
+    "url": "https://bithost.io/ubuntu-vps/",
+    "provider": {
+      "@type": "Organization",
+      "@id": "https://bithost.io/#organization",
+      "name": "bithost",
+      "url": "https://bithost.io"
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "Ubuntu VPS - paid with crypto",
+      "description": "Cloud VPS running Ubuntu on DigitalOcean, Linode, or Vultr, paid with cryptocurrency. No KYC, hourly billing, full root access.",
+      "url": "https://bithost.io/ubuntu-vps/",
+      "priceCurrency": "USD",
+      "price": "0.015",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0.015",
+        "priceCurrency": "USD",
+        "unitCode": "HUR",
+        "unitText": "hour"
+      }
+    }
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bithost.io/" },
+      { "@type": "ListItem", "position": 2, "name": "Ubuntu VPS", "item": "https://bithost.io/ubuntu-vps/" }
+    ]
+  }
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which Ubuntu version should I use on a VPS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use an LTS release such as Ubuntu 22.04 or 24.04. LTS versions are stable and get five years of security updates, which is what you want for an always-on server. Non-LTS interim releases have newer software but shorter support, so they suit testing rather than production."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ubuntu or Debian for a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both are excellent and closely related - Ubuntu is built on Debian. Ubuntu has the larger ecosystem and more tutorials, so it is the easier default; Debian is leaner and famously stable, favoured by admins who want a minimal base. If unsure, start with Ubuntu LTS."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I get full root access on an Ubuntu VPS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You get a genuine server with full root access over SSH, so you can install any package, runtime, or service exactly as you would on your own hardware. The server runs on DigitalOcean, Linode, or Vultr and is managed from the bithost dashboard."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I pay for an Ubuntu VPS in crypto with no KYC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. bithost asks only for an email - no name, ID, or card - and you pay in Bitcoin, Monero, or any of 300+ coins. Fund with Monero for the strongest payment privacy. Billing is hourly, from $0.015/hr."
+        }
+      }
+    ]
+  }
+</script>
