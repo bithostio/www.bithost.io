@@ -23,9 +23,9 @@ bithost lets anyone deploy a Linux or Windows cloud server anonymously using cry
 
 - [Best VPS with Crypto](https://bithost.io/best-vps-with-crypto): Compares the main no-KYC crypto VPS hosts (bithost, SporeStack, Njalla, 1984 Hosting, FlokiNET) by coins accepted, KYC, infrastructure, and jurisdiction. bithost accepts the most coins (300+ incl. Monero) and runs on DigitalOcean, Linode, and Vultr
 - [BitLaunch Alternative](https://bithost.io/bitlaunch-alternative): bithost vs BitLaunch - both no-KYC resellers of DigitalOcean, Linode, and Vultr with email-only signup and hourly billing, but bithost accepts 300+ coins incl. Monero and stablecoins while BitLaunch accepts only Bitcoin, Litecoin, and Ethereum
-- [Bitcoin VPS](https://bithost.io/bitcoin-vps): Buy a DigitalOcean, Linode, or Vultr VPS with Bitcoin - run a node, BTCPay Server, or any Linux workload
+- [Bitcoin VPS](https://bithost.io/bitcoin-vps): Bitcoin VPS and server hosting - buy a DigitalOcean, Linode, or Vultr VPS with BTC to host a website, app, database, or node. No KYC, no card
 - [Anonymous VPS](https://bithost.io/anonymous-vps): No-KYC, no-card VPS hosting - email-only signup, paid in crypto, since 2014
-- [Windows VPS with Bitcoin](https://bithost.io/windows-vps-bitcoin): Windows Server VPS on Vultr paid in crypto, full RDP access, licence included
+- [Windows VPS with Bitcoin](https://bithost.io/windows-vps-bitcoin): Windows Server VPS on Vultr paid in crypto, full RDP access; Windows licence billed separately
 - [VPS with USDC](https://bithost.io/usdc-vps): Pay for a VPS with USD Coin - exact-dollar billing, no exchange-rate risk, no KYC
 - [VPS with Ethereum](https://bithost.io/ethereum-vps): Pay for a VPS with Ethereum (ETH) on mainnet or a low-fee L2 like Arbitrum or Base - no KYC, no card
 - [VPS with Litecoin](https://bithost.io/litecoin-vps): Pay for a VPS with Litecoin (LTC) - fast confirmations, very low fees, no KYC
@@ -34,6 +34,17 @@ bithost lets anyone deploy a Linux or Windows cloud server anonymously using cry
 - [DigitalOcean with Crypto](https://bithost.io/digitalocean-with-crypto): DigitalOcean does not take crypto directly - deploy a real DigitalOcean Droplet paid in Bitcoin or 300+ coins via bithost, no card, no KYC
 - [Linode with Crypto](https://bithost.io/linode-with-crypto): Linode (Akamai) does not take crypto directly - deploy a real Linode instance paid in Bitcoin or 300+ coins via bithost, no card, no KYC
 - [Vultr with Crypto](https://bithost.io/vultr-with-crypto): Deploy a real Vultr instance paid in Bitcoin, Monero, or 300+ coins via bithost - no Vultr account, no KYC. Also where bithost offers Windows VPS
+- [Ubuntu VPS](https://bithost.io/ubuntu-vps): Deploy an Ubuntu LTS (22.04 / 24.04) server on DigitalOcean, Linode, or Vultr, paid in crypto, full root access, no KYC
+- [Debian VPS](https://bithost.io/debian-vps): Deploy a Debian stable (Bookworm / Trixie) server, paid in crypto, lean and famously stable, full root access, no KYC
+- [DigitalOcean vs Vultr](https://bithost.io/digitalocean-vs-vultr): Honest comparison of DigitalOcean and Vultr on locations, performance, pricing, Windows, and managed services - both deployable through bithost, paid in crypto
+- [Linode vs DigitalOcean](https://bithost.io/linode-vs-digitalocean): Honest comparison of Linode (Akamai) and DigitalOcean on regions, pricing, performance, and ecosystem - both deployable through bithost, paid in crypto
+
+## VPS use cases
+
+- [VPS for a VPN](https://bithost.io/vps-for-vpn): Run your own WireGuard or OpenVPN server on a no-KYC VPS paid in crypto - a private VPN exit with a dedicated IP you control
+- [Forex VPS](https://bithost.io/forex-vps-bitcoin): Windows VPS for running MetaTrader 4/5 and Expert Advisors 24/7, low-latency near your broker, paid in crypto, no KYC (Windows licence billed separately)
+- [Discord Bot Hosting](https://bithost.io/vps-for-discord-bot): Host a Discord or Telegram bot 24/7 on a no-KYC Linux VPS - Node.js or Python, full control, paid in crypto
+- [Minecraft Server VPS](https://bithost.io/vps-for-minecraft): Host your own Minecraft server (Vanilla, Paper, Fabric, Forge) on a VPS paid in crypto - any mods, any version, no player caps
 
 ## Guides - Getting Started
 
